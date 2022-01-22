@@ -1,7 +1,7 @@
 # Welcome to the best Ender 3v2 firmware
 This is a professional and optimized firmware for Ender 3v2 3D printers.
 It is based upon original Marlin repository and has many improvements from
-the bugfix branch. You can get the latest version here: <https://github.com/mriscoc/Marlin_Ender3v2/releases/latest>.
+the bugfix branch. You can get the latest version here: <https://github.com/mriscoc/Ender3v2/releases/latest>.
 
 There are two main versions:
 
