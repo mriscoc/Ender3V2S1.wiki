@@ -172,7 +172,4 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 
 - [**How to apply a color theme**](https://github.com/mriscoc/Ender3v2/wiki/Color-Themes)
 
-## Remarks ##
-Please remember that it is a preliminary and bugfix release be careful. If you are an advanced user, you can get the last **experimental** version at the Telegram firmware group: https://t.me/Ender3v2_Firmware where we test the firmware and has new features added. When this version gets tested enough is renamed to **BETA** and is available to be tested by anyone, at this time, the previous BETA is released as Ender3v2. For compile yourself, grab the current base [source files](https://github.com/mriscoc/Ender3v2) then apply the correct configuration files from the configurations folder, most of the more recent features or additions will be released through pull requests to the official Marlin repository.
- 
 https://user-images.githubusercontent.com/2745567/132629145-91b0f4f2-e3e5-4eff-98d4-196ad66ea8b6.mp4
