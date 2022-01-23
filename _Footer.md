@@ -1,0 +1,1 @@
+Get the latest **firmware** here: https://github.com/mriscoc/Marlin_Ender3v2/releases/latest
