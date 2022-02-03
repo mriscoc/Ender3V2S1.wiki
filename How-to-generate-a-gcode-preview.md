@@ -1,4 +1,4 @@
-## The current Ender3S1 display firmware does not support g-code preview.
+### The current **Ender 3S1** display firmware does not support g-code preview.
 
 This firmware allows to show a preview of g-codes that have a thumbnail
 automatically embedded using a script in the slicer. **Warning!** if you send
