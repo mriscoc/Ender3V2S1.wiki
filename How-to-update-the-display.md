@@ -1,4 +1,4 @@
-If you have the stock icons and display assets you don't need to update the display to use this firmware.
+If you have the stock icons and display assets you don't need to update the display to use this firmware. Currently this icon assets only apply to the Ender 3V2 original display, some newer displays or the display of the Ender 3S1 are not compatible.
 
 # Display firmware, boot image and icons compilations
 This page list the display assets compilations compatible with [MRISCOC's](https://github.com/mriscoc/Marlin_Ender3v2/releases/latest) firmware fork.
