@@ -1,6 +1,11 @@
-Octoprint users must install: <https://plugins.octoprint.org/plugins/m73progress/>
-for update the progress bar and Print time when print from host. Also, the
-status line shows the last message received through the Marlin core or by the
+Octoprint users can install: <https://plugins.octoprint.org/plugins/m73progress/>
+for update the progress bar and Print time when print from host or if you slice
+with Cura, you can use the Cura plugin **Display Progress on LCD** and select M73
+as the time reporting method:
+
+![](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Cura_Display-Progress.jpg)
+
+Also, the status line shows the last message received through the Marlin core or by the
 **M117** command and it is not cleared automatically to avoid missing messages.
 It is recommended to install a plugin in your slicer or Octoprint
 ([Detailed Progress](https://plugins.octoprint.org/plugins/detailedprogress/),
