@@ -1,0 +1,16 @@
+This firmware implements some special custom g-codes to allow you to configure parameters not available in normal standard Marlin g-codes.
+
+* **C11 En Rn Gn Bn** : colorize UI elements
+* **C12 Xn Yn** : get the bed z-value of a given X, Y point with a probe
+* **C29 Nn Tn** : set amount of grid points of the mesh leveling and the probing temperature
+* **C100 Xn Yn Zn** : setup minimum physical limits
+* **C101 Xn Yn Zn** : setup maximum physical limits
+* **C102 Xn Yn** : setup bed size
+* **C108** : cancel screens waiting for user simple confirmation
+* **C125 Xn Yn Zn** : setup the park position
+* **C412 Mn** : set run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)
+* **C510 Un** : lock/unlock the screen (C510 U1 to unlock)
+* **C562 En** : invert the Extruder (E1 to invert)
+* **C851 Mn Fn** : set probing margin in mm (M) and probe Z feed rate (F) in cm/s
+
+After changing any parameter, send an M500 to save to EEPROM and make it permanent.
