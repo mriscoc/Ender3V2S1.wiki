@@ -12,7 +12,9 @@ Fig 1. Warped bed as seen with the Octoprint plugin Bed visualizer.
 #### Note1:
 If your BLTouch doesn't go to some points, you have unreachable points because your probe/home offsets and/or physical dimensions, try to increase the probe margin in the probe settings menu.
 For example, the points on the right are reachable positions if:
-> Max X position (248) + Probe X Offset (-42) **>** Bed X size (230) - Probe Margin (30) 
+
+> Max X position (248) + Probe X Offset (-42) **>** Bed X size (230) - Probe Margin (30)  
+
 If you continue to have a problematic test, disable the HS mode, and review your BLTouch wire connections.
 If nothing helps then your BLTouch could be incompatible with this firmware or the standard connectivity, some users have success re-routing the sensor wires to the z-end stop connector and recompile the firmware for that connection.
 
