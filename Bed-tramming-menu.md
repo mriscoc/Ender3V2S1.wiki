@@ -15,7 +15,7 @@ For example, the points on the right are reachable positions if:
 
 > Max X position (248) + Probe X Offset (-42) **>** Bed X size (230) - Probe Margin (30)  
 
-If you continue to have a problematic test, disable the HS mode, and review your BLTouch wire connections.
+If you continue to have a problematic test, disable the HS mode or decrease the probe z-feed rate, and review your BLTouch wire connections.
 If nothing helps then your BLTouch could be incompatible with this firmware or the standard connectivity, some users have success re-routing the sensor wires to the z-end stop connector and recompile the firmware for that connection.
 
 #### Note2:
