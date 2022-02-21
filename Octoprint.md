@@ -91,8 +91,8 @@ to get an image and the data of the mesh leveling for manual mesh or bltouch.
 ```
 M155 S30  ; set temperature reporting delay, use a value longer than the time it takes for your leveling command to complete.
 @BEDLEVELVISUALIZER  ; instruct plugin to start recording responses from printer.
-G28 Z     ; Do an Z home
-G29       ; report the bed leveling mesh points.
+G28 Z     ; Do a Z home
+G29       ; Take a bed leveling mesh.
 M155 S3   ; set the temperature reporting delay back to a shorter time span.
 ```
 
