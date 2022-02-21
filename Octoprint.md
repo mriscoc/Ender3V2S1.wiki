@@ -87,14 +87,17 @@ to get an image and the data of the mesh leveling for manual mesh or bltouch.
 
 <img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/Bed-visualizer.png" width="500"/>
 
-### Use this code for the plugin:
+### Use this code for get a new mesh using the plugin:
 ```
 M155 S30  ; set temperature reporting delay, use a value longer than the time it takes for your leveling command to complete.
 @BEDLEVELVISUALIZER  ; instruct plugin to start recording responses from printer.
 G28 Z     ; Do an Z home
-G29 T     ; report the bed leveling mesh points.
+G29       ; report the bed leveling mesh points.
 M155 S3   ; set the temperature reporting delay back to a shorter time span.
 ```
+
+If nothing happens when you press the `Update` plugin's button you must to do first an autohome. If you want just to see your previously taken mesh change the `G29` by `M420 V`
+
 
 ## EEPROM editor
 This firmware is compatible with the Octoprint plugin
