@@ -1,4 +1,4 @@
-The BLTouch allows to correct the surface imperfections of the bed, that do not avoid to you of do the [**bed tramming**](https://github.com/mriscoc/Ender3v2/wiki/Manual-leveling-(leveling-bed-corners)-menu), but can help to do it very simple.
+The BLTouch allows to correct the surface imperfections of the bed, that do not avoid to you of do the [**bed tramming**](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu), but can help to do it very simple.
 
 Place the 3D/BLTouch following this guide:
    
