@@ -8,11 +8,16 @@ Download the latest binary from the **[release page](https://github.com/mriscoc/
    If necessary, rename the file.
 4. Turn off the printer, disconnect any USB cable and insert the µSD card.
 5. Turn on the printer, the upgrade firmware process will start automatically.
-6. The display will be blank until the upgrade is finished (about of 15 seconds).
+6. The display will be blank until the upgrade is finished (about 15 seconds).
 7. If you are upgrading from the original firmware or other fork, please restore
    defaults.
 8. Make the PID adjust and put the other calibration parameters
-   
+
+Sometimes old configuration values stored in the EEPROM can produce unexpected
+behaviors, if you have troubles go to the control menu and select `restore defaults`
+and `store settings`. Also, some users reported that flashing the firmware again
+solves some issues, remember to change the name of the bin file between attempts.  
+
 If your display remains blank try with other µSD card, format it to MBR, FAT32
 and 4069 allocation unit and put in a **renamed** .bin file.
 Upgrade the display firmware is **not mandatory** for this release.  
