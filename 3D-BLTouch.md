@@ -59,4 +59,4 @@ If the mesh level compensation is enabled while printing you can see the color c
 <https://youtu.be/qzYJC2AHbW8>
 
 ## Notes about CR-Touch
-After checking it seems that the CR-Touch is not totally compatible with the HS mode, feed rate and the timings that this firmware uses for large mesh. If you have problems increase the value of the Z feed rate to 960 mm/min or disable the HS mode in the menu Advanced Settings/Probe Settings. https://github.com/mriscoc/Marlin_Ender3v2/issues/116
+After checking it seems that the CR-Touch is not totally compatible with the HS mode, feed rate and the timings that this firmware uses for large mesh. If you have problems increase the value of the Z feed rate to 960 mm/min or disable the HS mode in the menu Advanced Settings/Probe Settings. https://github.com/mriscoc/Marlin/issues/116
