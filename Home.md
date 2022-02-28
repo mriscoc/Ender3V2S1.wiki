@@ -1,27 +1,28 @@
 # Welcome to the best Ender 3v2 firmware
-This is a professional and optimized firmware for Ender 3v2 3D printers.
+This is professional and optimized firmware for Ender 3 V2/S1 3D printers.
 
-There are two main versions:
-
->**Manual Mesh**: if you have the printer near to stock then use this version.  
->**BLTouch**: use this version if you installed the 3D/BLTouch level sensor.
+## Versions
+- **Ender 3v2 Manual Mesh**: if you have the Ender 3v2 near to stock then use this version.
+- **Ender 3v2 BLTouch**: use this version if you installed a CR/3D/BLTouch level sensor in the Ender 3v2.
+- **Ender 3S1**: use this version if you have an Ender 3S1 printer
 
 <img align="left" src="https://user-images.githubusercontent.com/2745567/112700517-58083380-8e5c-11eb-9b7a-419c111cb6e1.jpg" width="270" height="480" />
 <img  src="https://raw.githubusercontent.com/mriscoc/Ender3v2/Ender3v2-Released/screenshots/main.jpg" width="270" height="480" />
 
 You can download the __latest binaries__ from the assets at the bottom of
 the __[release page](https://github.com/mriscoc/Ender3v2/releases/latest)__.
-To know if you have the last release go to the info page in the display
-of your printer and compare the release build date with the name of the
-binary file. The filename follows the convention:  
+To know if you have the last release go to the info page in the display of
+your printer and compare the release build date with the name of the binary
+file. The filename follows the convention:  
   
-**Manual mesh version:** Ender3v2-422-ManualMesh-**YYYYMMDD**.bin
-**3D/BLTouch version:**  Ender3v2-422-BLTouch-**YYYYMMDD**.bin
+Ender3v2-422-ManualMesh-**YYYYMMDD**.bin
   
 Where YYYYMMDD indicates the date of the build. 422 refers to the mainboard
-version 4.2.2, and 427 is for the 4.2.7 mainboard version. The V6 versions
-has support for the E3D V6 Volcano hot ends.
+version **4.2.2**, and 427 is for the **4.2.7** mainboard version, if you got
+a **4.3.1** board use the 422 version. 
 
+## Special versions
+There are special compiles (as V6/Volcano) here: https://github.com/mriscoc/Marlin_Configurations/releases
 <img src="https://cdn.shopify.com/s/files/1/0046/3781/8929/files/1-11.jpg" width="320" height="320" />
 
 ## Community links
@@ -36,10 +37,10 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 
 # Firmware features
 
-* Improved support for Manual Mesh and 3D/BLTouch
-* 4.2.2, 4.2.7 Boards and V6 Volcano hotends support
-* Power Lost recovery enable by default (M413)
-* Manual leveling assistant 
+* Universal RCT6/RET6 Ender 3 V2/S1 Support
+* Improved support for Manual Mesh and CR/3D/BLTouch
+* User configurable power lost recovery enabler
+* Manual and assisted bed tramming
 * Long filename support with scroll
 * Baby Z-Stepping
 * Firmware Retract
@@ -53,20 +54,19 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Live move for all motors but extruder
 * Support for S-curve Acceleration
 * Reboot printer item on control menu
-* Increase extruder feedrate limit to 150 for BMG users
+* Increase extruder feed rate limit to 150 for BMG users
 * Allows to invert direction of the extruder on Motion menu
-* Selectable runout sensor active state (LOW/HIGH)
 * Support for BTT Smart filament sensor
+* Selectable runout filament sensor active state (LOW/HIGH/MOTION)
 * Editable runout distance
 * Support for µSD extensions
 * PID popup with temperature plot
 * Lock screen
 * Editable physical dimensions
 * Mesh viewer
-* Assisted Bed Tramming
 * Custom pre-heat
 * Enable/disable beeps sound
-* New print g-code preview (use [this ](https://github.com/mriscoc/Ender3v2/wiki/How-to-generate-a-gcode-preview)guide)
+* New print g-code preview (use [this ](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)guide)
 * New print done screen
 * Two decimal positions for axis coordinates value
 * New Z-Offset wizard
@@ -74,29 +74,42 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * PID moves the head to the center for more accuracy
 * Leveling bed temperature linked to bed PID temperature
 * Editable extrude minimum temperature
-* Adds brightness settings on tune menu
+* Brightness settings on tune menu
+* Turn off the backlight of the lcd in the tune menu
 * New status line system, allows the scroll of large messages
+* Home submenu with individual axis homing
+* Enabled user setting for 115200 bauds (Creality Box compatibility)
+* Head parking before recovery after power failure
+* Offset icon change to show leveling status
+* Live end-stop diagnostic page
+* Move bed to front after cancel a print.
+* Editable firmware retracts settings for Tune and filament settings menu
+* Print Statistics page accessible from the Advanced Settings menu
 
-![latest release](https://raw.githubusercontent.com/mriscoc/Ender3v2/Ender3v2-Released/screenshots/New-beta.gif)
+![latest release](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif)
 
 ### Manual mesh
 * Assisted manual mesh leveling menu
-* Selectable mesh points from 2x2 to 7x7
+* Selectable mesh points from 2x2 to 9x9
 * Mesh viewer
 
-### 3D/BLTouch
+### CR/3D/BLTouch
 * Safe Probe Z-Homing
 * Bed auto level
 * High speed probe
 * Retry bed level on error
 * Mesh viewer
 * Assisted tramming
-* Selectable mesh points from 2x2 to 7x7
+* Selectable mesh points from 2x2 to 9x9
 * Allows to the user to cancel an auto leveling process 
-* Increase Max Probe Margin to 60
+* Increase Max Probe Offset and Probing Margin to 60 mm
 * M48 Probe Test to Probe Settings menu
+* Probe Stow/Deploy in Probe Settings menu
+* Option to disable HS mode for better compatibility with CRTouch
+* Option to change the Z Probe feed rate
+* Configurable Bed auto leveling temperature
 
->Use the 2x2 mesh for first level you bed!
+>Use the 2x2 mesh to level you bed!
 
 <a href="https://youtu.be/qzYJC2AHbW8"><img src="https://img.youtube.com/vi/qzYJC2AHbW8/maxresdefault.jpg" width="640" height="400" /></a>  
   
@@ -109,12 +122,22 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Enable ARC and 'P' parameter to specify complete circles (G2/G3)
 * G35 support
 * M155 Geometry report
-* Support for special nonstandard Creality C G-Codes
-* Implemented C11 En Rn Gn Bn gcode for colorize UI elements
-* Added enhanced C12 g-code to get the bed z-value of a given X, Y point with a probe
 * Native support of marlin brightness and M256 g-code
 
-<img src="https://raw.githubusercontent.com/mriscoc/Ender3v2/Ender3v2-Released/themes/Select_Colors.jpg" width="270" height="480" /> 
+### Support for special nonstandard custom C G-Codes
+* Implemented C11 En Rn Gn Bn gcode for colorize UI elements
+* C108 to cancel screens waiting for user simple confirmation
+* C29 N# to set amount of grid points of the mesh leveling
+* C100 X### Y### to setup minimum limits
+* C101 X### Y### z### to setup maximum limits
+* C102 X### Y### to setup bed size
+* C125 X### Y### z### to setup the park position
+* C412 M# set run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)
+* C510 to lock/unlock the screen (C510 U1 to unlock)
+* C562 E# to invert the Extruder (E1 to invert)
+* C851 M### F#### to set probing margin, Z feed rate
+
+<img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg" width="270" height="480" /> 
 
 ### Advanced settings menu
 * Home XYZ offsets menu
@@ -146,10 +169,10 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Advanced OK
 
 **Octoprint bed visualizer support**
-<img src="https://raw.githubusercontent.com/mriscoc/Ender3v2/Ender3v2-Released/screenshots/Bed-visualizer.png" width="350" height="225" />
+<img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Bed-visualizer.png" width="350" height="225" />
 
 ### Display enhancements
-* Extended and fixed DWIN library
+* Extended DWIN library
 * Enhanced status messages
 * Improved status bar with temperature, flow, fan, z-offset and xyz positions
 * PID auto tune progress on display with plot
@@ -162,14 +185,14 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 **A lot of additions and fixes from Bugfix development branch**
 
 ## More info on the wiki pages ##
-- [**How to install the firmware**](https://github.com/mriscoc/Ender3v2/wiki/How-to-install-the-firmware)
+- [**How to install the firmware**](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware)
 
-- [**Octoprint settings**](https://github.com/mriscoc/Ender3v2/wiki/Octoprint)
+- [**Octoprint settings**](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint)
 
-- [**How to make the Manual Mesh**](https://github.com/mriscoc/Ender3v2/wiki/Manual-Mesh)
+- [**How to make the Manual Mesh**](https://github.com/mriscoc/Ender3V2S1/wiki/Manual-Mesh)
 
-- [**How to install a 3D/BLTouch**](https://github.com/mriscoc/Ender3v2/wiki/3D-BLTouch)
+- [**How to install a 3D/BLTouch**](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch)
 
-- [**How to apply a color theme**](https://github.com/mriscoc/Ender3v2/wiki/Color-Themes)
+- [**How to apply a color theme**](https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes)
 
 https://user-images.githubusercontent.com/2745567/132629145-91b0f4f2-e3e5-4eff-98d4-196ad66ea8b6.mp4
