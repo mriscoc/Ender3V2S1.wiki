@@ -9,7 +9,7 @@ If you have the stock icons and display assets you don't need to update the disp
 The `DWIN_SET` display firmware / icon assets only apply to the Ender 3V2 original display, for the Ender 3S1 you must to use the `private` display firmware / icon assets.
 
 # Display firmware, boot image and icons compilations
-This page list the display assets compilations compatible with [MRISCOC's](https://github.com/mriscoc/Marlin_Ender3v2/releases/latest) firmware fork.
+This page list the display assets compilations compatible with [Professional firmware](https://github.com/mriscoc/Marlin_Ender3v2/releases/latest) fork.
 Not all icons compilations are available for the DWIN_SET and private.
 
 
