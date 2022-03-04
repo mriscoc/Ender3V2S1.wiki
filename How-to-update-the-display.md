@@ -16,7 +16,7 @@ Not all icons compilations are available for the DWIN_SET and private.
 ## How to install
 1. Get an µSD card of 8GB or less.
 1. Format the µSD card MBR, FAT32 and with a 4 KB sector size
-1. Copy the `DWIN_SET` or the `private`directory in the Root of SD
+1. Copy the `DWIN_SET` or the `private` directory in the Root of SD
 1. Turn off your printer
 1. Disconnect and disassembly the screen unit
 1. Install the µSD card into the slot of the screen unit
