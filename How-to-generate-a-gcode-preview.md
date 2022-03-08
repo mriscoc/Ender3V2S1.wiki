@@ -28,16 +28,18 @@ Save the downloaded script in a **known location**
 ![Prusa 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings2.png)  
   
 Write the location of your Python installation and script on the slicer
-**Print settings / Output options:**  
+**Print settings / Output options:**   
   
 ![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
-  
+
 Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 for the G-code thumbnails.
 The firmware **only recognizes** thumbnails with a size of **230x180** pixel   
   
 ![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
-  
+For Prusa Slicer v2.4.0+   
+![image](https://user-images.githubusercontent.com/2745567/157301401-044fac88-f27b-45cf-916f-fe929ad3c383.png)
+
 ### For Cura
   
 Go to the `Help` menu on **Cura** and select `Show Configuration Folder` in Windows you will get an explorer opened in the path inside of your user profile folder: `C:\Users\NameOfUser\AppData\Roaming\cura\...`, Close **Cura** and save the downloaded script in the `scripts` folder:
