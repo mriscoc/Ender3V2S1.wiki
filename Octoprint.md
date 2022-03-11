@@ -41,9 +41,6 @@ After print job is cancelled
 M77 ; End print screen
 M117 Print was cancelled
 
-;move away the print head
-G28 XY
-
 ;disable motors
 M84
 
