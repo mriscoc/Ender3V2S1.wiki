@@ -29,19 +29,22 @@ to AUTO or 250000 bps in host software as Octoprint.
 ![Octoprint-config1](https://user-images.githubusercontent.com/2745567/112699361-a7009980-8e59-11eb-91b8-055196d79a94.jpg)
 
 Before print job starts
-```
+```gcode
 M75 {{ event.name }}
 ```
 After print job completes
-```
+```gcode
 M77 ; End print screen
 ```
 After print job is cancelled
-```
+```gcode
 M77 ; End print screen
 M117 Print was cancelled
 
-; disable motors
+;move away the print head
+G28 XY
+
+;disable motors
 M84
 
 ;disable all heaters
@@ -50,23 +53,24 @@ M84
 
 ;disable fan
 M106 S0
+
 ```
 After print job is paused
-```
+```gcode
 M76 ; Pause print screen
 M117 Print was paused
 ```
 Before print job is resumed
-```
+```gcode
 M75 {{ event.name }}
 M117 Print was resumed
 ```
 After connection to printer is established
-```
+```gcode
 M117 Octoprint is connected
 ```
 Before connection to printer is closed
-```
+```gcode
 M117 Octoprint was disconnected
 ```
 ## Error Handling
