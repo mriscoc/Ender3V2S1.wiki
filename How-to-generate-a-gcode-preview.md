@@ -1,4 +1,4 @@
-### The current **Ender 3S1** display firmware does not support g-code preview.
+### The current **Ender 3S1** and some new Ender 3V2 having a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) displays does not support G-code preview.
 
 This firmware allows to show a preview of g-codes that have a thumbnail (maximum of 20kbytes)
 automatically embedded using a script in the slicer. **Warning!** if you send
