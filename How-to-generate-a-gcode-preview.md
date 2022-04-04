@@ -62,3 +62,25 @@ The firmware **only recognizes** thumbnails with a size of **230x180** pixel, pa
 Because the printer does not have the preview data if you print from Octoprint, it is not possible to show in the printer display, if you want to see the generated thumbnail in Octoprint, you must to install the plugin [Slicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/)  
 
 ![Slicer Thumbnails](https://plugins.octoprint.org/assets/img/plugins/prusaslicerthumbnails/screenshot_thumbnail.png)
+
+## Notes for MAC users and Prusa/Super Slicer
+
+Most Macs come with python2 installed from factory, which does not incorporate pip. Users are required to install python3, which ships with pip3.
+
+Also, Pillow library could be missing, to install it use:
+
+```shell
+pip install Pillow
+```
+or
+```shell
+pip3 install Pillow
+```
+
+Then the user will need to open a Mac terminal and type "which python3" without quotes. This will output the python3 path, for example: `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3`
+
+This path will then need to be copied into the post processing section of PrusaSlicer, followed by a space, then the path to the python script. Like this:
+
+`/Library/Frameworks/Python.framework/Versions/3.9/bin/python3 /Users/scott/Desktop/GCodePreview/PrusaSlicer_JPEG_Preview.py;`
+
+All on one line.
