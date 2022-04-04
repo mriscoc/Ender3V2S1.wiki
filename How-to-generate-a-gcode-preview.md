@@ -81,6 +81,8 @@ Then the user will need to open a Mac terminal and type "which python3" without 
 
 This path will then need to be copied into the post processing section of PrusaSlicer, followed by a space, then the path to the python script. Like this:
 
-`/Library/Frameworks/Python.framework/Versions/3.9/bin/python3 /Users/scott/Desktop/GCodePreview/PrusaSlicer_JPEG_Preview.py;`
+```shell
+/Library/Frameworks/Python.framework/Versions/3.9/bin/python3 /Users/scott/Desktop/GCodePreview/PrusaSlicer_JPEG_Preview.py;
+```
 
 All on one line.
