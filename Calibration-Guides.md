@@ -17,3 +17,6 @@ Many calibrations, bed tramming, z-offset, mesh leveling could be affected by te
 3. [Octoprint G-code scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint)
 
 There are several sources for information about of how to do these calibrations on the web and YouTube.
+
+https://teachingtechyt.github.io/calibration.html#esteps
+https://youtu.be/xzQjtWhg9VE
