@@ -18,5 +18,5 @@ Many calibrations, bed tramming, z-offset, mesh leveling could be affected by te
 
 There are several sources for information about of how to do these calibrations on the web and YouTube.
 
-https://teachingtechyt.github.io/calibration.html#esteps
-https://youtu.be/xzQjtWhg9VE
+* https://teachingtechyt.github.io/calibration.html#esteps  
+* https://youtu.be/xzQjtWhg9VE  
