@@ -1,7 +1,7 @@
 Many calibrations, bed tramming, z-offset, mesh leveling could be affected by temperature, more on some printers than others. If your printer does not have hardware modifications (stock) you can use the firmware as it is. If you made any hardware changes (bed, hot-end, fan duct, etc.) you must adjust some physical parameters.
 
 ## Basic calibrations
-1. Preheat your printer (`Prepare / Preheat`)
+1. Preheat your printer (`Prepare / Preheat`) and wait for thermal stabilization.
 2. Do Bed Tramming ([`Prepare / Bed Tramming`](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu))
 3. If you have a probe set your Z-offset (`Prepare / Z probe wizard`)
 4. Build a mesh leveling (`Prepare` / [`Build mesh`](https://github.com/mriscoc/Ender3V2S1/wiki/Manual-Mesh) - [`Auto level`](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch))
