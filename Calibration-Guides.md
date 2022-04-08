@@ -1,4 +1,4 @@
-Many calibrations, bed tramming, z-offset, mesh leveling could be affected by temperature, more on some printers than others. If your printer does not have hardware modifications (stock) you can use the firmware as it is. If you make hardware changes (bed, hot-end, fan duct, etc.) you must adjust some physical parameters.
+Many calibrations, bed tramming, z-offset, mesh leveling could be affected by temperature, more on some printers than others. If your printer does not have hardware modifications (stock) you can use the firmware as it is. If you made any hardware changes (bed, hot-end, fan duct, etc.) you must adjust some physical parameters.
 
 ## Basic calibrations
 1. Preheat your printer (`Prepare / Preheat`)
