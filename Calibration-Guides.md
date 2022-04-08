@@ -9,7 +9,7 @@ Many calibrations, bed tramming, z-offset, mesh leveling could be affected by te
 ## Extended calibrations
 1. Physical settings (Min/Max X/Y/Z Positions and Bed size) (`Advanced / Physical settings`)
 2. Hotend and bed PID (`Advanced / Hotend-Bed PID`)
-3. Steps calibration (`Control / Motion`)
+3. Steps calibration (`Control / Motion / Steps`)
 
 ## Software configurations
 1. [Slicer start/stop G-code scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)
