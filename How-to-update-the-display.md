@@ -5,6 +5,9 @@ If you have the stock icons and display assets you don't need to update the disp
 
 **Original Ender 3S1 DACAI display** (Also used in some new Ender 3V2)  
 ![Ender3S1-DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg)
+  
+**New screen units, we are collecting information**  
+![image](https://user-images.githubusercontent.com/2745567/163235004-1d3f1ed4-e149-4ca8-ae60-438df5f0b70a.png)
 
 The `DWIN_SET` display firmware / icon assets only apply to the Ender 3V2 original display, for the Ender 3S1 or
 DACAI screens you must to use the `private` display firmware / icon assets.
