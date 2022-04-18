@@ -88,8 +88,8 @@ This path will then need to be copied into the post processing section of PrusaS
 All in one line.
 
 ## QR code screen glitches
-If you a getting a screen as the image then you have an incompatible font in your screen unit. You can try to correct
-this, flashing your screen unit with a compatible display assets: https://github.com/mriscoc/Ender3V2S1/wiki/How-to-update-the-display 
+If you get a screen as the image then you have an incompatible font in your screen unit. You can try to correct
+this, flashing your screen unit with a compatible display asset: https://github.com/mriscoc/Ender3V2S1/wiki/How-to-update-the-display 
 
 ![QRGlitches](https://user-images.githubusercontent.com/2745567/163877924-c8e3af32-ba6c-4a72-944a-1c3d15870c98.png)
 
