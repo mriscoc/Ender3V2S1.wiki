@@ -15,7 +15,7 @@ Download the latest binary from the **[release page](https://github.com/mriscoc/
 
 ## Manual installation for Ender3 S1 with the STM32F4 SoC
 
-If the printer ignores the .bin file at root then try same as for the F1 version but:  
+If the printer ignores the .bin file at the root of the SD card then try same as for the F1 version but:  
 1. ... 
 2. Copy the .bin file to a folder named STM32F4_UPDATE on the root of the card  
 3. ...
