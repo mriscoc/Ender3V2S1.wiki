@@ -1,6 +1,6 @@
 Download the latest binary from the **[release page](https://github.com/mriscoc/Ender3V2S1/releases/latest)**.
 
-## Manual install  
+## Manual installation for Ender3 V2 and S1 with STM32F1 SoC  
 
 1. Insert a blank and MBR, FAT32 and 4096 allocation unit formatted µSD in your PC/Mac
 2. Copy the .bin file to the root of the card
@@ -11,8 +11,16 @@ Download the latest binary from the **[release page](https://github.com/mriscoc/
 6. The display will be blank until the upgrade is finished (about 15 seconds).
 7. If you are upgrading from the original firmware or other fork, please restore
    defaults.
-8. Make the PID adjust and put the other calibration parameters
+8. Make the PID adjust and put the other [calibration parameters](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides)
 
+## Manual installation for Ender3 S1 with the STM32F4 SoC
+
+The same as for the F1 version but:  
+1. ... 
+2. Copy the .bin file to a folder named STM32F4_UPDATE on the root of the card  
+3. ...
+   
+## Troubleshooting
 Sometimes old configuration values stored in the EEPROM can produce unexpected
 behaviors, if you have troubles go to the control menu and select `restore defaults`
 and `store settings`. Also, some users reported that flashing the firmware again
