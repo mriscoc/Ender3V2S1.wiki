@@ -28,11 +28,7 @@ solves some issues, remember to change the name of the bin file between attempts
 
 If your display remains blank try with other µSD card, format it to MBR, FAT32
 and 4069 allocation unit and put in a **renamed** .bin file.
-Upgrade the display firmware is **not mandatory** for this release.  
-
-[![Watch the video](https://img.youtube.com/vi/RDK3m_qUqOA/0.jpg)](https://youtu.be/RDK3m_qUqOA)  
-<https://youtu.be/RDK3m_qUqOA>
-
+Upgrading the display firmware is **not mandatory** for this release.  
 
 If you did change the DWIN_SET before and got a display as this:  
   
