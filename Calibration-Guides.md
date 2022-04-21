@@ -12,7 +12,7 @@ If you modified your printer with a custom fan duct, your probe (CR/3D/BLTouch) 
 ## Basic calibrations
 1. Preheat your printer (`Prepare / Preheat`) and wait for thermal stabilization.
 2. Do Bed Tramming ([`Prepare / Bed Tramming`](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu))
-3. If you have a probe set your Z-offset (`Prepare / Z probe wizard`)
+3. If you have a probe, set your Z-offset (`Prepare / Z probe wizard`)
 4. Build a mesh leveling (`Prepare` / [`Build mesh`](https://github.com/mriscoc/Ender3V2S1/wiki/Manual-Mesh) - [`Auto level`](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch))
 
 ## Extended calibrations
