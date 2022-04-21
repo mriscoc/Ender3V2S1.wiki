@@ -31,7 +31,7 @@ version **4.2.2**, and 427 is for the **4.2.7** mainboard version, if you got
 a **4.3.1** board use the 422 version. 
 
 ## Special versions
-There are special compiles (as V6/Volcano) here: https://github.com/mriscoc/Marlin_Configurations/releases
+There are special compiles (as V6/Volcano) here: https://github.com/mriscoc/Marlin_Configurations/releases  
 <img src="https://cdn.shopify.com/s/files/1/0046/3781/8929/files/1-11.jpg" width="320" height="320" />
 
 ## Community links
@@ -194,7 +194,9 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 **A lot of additions and fixes from Bugfix development branch**
 
 ## More info on the wiki pages ##
-- [**How to install the firmware**](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware)
+- [**How to install the firmware**](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware)  
+
+- [**First steps basic guide**](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides)
 
 - [**Octoprint settings**](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint)
 
