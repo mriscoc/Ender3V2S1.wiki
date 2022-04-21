@@ -1,5 +1,14 @@
 Many calibrations, bed tramming, z-offset, mesh leveling could be affected by temperature, more on some printers than others. If your printer does not have hardware modifications (stock) you can use the firmware as it is. If you made any hardware changes (bed, hot-end, fan duct, etc.) you must adjust some physical parameters.
 
+## Physical preparation
+If you modified your printer with a custom fan duct, your probe (CR/3D/BLTouch) has other offsets than stock or maybe you have a bigger bed or axis, you could require some physical adjustments.
+1. Set you physical dimensions (Min/Max X/Y/Z Positions and Bed size) (`Advanced / Physical settings`).
+2. Set your probe offsets (`Advanced / Probe settings`).
+3. If you have a CRTouch, disable HS mode if you intend to use a mesh larger than 5x5.
+4. Set your mesh inset (`Advanced / Mesh leveling / Mesh inset`) according to your physical dimensions and probe offsets, you can automatically do it pressing Maximize area and then Center area.
+5. If you have a Runout sensor, configure the active mode (`Advanced / Filament Setting /Runout Active`).
+6. Store your settings.
+
 ## Basic calibrations
 1. Preheat your printer (`Prepare / Preheat`) and wait for thermal stabilization.
 2. Do Bed Tramming ([`Prepare / Bed Tramming`](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu))
@@ -7,9 +16,13 @@ Many calibrations, bed tramming, z-offset, mesh leveling could be affected by te
 4. Build a mesh leveling (`Prepare` / [`Build mesh`](https://github.com/mriscoc/Ender3V2S1/wiki/Manual-Mesh) - [`Auto level`](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch))
 
 ## Extended calibrations
-1. Physical settings (Min/Max X/Y/Z Positions and Bed size) (`Advanced / Physical settings`)
-2. Hotend and bed PID (`Advanced / Hotend-Bed PID`)
-3. Steps calibration (`Control / Motion / Steps`)
+1. Hotend and bed PID (`Advanced / Hotend-Bed PID`)
+2. Material Preheats temperatures (`Control / Temperatures / Preheat`)
+3. Axes Maximum Speeds, Acceleration, Jerk (`Control / Motion`)
+4. Steps calibration (`Control / Motion / Steps`)
+5. Park position (`Advanced / Park Heat`)
+6. Set the filament length between your runout sensor and extruder (`Advanced / Filament Setting / Runout Dist`)
+7. Load and Unload filament length (`Advanced / Filament Setting / Load/Unload`)
 
 ## Software configurations
 1. [Slicer start/stop G-code scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)
