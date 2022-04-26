@@ -34,3 +34,7 @@ It is not necessary to add any code to your start g-code script, but for Super/P
 M207 F{ retract_speed[0] * 60} S[retract_length_0] Z[retract_lift_0]
 M208 F{ deretract_speed[0] * 60} S[retract_restart_extra_0]
 ```
+
+Teaching Tech video about of firmware retraction feature: <https://youtu.be/T4N59u4wm-Y>   
+  
+[![Teaching Tech video about of firmware retraction feature](https://img.youtube.com/vi/T4N59u4wm-Y/sddefault.jpg)](https://youtu.be/T4N59u4wm-Y)
