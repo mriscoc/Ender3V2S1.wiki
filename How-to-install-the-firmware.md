@@ -14,6 +14,7 @@ Download the latest binary from the **[release page](https://github.com/mriscoc/
 8. Make the PID adjust and put the other [calibration parameters](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides)
 
 ## Manual installation for Ender3 S1 with the STM32F4 SoC
+Currently the STM32F4 support is experimental and a preliminar precompiled F4 binary can be found here: https://github.com/mriscoc/Ender3V2S1/issues/128
 
 If the printer ignores the .bin file at the root of the SD card then try same as for the F1 version but:  
 1. ... 
