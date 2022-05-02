@@ -6,7 +6,7 @@ This is only a general suggestion; the exact parameters depend on your hardware 
 ```g-code
 M501; Read values from EEPROM
 M201 X500.00 Y500.00 Z100.00 E5000.00 ;Setup machine max acceleration
-M203 X500.00 Y500.00 Z10.00 E50.00 ;Setup machine max feedrate
+M203 X500.00 Y500.00 Z20.00 E50.00 ;Setup machine max feedrate
 M204 P500.00 R1000.00 T500.00 ;Setup Print/Retract/Travel acceleration
 M205 X8.00 Y8.00 Z0.40 E5.00 ;Setup Jerk
 M220 S100 ;Reset Feedrate
@@ -48,7 +48,7 @@ M84 X Y E ;Disable all steppers but Z
 ```g-code
 M501; Read values from EEPROM
 M201 X500.00 Y500.00 Z100.00 E5000.00 ;Setup machine max acceleration
-M203 X500.00 Y500.00 Z10.00 E50.00 ;Setup machine max feedrate
+M203 X500.00 Y500.00 Z20.00 E50.00 ;Setup machine max feedrate
 M204 P500.00 R1000.00 T500.00 ;Setup Print/Retract/Travel acceleration
 M205 X8.00 Y8.00 Z0.40 E5.00 ;Setup Jerk
 M220 S100 ;Reset Feedrate
