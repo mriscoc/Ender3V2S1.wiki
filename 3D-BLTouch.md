@@ -1,4 +1,4 @@
-The BL/3D/CRTouch is an electronic probe that allows to correct the surface imperfections of the bed, that do not avoid to you of do the [**bed tramming**](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu), but can help to do it very simple.
+The BL/3D/CRTouch is an electronic probe that allows to correct the surface imperfections of the bed, that does not avoid to you of do the [**bed tramming**](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu), but can help to do it very simple.
 
 Place the BL/3D/CRTouch following this guide:
    
