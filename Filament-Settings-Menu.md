@@ -3,6 +3,7 @@ The filament settings menu allows to setup advanced features for filament manage
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/filament-settings1.jpg)
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/filament-settings2.jpg)
 
-You can use the run-stop diagnostic page for debugging the sensor. When the filament is inside of the sensor you will get a TRIGGERED status, without filament the status is open, if the behavior is inverted change the Runout Active from LOW to HIGH. Remember that the printer will continue to print until a Runout distance is reached.  
+## Run-out sensor
+You can use the end-stop diagnostic page (`Advanced / EndStop Diagnostics`) for debugging the sensor. When the filament is inside of the sensor you will get a TRIGGERED status, without filament the status is open, if the behavior is inverted change the Runout Active from LOW to HIGH. Remember that the printer will continue to print until a Runout distance is reached.  
   
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/endstops-diagnostic.jpg)
