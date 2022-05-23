@@ -1,12 +1,9 @@
-### DACAI screen units don't support G-code preview
-The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens can't display the G-code preview due to the lack of support in their display firmware, if you have a DACAI screen you will get something similar to this:
-
-![No-preview-in-DACAI](https://user-images.githubusercontent.com/2745567/159108705-46486467-bce8-4719-b7b1-27cb594b0e6d.jpg)
-
 This firmware allows to show a preview of g-codes that have a thumbnail (maximum of 20kbytes)
 automatically embedded using a script in the slicer. **Warning!** if you send
 the g-code file to the µSD using Octoprint, the thumbnail and any other
-information additional to pure g-code could be stripped.
+information additional to pure g-code could be stripped. For test if your firmware and screen are capable of show a preview
+use this [gcode test file](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/slicer%20scripts/cura/SimpleCuraTest.gcode)
+(use right-click and select `save link as...`)
 
 CHEP video review of the g-code preview feature: <https://youtu.be/Q-OA9_t9bGc>   
   
@@ -20,7 +17,12 @@ First download the **correct** script/plugin:
 * [Prusa/Super Slicer](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
 * [Cura](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/CreateJPEGThumbnail.py)
 
-Use right-click and select "**save link as...**"
+Use right-click and select "**save link as...**" and follow the procedure described here: [Installing the script](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview#install-the-scriptplugin)
+
+### DACAI screen units don't support G-code preview
+The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens can't display the G-code preview due to the lack of support in their display firmware, if you have a DACAI screen you will get something similar to this:
+
+![No-preview-in-DACAI](https://user-images.githubusercontent.com/2745567/159108705-46486467-bce8-4719-b7b1-27cb594b0e6d.jpg)
 
 ## Install the script/plugin  
 
