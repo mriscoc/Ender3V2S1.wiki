@@ -1,5 +1,7 @@
 Download the latest binary from the **[release page](https://github.com/mriscoc/Ender3V2S1/releases/latest)**.
 
+Firmware versions explained: https://github.com/mriscoc/Ender3V2S1/wiki#versions
+
 ## Manual installation for Ender3 V2 and S1 with STM32F1 SoC  
 
 1. Insert a blank and MBR, FAT32 and 4096 allocation unit formatted µSD in your PC/Mac
