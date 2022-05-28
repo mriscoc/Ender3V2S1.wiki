@@ -1,6 +1,6 @@
 This firmware implements some special custom g-codes to allow you to configure parameters not available in normal standard Marlin g-codes.
 
-* **C11 En Rn Gn Bn** : colorize UI elements
+* **C11 En Rn Gn Bn** : colorize UI elements (C11 E0 to update the screen)
 * **C29 Nn Tn** : set amount of grid points of the mesh leveling and the probing temperature
 * **C100 Xn Yn Zn** : setup minimum physical limits
 * **C101 Xn Yn Zn** : setup maximum physical limits
