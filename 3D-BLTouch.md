@@ -45,6 +45,7 @@ Put in the **start Gcode script** of the slicer (Cura, Simplify, Prusaslicer, Su
 G28 ; Home all axes
 M420 S1 Z2 ; Use mesh level upto 2 mm
 ```
+Z2 is for set fade height to 2, so leveling correction is active only the first 2mm. S1 enables the leveling system (only if a valid mesh exists in RAM), S0 disables the leveling system, more info in [Marlin Docs](https://marlinfw.org/docs/gcode/M420.html).
 
 >  **Note**: if you have your printer connected to Octoprint, and you try to print a g-code with the `M420` without 
 a valid mesh you can get an `M112` error. Please follow [this guide](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Octoprint#error-handling)
