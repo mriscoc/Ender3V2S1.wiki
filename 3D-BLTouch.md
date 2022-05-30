@@ -27,7 +27,7 @@ The latest version of this firmware implements the Z Probe Wizard
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/z-probe-wizard.jpg)  
 
 You can easily adjust the Z offset following these steps:
-1. If you didn't do it before, level the bed with the leveling knobs, you can use the menu [Prepare/Manual Leveling (Bed tramming)](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Manual-leveling-(leveling-bed-corners)-menu)
+1. If you didn't do it before, level the bed with the leveling knobs, you can use the menu [Prepare/Bed tramming](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu)
 1. Go to menu Prepare / `Z Probe Wizard`
 1. Choose `Move Z to Home`, the printer will do an auto home and move the nozzle to the center of the bed, then the nozzle will
    go down to the current 0 position.
@@ -53,6 +53,10 @@ to change the error handing in Octoprint.
 
 If the mesh level compensation is enabled while printing you can see the color change in the z-offset icon:   
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-status.jpg)   
+
+Some S1 users have accuracy problems with the CRTouch, 3DJurney has an [excellent guide for get a perfect first layer](https://www.printables.com/model/213992-perfect-1st-layers-ender-3-v2-ender-3s1-ender-3s1-).
+
+
    
 ## High speed mode video   
 [![Watch the video](https://img.youtube.com/vi/qzYJC2AHbW8/maxresdefault.jpg)](https://youtu.be/qzYJC2AHbW8)
