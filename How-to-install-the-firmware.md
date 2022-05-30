@@ -21,7 +21,7 @@ If the printer ignores the .bin file at the root of the SD card then try the sam
 2. Copy the .bin file to a folder named STM32F4_UPDATE on the root of the card  
 3. ...
 
-## Manual installation for Ender3 V2 with the BTT SRK Mini E3 V3
+## Manual installation for Ender3 V2/S1 with the BTT SRK Mini E3 V3
 Caution, the BTT SRK Mini E3 V3 board needs a [screen adapter](https://oshwlab.com/mackj12345/skr-mini-to-ender-3-v2-dwin-dispaly-adapter).  
 For flash the firmare to this board you need to rename the firmware file to `firmware.bin` 
 
