@@ -1,7 +1,7 @@
 Many calibrations, bed tramming, z-offset, mesh leveling could be affected by temperature, more on some printers than others. If your printer does not have hardware modifications (stock) you can use the firmware as it is. If you made any hardware changes (bed, hot-end, fan duct, etc.) you must adjust some physical parameters.
 
 ## Physical preparation
-If you modified your printer with a custom fan duct, your probe (CR/3D/BLTouch) has other offsets than stock or maybe you have a bigger bed or axis, you could require some physical adjustments.
+If you modified your printer with a custom fan duct, your probe ([CR/3D/BLTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch)) has other offsets than stock or maybe you have a bigger bed or axis, you could require some physical adjustments.
 1. Set you physical dimensions (Min/Max X/Y/Z Positions and Bed size) (`Advanced / Physical settings`). Check if you need to correct the parking position (`Advanced / Park Head`).
 2. Set your probe offsets (`Advanced / Probe settings`).
 3. If you have a CRTouch, disable HS mode if you intend to use a mesh larger than 5x5.
