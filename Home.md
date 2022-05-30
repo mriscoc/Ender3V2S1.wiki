@@ -140,11 +140,12 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * C100 X### Y### to setup minimum limits
 * C101 X### Y### z### to setup maximum limits
 * C102 X### Y### to setup bed size
+* C104 U1 T### : unlock the maximum hotend temperature
 * C125 X### Y### z### to setup the park position
 * C412 M# set run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)
 * C510 to lock/unlock the screen (C510 U1 to unlock)
 * C562 E# to invert the Extruder (E1 to invert)
-* C851 M### F#### to set probing margin, Z feed rate
+* C851 L### R### F### B### S### : set probing mesh inset (Left, Right, Front, Back) in mm (M) and probe Z feed speed (F) in cm/s
 
 <img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg" width="270" height="480" /> 
 
