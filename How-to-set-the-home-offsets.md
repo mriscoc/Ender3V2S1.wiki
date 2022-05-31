@@ -19,7 +19,7 @@ indicators in the display.
 
 Changing Home offsets is an easy way to fix the home position but it is not the
 optimum and also it carries some problems with the probing area and when the printing
-volume is customized, but maybe that methos is preferred because not all firmware
+volume is customized, but maybe that method is preferred because not all firmware
 allows change the physical settings without recompile it, indeed, home offsets
 can reduce the printing area when it is misused.
 
