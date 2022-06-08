@@ -100,13 +100,12 @@ to get an image and the data of the mesh leveling for manual mesh or bltouch.
 ```
 M155 S30  ; set temperature reporting delay, use a value longer than the time it takes for your leveling command to complete.
 @BEDLEVELVISUALIZER  ; instruct plugin to start recording responses from printer.
+G28 XYO   ; Do an optional XY home
 G28 Z     ; Do a Z home
 G29       ; Take a bed leveling mesh.
 M155 S3   ; set the temperature reporting delay back to a shorter time span.
 ```
-
-If nothing happens when you press the `Update` plugin's button you must to do first an autohome. If you want just to see your previously taken mesh change the `G29` by `M420 V`
-
+For UBL version change the `G29` for `G29 P1` to get a new mesh. If you want just to see your previously taken mesh change the `G29` for `M420 V`
 
 ## EEPROM editor
 This firmware is compatible with the Octoprint plugin
