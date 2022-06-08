@@ -70,6 +70,14 @@ Before connection to printer is closed
 ```gcode
 M117 Octoprint was disconnected
 ```
+## Protocol fine tuning
+For proper indicate to printer that a job was cancelled from the Octoprint console
+the G-code M524 must be sent instead of M25 (Pause). Go to `Octoprint Settings` / `Printer` /
+`Serial Connection` / `Firmware & protocol` and scroll down to `Protocol fine tuning`.
+Then change SD Cancel Command to [`M524`](https://marlinfw.org/docs/gcode/M524.html)
+
+![image](https://user-images.githubusercontent.com/2745567/172641997-5d338cb3-8404-434f-b34e-5dd49b4bfe1f.png)
+
 ## Error Handling
 If you are getting a **M112** kill error on your printer, change the error
 handling settings in Octoprint:  
