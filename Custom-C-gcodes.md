@@ -1,4 +1,4 @@
-This firmware implements some special custom g-codes to allow you to configure parameters not available in normal standard Marlin g-codes.
+This firmware implements some special custom g-codes to allow you to configure parameters not available in normal standard Marlin g-codes. You need to use a host/terminal with support for non-standard G-codes.
 
 * **C11 En Rn Gn Bn** : colorize UI elements (C11 E0 to update the screen)
 * **C29 Nn Tn** : set amount of grid points of the mesh leveling and the probing temperature
@@ -14,4 +14,3 @@ This firmware implements some special custom g-codes to allow you to configure p
 * **C851 Ln Rn Fn Bn Sn** : set probing mesh inset (Left, Right, Front, Back) in mm (M) and probe Z feed speed (F) in cm/s
 
 After changing any parameter, send an M500 to save to EEPROM and make it permanent.
-You need to use a host/terminal with support for non-standard G-codes.
