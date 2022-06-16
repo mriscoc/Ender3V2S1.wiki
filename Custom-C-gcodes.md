@@ -14,3 +14,4 @@ This firmware implements some special custom g-codes to allow you to configure p
 * **C851 Ln Rn Fn Bn Sn** : set probing mesh inset (Left, Right, Front, Back) in mm (M) and probe Z feed speed (F) in cm/s
 
 After changing any parameter, send an M500 to save to EEPROM and make it permanent.
+You need to use a host/terminal with support for non-standard G-codes.
