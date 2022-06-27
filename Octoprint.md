@@ -21,6 +21,7 @@ It is important that you disable the +V pins as indicated in the next picture.
 
 ![USB +V disabling](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/USB-disable-V.png)
 
+## High speed serial communication
 This firmware has a highspeed serial connection, please change the **Baudrate**
 to AUTO or 250000 bps in host software as Octoprint.  
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-serialconnection.png)
