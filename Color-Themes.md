@@ -1,20 +1,20 @@
 ## How to apply a color theme   
 
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/Select_Colors.jpg)    
-
-You can change the color of many UI elements going to the "Select color" sub
+You can change the color of many UI elements by going to the "Select color" sub
 menu in "Advanced Settings" or loading a g-code file with special color
-commands, after change a color you must to save settings to the EEPROM to make
+commands, after changing a color you must save settings to the EEPROM to make
 it permanent. If you want to apply a color theme, download the g-code file and
 "print" it, if you like the colors, make them permanent, saving the settings in
-the Control menu.  
-
-It is possible also, embed this special color codes inside of a normal g-code
+the Control menu.
+  
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/Select_Colors.jpg)    
+  
+It is possible to embed these special color codes inside of a normal g-code
 file to, for example, to use the background color of the screen as an indicator
 of the status of the print.
 
 ### Structure of the C11 g-code:
-```
+```gcode
 C11 En Rn Gn Bn
 ```
 En: n refers to an UI element.   
@@ -26,14 +26,14 @@ the red and blue color can go from 0 to 31, and the green color from 0 to 63.
 # Theme files
 You can change the UI element's color by "printing" a theme file, but you must
 first save that file on your µSD card using a PC, you couldn't use Octoprint
-for print o upload a theme file.   
+to print o upload a theme file.   
 
 ## Default Theme
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/Print_Process.jpg)    
 
 [Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/default_theme.gcode)   
 
-```
+```gcode
 ;Default theme file
 ;
 C11 E2  R1 G2 B1     ;Screen Background
@@ -64,7 +64,7 @@ M997 ;Reboot
 
 [Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/red_theme.gcode)   
 
-```
+```gcode
 ;Red Theme file
 ;
 C11 E2  R15 G0 B0    ;Screen Background
@@ -93,7 +93,7 @@ C11 E0  ;Preview changes
 
 [Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/green_theme.gcode)   
 
-```
+```gcode
 ;Green Theme file
 ;
 C11 E2  R0 G20 B0    ;Screen Background
@@ -117,12 +117,13 @@ C11 E19 R18 G63 B10  ;Coordinate value;
 ;
 C11 E0  ;Preview changes
 ```
+
 ## Blue Theme
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/Blue.jpg)   
 
 [Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/blue_theme.gcode)   
 
-```
+```gcode
 ;Blue theme file
 ;
 C11 E2  R2 G4 B6     ;Screen Background
@@ -146,12 +147,13 @@ C11 E19 R18 G63 B31  ;Coordinate value
 ;
 C11 E0  ;Preview changes
 ```
+
 ## Gray Theme
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/Gray.jpg)   
 
 [Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/gray_theme.gcode)   
 
-```
+```gcode
 ;Gray theme file
 ;
 C11 E2  R4 G8 B4     ;Screen Background
@@ -172,6 +174,34 @@ C11 E16 R31 G63 B31  ;Percent Text
 C11 E17 R10 G20 B10  ;Bar Fill
 C11 E18 R26 G52 B26  ;Indicator value
 C11 E19 R26 G52 B26  ;Coordinate value;
+;
+C11 E0  ;Preview changes
+```
+
+## User contribution Themes
+Open a text editor, copy and paste the theme G-code commands, save the file with as .gcode or .gco extension.
+### MrBamse purple theme:
+```gcode
+;Purple Theme File
+;
+C11 E2  R15 G0 B14      ;Screen Background
+C11 E3  R30 G0 B30      ;Cursor
+C11 E4  R0  G0 B0       ;Title Background
+C11 E5  R31 G63 B31     ;Title Text
+C11 E6  R31 G63 B31     ;Text
+C11 E7  R30 G0 B30      ;Selected
+C11 E8  R20 G0 B20      ;Split Line
+C11 E9  R30 G0 B30      ;Highlight
+C11 E10 R20 G0 B20      ;Status Background
+C11 E11 R31 G63 B31     ;Status Text
+C11 E12 R6  G15 B8      ;Popup Background
+C11 E13 R26 G53 B26     ;Popup Text
+C11 E14 R30 G0 B15      ;Alert Background
+C11 E15 R31 G56 B15     ;Alert Text
+C11 E16 R31 G63 B31     ;Percent Text
+C11 E17 R30 G0 B30      ;Bar Fill
+C11 E18 R31 G63 B31     ;Indicator value
+C11 E19 R31 G63 B31     ;Coordinate value
 ;
 C11 E0  ;Preview changes
 ```
