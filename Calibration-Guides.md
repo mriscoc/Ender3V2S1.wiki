@@ -2,7 +2,7 @@ Many calibrations, bed tramming, z-offset, mesh leveling could be affected by te
 
 ## Physical preparation
 If you modified your printer with a custom fan duct, your probe ([CR/3D/BLTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch)) has other offsets than stock or maybe you have a bigger bed or axis, you could require some physical adjustments.
-1. Set you physical dimensions (Min/Max X/Y/Z Positions and Bed size) (`Advanced / Physical settings`). Check if you need to correct the parking position (`Advanced / Park Head`).
+1. Set your physical dimensions (Min/Max X/Y/Z Positions) before changing the Bed size (`Advanced / Physical settings`). Check if you need to correct the parking position (`Advanced / Park Head`).
 2. Set your probe offsets (`Advanced / Probe settings`).
 3. If you have a [CRTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch#notes-about-crtouch), disable HS mode if you intend to use a mesh larger than 5x5.
 4. Set your mesh inset (`Advanced / Mesh leveling / Mesh inset`) according to your physical dimensions and probe offsets, you can automatically do it pressing Maximize area and then Center area.
