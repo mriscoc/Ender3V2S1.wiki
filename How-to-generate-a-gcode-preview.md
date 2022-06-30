@@ -17,7 +17,40 @@ First download the **correct** script/plugin:
 * [Prusa/Super Slicer](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
 * [Cura](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/CreateJPEGThumbnail.py)
 
-Use right-click and select "**save link as...**" and follow the procedure described here: [Installing the script](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview#install-the-scriptplugin)
+Use right-click and select "**save link as...**" open the file with a text editor, compare with the file from here and follow the
+procedure described here: [Installing the script](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview#install-the-scriptplugin)
+
+**Header from the Prusa / Super Slicer script**:
+```python
+#!/usr/bin/python3
+
+# ------------------------------------------------------------------------------
+# Prusa / Super Slicer post-processor script for the Professional Firmware
+# URL: https://github.com/mriscoc/Ender3V2S1
+# Miguel A. Risco-Castillo
+# version: 1.5
+# date: 2022/05/29
+#
+# Contains code from the jpg re-encoder thumbnail post processor script:
+# github.com/alexqzd/Marlin/blob/Gcode-preview/Display%20firmware/gcode_thumb_to_jpg.py
+# ------------------------------------------------------------------------------
+...
+```
+
+**Header from the Cura script**:
+```python
+#------------------------------------------------------------------------------
+# Cura JPEG Thumbnail creator
+# Professional firmware for Ender3v2
+# Miguel A. Risco-Castillo
+# version: 1.4
+# date: 2022-05-18
+#
+# Contains code from:
+# https://github.com/Ultimaker/Cura/blob/master/plugins/PostProcessingPlugin/scripts/CreateThumbnail.py
+#------------------------------------------------------------------------------
+...
+```
 
 ### DACAI screen units don't support G-code preview
 The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens can't display the G-code preview due to the lack of support in their display firmware, if you have a DACAI screen you will get something similar to this:
