@@ -17,45 +17,8 @@ First download the **correct** script/plugin:
 * [Prusa/Super Slicer](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
 * [Cura](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/CreateJPEGThumbnail.py)
 
-Use right-click and select "**save link as...**" open the file with a text editor, compare with the file from here and follow the
-procedure described at: [Installing the script](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview#install-the-scriptplugin)
-
-**Header from the Prusa / Super Slicer script**:
-```python
-#!/usr/bin/python3
-
-# ------------------------------------------------------------------------------
-# Prusa / Super Slicer post-processor script for the Professional Firmware
-# URL: https://github.com/mriscoc/Ender3V2S1
-# Miguel A. Risco-Castillo
-# version: 1.5
-# date: 2022/05/29
-#
-# Contains code from the jpg re-encoder thumbnail post processor script:
-# github.com/alexqzd/Marlin/blob/Gcode-preview/Display%20firmware/gcode_thumb_to_jpg.py
-# ------------------------------------------------------------------------------
-...
-```
-
-**Header from the Cura script**:
-```python
-#------------------------------------------------------------------------------
-# Cura JPEG Thumbnail creator
-# Professional firmware for Ender3v2
-# Miguel A. Risco-Castillo
-# version: 1.4
-# date: 2022-05-18
-#
-# Contains code from:
-# https://github.com/Ultimaker/Cura/blob/master/plugins/PostProcessingPlugin/scripts/CreateThumbnail.py
-#------------------------------------------------------------------------------
-...
-```
-
-### DACAI screen units don't support G-code preview
-The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens can't display the G-code preview due to the lack of support in their display firmware, if you have a DACAI screen you will get something similar to this:
-
-![No-preview-in-DACAI](https://user-images.githubusercontent.com/2745567/159108705-46486467-bce8-4719-b7b1-27cb594b0e6d.jpg)
+Use right-click and select "**save link as...**" open the file with a text editor, compare with the file posted here and follow the
+procedure described bellow.
 
 ## Install the script/plugin  
 
@@ -98,7 +61,56 @@ Because the printer does not have the preview data if you print from Octoprint, 
 
 ![Slicer Thumbnails](https://plugins.octoprint.org/assets/img/plugins/prusaslicerthumbnails/screenshot_thumbnail.png)
 
-## Notes for MAC users and Prusa/Super Slicer
+## Troubleshooting
+
+Open your script file with a text editor and compare with the posted file maybe it is corrupt.
+
+**Header from the Prusa / Super Slicer script**:
+```python
+#!/usr/bin/python3
+
+# ------------------------------------------------------------------------------
+# Prusa / Super Slicer post-processor script for the Professional Firmware
+# URL: https://github.com/mriscoc/Ender3V2S1
+# Miguel A. Risco-Castillo
+# version: 1.5
+# date: 2022/05/29
+#
+# Contains code from the jpg re-encoder thumbnail post processor script:
+# github.com/alexqzd/Marlin/blob/Gcode-preview/Display%20firmware/gcode_thumb_to_jpg.py
+# ------------------------------------------------------------------------------
+...
+```
+
+**Header from the Cura script**:
+```python
+#------------------------------------------------------------------------------
+# Cura JPEG Thumbnail creator
+# Professional firmware for Ender3v2
+# Miguel A. Risco-Castillo
+# version: 1.4
+# date: 2022-05-18
+#
+# Contains code from:
+# https://github.com/Ultimaker/Cura/blob/master/plugins/PostProcessingPlugin/scripts/CreateThumbnail.py
+#------------------------------------------------------------------------------
+...
+```
+
+Open a terminal and confirm that your Python installation is ok:
+```
+>python -V
+Python 3.10.4
+```
+Check if you have Pillow installed:
+```
+>pip3 list Pillow
+Package Version
+------- -------
+Pillow  9.1.1
+```
+
+### MAC users and Prusa/Super Slicer
 
 Most Macs come with python2 installed from factory, which does not incorporate pip. Users are required to install python3, which ships with pip3.
 
@@ -122,9 +134,13 @@ This path will then need to be copied into the post processing section of PrusaS
 
 All in one line.
 
-## QR code screen glitches
+### QR code screen glitches
 If you get a screen as the image then you have an incompatible font in your screen unit. You can try to correct
 this, flashing your screen unit with a compatible display asset: https://github.com/mriscoc/Ender3V2S1/wiki/How-to-update-the-display 
 
 ![QRGlitches](https://user-images.githubusercontent.com/2745567/163877924-c8e3af32-ba6c-4a72-944a-1c3d15870c98.png)
 
+### DACAI screen units don't support G-code preview
+The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens can't display the G-code preview due to the lack of support in their display firmware, if you have a DACAI screen you will get something similar to this:
+
+![No-preview-in-DACAI](https://user-images.githubusercontent.com/2745567/159108705-46486467-bce8-4719-b7b1-27cb594b0e6d.jpg)
