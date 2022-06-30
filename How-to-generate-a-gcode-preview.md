@@ -18,7 +18,7 @@ First download the **correct** script/plugin:
 * [Cura](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/CreateJPEGThumbnail.py)
 
 Use right-click and select "**save link as...**" open the file with a text editor, compare with the file from here and follow the
-procedure described here: [Installing the script](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview#install-the-scriptplugin)
+procedure described at: [Installing the script](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview#install-the-scriptplugin)
 
 **Header from the Prusa / Super Slicer script**:
 ```python
