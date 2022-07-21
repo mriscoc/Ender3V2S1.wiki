@@ -14,7 +14,8 @@ It is not necessary to disconnect the z-endstop.
 ![](https://marlin.crc.id.au/images/bltouch_hookup_ender3_v2.jpg)
 
 If you can't home Z (see the video below) re-check the wires connection of the probe specially the white wire.  
-https://user-images.githubusercontent.com/2745567/180284071-e6979c6a-48ae-4463-9b30-bca0411bf4b7.mp4
+
+[![BLTouch_bad_connection](https://user-images.githubusercontent.com/2745567/180285415-fe12c26d-50dd-4f1a-bf82-5e71c8b48a34.jpg)](https://user-images.githubusercontent.com/2745567/180284071-e6979c6a-48ae-4463-9b30-bca0411bf4b7.mp4)
 
 ## Noozle to Probe Offset
 The NOZZLE_TO_PROBE_OFFSET X and Y values are defined for the support:
