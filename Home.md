@@ -1,5 +1,5 @@
 # Welcome to the best Ender 3 V2/S1 firmware
-This firmware is based on Marlin, has been optimized and has enhancements for the Creality Ender 3 V2/S1 printer. This is an **universal firmware** that can be used in both RET6 and RCT6 SoC STM32FX chips that have 256k or 512k Flash memory. 
+This firmware is based on Marlin, has been optimized and has enhancements for the Creality Ender 3 V2/S1 printer. This is an **universal firmware** that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory. 
 
 ## Versions
 - **Ender 3v2 Manual Mesh**: if you have the Ender 3v2 near to stock then use this version.
