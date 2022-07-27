@@ -28,7 +28,7 @@ to AUTO or 250000 bps in host software as Octoprint.
 
 ## Octoprint gcode scripts
 For propper use of this firmware and [Octoprint](https://docs.octoprint.org/en/master/features/gcode_scripts.html), use these G-code scripts
-to configurate your Octoprint installation.  
+to configure your Octoprint installation.  
   
 ![Octoprint-config1](https://user-images.githubusercontent.com/2745567/112699361-a7009980-8e59-11eb-91b8-055196d79a94.jpg)
 
