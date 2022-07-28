@@ -1,4 +1,4 @@
-This firmware allows to show a preview of g-codes that have a thumbnail (maximum of 20kbytes)
+This firmware allows to show a preview (DWIN screens) of g-codes that have a thumbnail (maximum of 20kbytes)
 automatically embedded using a script in the slicer. **Warning!** if you send
 the g-code file to the µSD using Octoprint, the thumbnail and any other
 information additional to pure g-code could be stripped. For test if your firmware and screen are capable of show a preview
