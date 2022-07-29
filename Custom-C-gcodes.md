@@ -1,4 +1,4 @@
-This firmware implements some special custom g-codes to allow you to configure parameters not available in normal standard Marlin g-codes. You need to use a host/terminal with **support for non-standard** G-codes.
+This firmware implements some special custom g-codes to allow you to configure parameters not available in normal standard Marlin g-codes. You need to use a host/terminal with **support for non-standard** G-codes or create a .gcode file and "print" it.
 
 > Pronterface currently doesn't support non-standard G-codes.
 
