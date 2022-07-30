@@ -3,7 +3,7 @@ This firmware implements some special custom g-codes to allow you to configure p
 > Pronterface currently doesn't support non-standard G-codes.
 
 * **C11 En Rn Gn Bn** : colorize UI elements (C11 E0 to update the screen)
-* **C29 Nn Tn** : set amount of grid points of the mesh leveling and the probing temperature
+* **C29 Ln Rn Fn Bn Nn Tn** : set probing mesh inset (Left, Right, Front, Back) in mm (M); amount of grid points of the mesh leveling and the probing temperature
 * **C100 Xn Yn Zn** : setup minimum physical limits
 * **C101 Xn Yn Zn** : setup maximum physical limits
 * **C102 Xn Yn** : setup bed size
@@ -13,6 +13,6 @@ This firmware implements some special custom g-codes to allow you to configure p
 * **C412 Mn** : set run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)
 * **C510 Un** : lock/unlock the screen (C510 U1 to unlock)
 * **C562 En** : invert the Extruder (E1 to invert)
-* **C851 Ln Rn Fn Bn Sn** : set probing mesh inset (Left, Right, Front, Back) in mm (M) and probe Z feed speed (F) in cm/s
+* **C851 Sn** : Set probe Z feed speed (F) in cm/s
 
 After changing any parameter, send an M500 to save to EEPROM and make it permanent.
