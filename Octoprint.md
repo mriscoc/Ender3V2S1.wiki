@@ -6,7 +6,7 @@ with the plugin *Meatpack* and it is unnecessary due to the higher communication
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-serialconnection.png)
 
 ## Display print progress
-For be able to see the printing screen yu must to configure the [Octoprint G-code scripts](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint#octoprint-gcode-scripts).
+Before you can view the print screen in Octoprint prints, you must configure the  [Octoprint G-code scripts](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint#octoprint-gcode-scripts).
 Octoprint users can install: <https://plugins.octoprint.org/plugins/m73progress/>
 for update the progress bar and Print time when print from host or if you slice
 with Cura, you can use the Cura plugin **Display Progress on LCD** and select M73
