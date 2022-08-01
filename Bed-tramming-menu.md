@@ -19,4 +19,9 @@ If you continue to have a problematic test, disable the HS mode or decrease the 
 If nothing helps then your BLTouch could be incompatible with this firmware or the standard connectivity, some users have success re-routing the sensor wires to the z-end stop connector and recompile the firmware for that connection.
 
 #### Note2:
-If your printer has a BLTouch, now there are new ways to do the first bed leveling (leveling bed corners) you will find the bed tramming wizard, it can help you with the tramming procedure. Finally, if you have a terminal (Octoprint or Pronterface) you can use the g-code G35 and the printer will tell you how to move the knobs
+If your printer has a BLTouch, now there are new ways to do the first bed leveling (leveling bed corners) you will find the bed tramming wizard, it can help you with the tramming procedure. Finally, if you have a terminal (Octoprint or Pronterface) you can use the g-code G35 and the printer will tell you how to move the knobs.  
+
+<img align="left" src="https://user-images.githubusercontent.com/2745567/182062178-ff1902b5-5f6e-4aa1-ba43-d4dd3b8d98e4.jpg">
+
+![279850689_3081613732168674_622025523347939854_n](https://user-images.githubusercontent.com/2745567/182062198-37848324-42c6-4375-a66a-ce0f5cea6f5f.jpg)
+
