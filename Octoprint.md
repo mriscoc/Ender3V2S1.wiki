@@ -1,3 +1,11 @@
+## High speed serial communication
+This firmware has a highspeed serial connection, please change the **Baudrate**
+to AUTO or 250000 bps in host software as Octoprint. This firmware is incompatible
+with the plugin Meatpack and it is unnecessary due to the increased communication speed. 
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-serialconnection.png)
+
+## Display print progress
+For be able to see the printing screen yu must to configure the [Octoprint G-code scripts](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint#octoprint-gcode-scripts).
 Octoprint users can install: <https://plugins.octoprint.org/plugins/m73progress/>
 for update the progress bar and Print time when print from host or if you slice
 with Cura, you can use the Cura plugin **Display Progress on LCD** and select M73
@@ -20,11 +28,6 @@ see here <https://community.octoprint.org/t/put-tape-on-the-5v-pin-why-and-how/1
 It is important that you disable the +V pins as indicated in the next picture.
 
 ![USB +V disabling](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/USB-disable-V.png)
-
-## High speed serial communication
-This firmware has a highspeed serial connection, please change the **Baudrate**
-to AUTO or 250000 bps in host software as Octoprint.  
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-serialconnection.png)
 
 ## Octoprint gcode scripts
 For propper use of this firmware and [Octoprint](https://docs.octoprint.org/en/master/features/gcode_scripts.html), use these G-code scripts
