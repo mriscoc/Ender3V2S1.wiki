@@ -10,7 +10,7 @@ Fig 1. Warped bed as seen with the Octoprint plugin Bed visualizer.
 <img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/Bed-visualizer.png" width="300" />
 
 ## Tramming Wizard:
-If your printer has a BLTouch, now there are new ways to do the first bed leveling (leveling bed corners) you will find the bed tramming wizard, it can help you with the tramming procedure. The hardcoded tolerance for the difference between the highest corner and the lowest corner is 0.05 mm  
+If your printer has a BLTouch, now there is new way to do the leveling bed corners, you will find the bed tramming wizard, it can help you with the tramming procedure. The hardcoded tolerance for the difference between the highest corner and the lowest corner is 0.05 mm  
 
 <img align="left" src="https://user-images.githubusercontent.com/2745567/182062178-ff1902b5-5f6e-4aa1-ba43-d4dd3b8d98e4.jpg">
 
