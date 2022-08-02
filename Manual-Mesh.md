@@ -7,7 +7,7 @@ next point. Do not forget to save the mesh at the end.
 
 Put in the **start Gcode script** of the slicer (Cura, Simplify, Prusaslicer,
 Superslicer, etc.) after the `G28` the commands:  
-```
+```gcode
 G28 ; Home all axes
 M420 S1 Z2 ; Use mesh level upto 2 mm
 ```
