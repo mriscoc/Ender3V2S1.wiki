@@ -47,18 +47,14 @@ M77 ; End print screen
 After print job is cancelled
 ```gcode
 M77 ; End print screen
-M117 Print was cancelled
-
 ;disable motors
 M84
-
 ;disable all heaters
 {% snippet 'disable_hotends' %}
 {% snippet 'disable_bed' %}
-
 ;disable fan
 M106 S0
-
+M117 Print was cancelled
 ```
 After print job is paused
 ```gcode
