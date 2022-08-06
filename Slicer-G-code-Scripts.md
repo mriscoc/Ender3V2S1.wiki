@@ -79,9 +79,27 @@ G92 E0
 {if max_layer_z < max_print_height}G1 Z{z_offset+min(max_layer_z+2, max_print_height)} F600{endif} ; Move print head up
 G1 X5 Y170 F{travel_speed*60} ; present print
 {if max_layer_z < max_print_height-10}G1 Z{z_offset+min(max_layer_z+70, max_print_height-10)} F600{endif} ; Move print head further up
+
 M140 S0 ; turn off heatbed
 M104 S0 ; turn off temperature
 M107 ; turn off fan
 M84 X Y E ; disable motors
 ```
 
+## Optional
+For run a mesh leveling on each print replace the line:
+```gcode
+M420 S1 Z2; Use Level Mesh up to 2mm;
+```
+With
+```gcode
+G29    ; Run mesh leveling on every print (non UBL)
+or
+G29 P1 ; Run mesh leveling on every print (UBL)
+```
+For load and tilt mesh leveling in UBL use:
+```gcode
+G29 L0 ; Load mesh from slot 0 (or use any other previously saved slot)
+G29 A  ; Activate UBL
+G29 J  ; Auto tilt mesh
+```
