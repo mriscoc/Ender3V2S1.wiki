@@ -1,9 +1,9 @@
 If you have the stock icons and display assets you don't need to update the display to use this firmware. Currently Creality provides three kinds of screen units:
 
-**Original Ender 3V2 DWIN display**  
+**DWIN display, originally found in Ender 3V2**  
 ![Ender3v2-DWIN](https://user-images.githubusercontent.com/2745567/156829365-a58a3afc-77e3-40b9-9e16-5edfe3073de8.jpg)
 
-**Original Ender 3S1 DACAI display** (Also used in some new Ender 3V2)  
+**DACAI display, originally found in Ender 3S1 ** (Also used in some new Ender 3V2)  
 ![Ender3S1-DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg)
   
 **SYNWIT display, currently update is not supported**  
