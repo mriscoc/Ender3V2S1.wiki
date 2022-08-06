@@ -9,8 +9,7 @@ If you have the stock icons and display assets you don't need to update the disp
 **SYNWIT display, currently update is not supported**  
 ![image](https://user-images.githubusercontent.com/2745567/163235004-1d3f1ed4-e149-4ca8-ae60-438df5f0b70a.png)
 
-The `DWIN_SET` display firmware / icon assets only apply to the Ender 3V2 original display, for the Ender 3S1 or
-DACAI screens you must to use the `private` display firmware / icon assets.
+The `DWIN_SET` display firmware / icon assets only apply to the DWIN display, for the DACAI screens, you should use the `private` display firmware / icon assets.
 
 # Display firmware, boot image and icons compilations
 This page list the display assets compilations compatible with [Professional firmware](https://github.com/mriscoc/Ender3V2S1/releases/latest) fork.
