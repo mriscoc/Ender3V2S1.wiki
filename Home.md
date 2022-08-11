@@ -27,7 +27,8 @@ Ender3v2-422-ManualMesh-**YYYYMMDD**.bin
   
 Where YYYYMMDD indicates the date of the build. 422 refers to the mainboard
 version **4.2.2**, and 427 is for the **4.2.7** mainboard version, if you got
-a **4.3.1** board use the 422 version. 
+a **4.3.1** board use the 422 version. SKRMINI version is currently for the
+BTT SKR Mini E3 V3 board (needs a screen adapter).
 
 ## Special versions
 There are special compiles (as V6/Volcano) here: https://github.com/mriscoc/Marlin_Configurations/releases  
@@ -46,9 +47,11 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 # Firmware features
 
 * Universal RCT6/RET6 Ender 3 V2/S1 Support
+* DWIN / DACAI screens support
 * Improved support for Manual Mesh and CR/3D/BLTouch
 * User configurable power lost recovery enabler
 * Manual and assisted bed tramming
+* Tramming Wizard for BL/3D/CRTouch versions
 * Long filename support with scroll
 * Baby Z-Stepping
 * Firmware Retract
@@ -88,18 +91,24 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Home submenu with individual axis homing
 * Enabled user setting for 115200 bauds (Creality Box compatibility)
 * Head parking before recovery after power failure
-* Offset icon change to show leveling status
+* Offset icon changes to show leveling status
 * Live end-stop diagnostic page
-* Move bed to front after cancel a print.
+* Move bed to front after cancelling a print.
 * Editable firmware retracts settings for Tune and filament settings menu
 * Print Statistics page accessible from the Advanced Settings menu
+* Toolbar with 11 configurable shortcuts actions.
+* Support in source code of control menus for LED lights as the Neopixel
 
 ![latest release](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif)
 
 ### Manual mesh
+* Assisted manual bed tramming
 * Assisted manual mesh leveling menu
 * Selectable mesh points from 2x2 to 9x9
 * Mesh viewer
+* Persistent Z-offset
+* Move Z to 0 and disable motors option
+* Mesh editor for fine tuning
 
 ### CR/3D/BLTouch
 * Safe Probe Z-Homing
@@ -109,13 +118,16 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Mesh viewer
 * Assisted tramming
 * Selectable mesh points from 2x2 to 9x9
-* Allows to the user to cancel an auto leveling process 
+* Allows the user to cancel an auto leveling process 
 * Increase Max Probe Offset and Probing Margin to 60 mm
 * M48 Probe Test to Probe Settings menu
 * Probe Stow/Deploy in Probe Settings menu
 * Option to disable HS mode for better compatibility with CRTouch
 * Option to change the Z Probe feed rate
 * Configurable Bed auto leveling temperature
+* Mesh editor for fine tuning
+* Automatic maximize leveling area
+* Automatic center leveling area
 
 >Use the 2x2 mesh to level you bed!
 
@@ -135,21 +147,22 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 ### Support for special nonstandard custom C G-Codes
 * Implemented C11 En Rn Gn Bn gcode for colorize UI elements
 * C108 to cancel screens waiting for user simple confirmation
-* C29 N# to set amount of grid points of the mesh leveling
+* C29 F### B### L### R### N# T# Mesh insets, amount of grid points and bed temperature of the mesh leveling
 * C100 X### Y### to setup minimum limits
 * C101 X### Y### z### to setup maximum limits
 * C102 X### Y### to setup bed size
-* C104 U1 T### : unlock the maximum hotend temperature
+* C104 U1 T### to unlock the hotend maximum temperature to ###°C (CAUTION) 
+* C115 Shows ProUI details
 * C125 X### Y### z### to setup the park position
 * C412 M# set run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)
 * C510 to lock/unlock the screen (C510 U1 to unlock)
 * C562 E# to invert the Extruder (E1 to invert)
-* C851 L### R### F### B### S### : set probing mesh inset (Left, Right, Front, Back) in mm (M) and probe Z feed speed (F) in cm/s
+* C851 S#### set probe Z feed rate
 
 <img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg" width="270" height="480" /> 
 
 ### Advanced settings menu
-* Home XYZ offsets menu
+* Advanced mesh leveling editing features
 * Probe offsets menu (BLTouch version)
 * Customizable park-head position
 * Customizable bed size and z heigh up to 999 x 999 x 999
@@ -161,8 +174,8 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Select Color Sub Menu
 * Beep/Sound enable/disable option
 * Selectable mesh point (BLTouch version)
-* Mesh viewer
 * Lock screen
+* End-stop diagnostics
 
 ### Special Octoprint / Host print support
 * High speed (250000 baud) serial communication
@@ -194,9 +207,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 **A lot of additions and fixes from Bugfix development branch**
 
 ## More info on the wiki pages ##
-- [**How to install the firmware**](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware)  
-
-- [**First steps basic guide**](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides)
+- [**How to install the firmware**](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware)
 
 - [**Octoprint settings**](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint)
 
@@ -206,4 +217,5 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 
 - [**How to apply a color theme**](https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes)
 
-https://user-images.githubusercontent.com/2745567/132629145-91b0f4f2-e3e5-4eff-98d4-196ad66ea8b6.mp4
+https://user-images.githubusercontent.com/2745567/143180943-f69f5967-34c1-421f-86a1-466ecccab97d.mp4
+
