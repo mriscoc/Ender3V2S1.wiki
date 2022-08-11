@@ -6,7 +6,7 @@ This firmware is based on Marlin, has been optimized and has enhancements for th
 - **Ender 3v2 BLTouch**: use this version if you installed a CR/3D/BLTouch level sensor in the Ender 3v2.
 - **Ender 3S1**: use this version if you have an Ender 3S1 printer
 
-## UBL versions
+### UBL versions
 Binaries with UBL in their filename have support for [Marlin Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html), this system is similar to the bilinear leveling but with a few extra features to provide users with more control. There are multiple guides on the web about UBL, we recommend reading about it before using this new leveling system.
 
 * https://marlinfw.org/docs/features/unified_bed_leveling.html
