@@ -217,5 +217,5 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 
 - [**How to apply a color theme**](https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes)
 
-https://user-images.githubusercontent.com/2745567/143180943-f69f5967-34c1-421f-86a1-466ecccab97d.mp4
+![Screens walkthrough](https://user-images.githubusercontent.com/2745567/143180943-f69f5967-34c1-421f-86a1-466ecccab97d.mp4)
 
