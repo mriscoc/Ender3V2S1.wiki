@@ -23,12 +23,17 @@ To know if you have the last release go to the info page in the display of
 your printer and compare the release build date with the name of the binary
 file. The filename follows the convention:  
   
-Ender3v2-422-ManualMesh-**YYYYMMDD**.bin
+> Ender3V2-422-ManualMesh-**YYYYMMDD**.bin
   
 Where YYYYMMDD indicates the date of the build. 422 refers to the mainboard
 version **4.2.2**, and 427 is for the **4.2.7** mainboard version, if you got
 a **4.3.1** board use the 422 version. SKRMINI version is currently for the
 BTT SKR Mini E3 V3 board (needs a screen adapter).
+
+For example if you want a firmware for your Ender-3 V2 printer with a control
+board version 4.2.2, CRTouch and support for UBL, you should download the file:
+
+> Ender3V2-422-BLTUBL-YYYYMMDD.bin
 
 ## Special versions
 There are special compiles (as V6/Volcano) here: https://github.com/mriscoc/Marlin_Configurations/releases  
