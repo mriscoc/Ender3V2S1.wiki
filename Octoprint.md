@@ -100,7 +100,7 @@ to get an image and the data of the mesh leveling for manual mesh or bltouch.
 
 <img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/Bed-visualizer.png" width="500"/>
 
-### Use this code for get a new mesh using the plugin:
+### Use this code for get a new mesh in the configuration page of the plugin:
 ```
 M155 S30  ; set temperature reporting delay, use a value longer than the time it takes for your leveling command to complete.
 @BEDLEVELVISUALIZER  ; instruct plugin to start recording responses from printer.
