@@ -100,16 +100,30 @@ to get an image and the data of the mesh leveling for manual mesh or bltouch.
 
 <img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/Bed-visualizer.png" width="500"/>
 
-### Use this code for get a new mesh in the configuration page of the plugin:
-```
+#### To obtain just the mesh data use this code in the configuration page of the plugin:
+```gcode
 M155 S30  ; set temperature reporting delay, use a value longer than the time it takes for your leveling command to complete.
 @BEDLEVELVISUALIZER  ; instruct plugin to start recording responses from printer.
-G28 XYO   ; Do an optional XY home
-G28 Z     ; Do a Z home
-G29       ; Take a bed leveling mesh.
+M420 V    ; Get bed leveling mesh data.
 M155 S3   ; set the temperature reporting delay back to a shorter time span.
 ```
-For UBL version change the `G29` for `G29 P1` to get a new mesh. If you want just to see your previously taken mesh change the `G29` for `M420 V`
+#### To take a new mesh in non UBL versions, use this code in the configuration page of the plugin:
+```gcode
+M155 S30  ; set temperature reporting delay, use a value longer than the time it takes for your leveling command to complete.
+G28 XYO   ; Do an optional XY home
+G28 Z     ; Do a Z home
+@BEDLEVELVISUALIZER  ; instruct plugin to start recording responses from printer.
+G29       ; Take a ABL bed leveling mesh.
+M155 S3   ; set the temperature reporting delay back to a shorter time span.
+```
+#### To take a new mesh in UBL versions, use this code in the configuration page of the plugin:
+```gcode
+M155 S30  ; set temperature reporting delay, use a value longer than the time it takes for your leveling command to complete.
+G29 P1    ; Take a bed leveling mesh.
+@BEDLEVELVISUALIZER  ; instruct plugin to start recording responses from printer.
+M420 V    ; Get bed leveling mesh data.
+M155 S3   ; set the temperature reporting delay back to a shorter time span.
+```
 
 ## EEPROM editor
 This firmware is compatible with the Octoprint plugin
