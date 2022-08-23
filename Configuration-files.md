@@ -22,5 +22,5 @@ M117 Configuration Applied
 ```
 A configuration G-code file should not have any motion command (G0, G1, G28, G29, etc),
 you can add any configuration G-code, for example you could add an M851 to set your
-probe offset. To apply a configuration file, simply select it in the printer and press
-the encoder button.
+probe offset or a C104 to raise you maximum hotend temperature.
+To apply a configuration file, simply select it in the printer and press the encoder button.
