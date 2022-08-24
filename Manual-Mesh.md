@@ -18,7 +18,8 @@ Please follow [this guide](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Octop
 to change the error handing in Octoprint.   
 
 If the mesh level compensation is enabled while printing you can see the
-color change in the z-offset icon:   
+color change in the z-offset icon, in the most recent versions the icon
+background also blinks:   
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-status.jpg)   
 
 
