@@ -57,7 +57,7 @@ a valid mesh you can get an `M112` error. Please follow [this guide](https://git
 to change the error handing in Octoprint.   
 
 If the mesh level compensation is enabled while printing you can see the color change (from white to blue or red depending on your current icon set)
-in the z-offset icon:   
+in the z-offset icon, in the most recent versions the icon background also blinks:   
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-status.jpg)   
 
 Some S1 users have accuracy problems with the CRTouch, 3DJurney has an [excellent guide for get a perfect first layer](https://www.printables.com/model/213992-perfect-1st-layers-ender-3-v2-ender-3s1-ender-3s1-).
