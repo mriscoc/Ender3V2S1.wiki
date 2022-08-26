@@ -4,6 +4,13 @@ This firmware is based on Marlin, has been optimized and has enhancements for th
 <img align="left" src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" />
 <img  src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main-iconset.jpg" width="270" height="480" />
 
+## Requirements
+In order to use this firmware, your printer must meet the following requirements:
+- A compatible control board: Creality 4.2.2, 4.2.3, 4.2.7, V24S1_301F1, V24S1_301F4 or SKR Mini E3_V3 for Ender series printers with a STM32 SoC.
+- A DWIN or DACAI color screen with encoder knob. Touch screens are not supported.  
+
+*You can modify your printer to meet these requirements*. 
+
 ## Versions
 - **Ender 3v2 Manual Mesh**: if you have the Ender 3v2 near to stock then use this version.
 - **Ender 3v2 BLTouch**: use this version if you installed a CR/3D/BLTouch level sensor in the Ender 3v2.
