@@ -18,7 +18,7 @@ Firmware versions explained: https://github.com/mriscoc/Ender3V2S1/wiki#versions
 ## Manual installation for Ender3 S1 with the STM32F4 SoC
 If the printer ignores the .bin file at the root of the SD card then try the same as for the F1 version but:  
 1. ... 
-2. Copy the .bin file to a folder named STM32F4_UPDATE on the root of the card  
+2. Copy the .bin file to a folder named STM32F4_UPDATE at the root of the card  
 3. ...
 
 ## Manual installation for Ender3 V2/S1 with the BTT SRK Mini E3 V3
