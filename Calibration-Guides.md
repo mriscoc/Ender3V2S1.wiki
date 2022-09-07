@@ -38,7 +38,7 @@ This firmware has the X/Y Min/Max position calibrated for a Ender-3 V2 or S1 wit
 7. Load and Unload filament length (`Advanced / Filament Setting / Load/Unload`)
 
 ## Software configurations
-1. [Slicer start/stop G-code scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)
+1. [Slicer start/end G-code scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)
 2. [Slicer post processing scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)
 3. [Octoprint G-code scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint)
 
