@@ -10,17 +10,17 @@ If you modified your printer with a custom fan duct, your probe ([CR/3D/BLTouch]
 6. Store your settings.
 
 ### Finding the Max / Min position
-This firmware has the X/Y Min/Max position calibrated for a Ender-3 V2 or S1 without modifications. If you do some physical mod, you probably need to adjust your physical settings.
+This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 without modifications. If you do some physical mod, you probably need to adjust your physical settings.
 
 1. Load default settings or set X/Y Min Position to 0 and X/Y Max position to a large number bigger than your bed size.
 2. Run `Auto home` and move your nozzle (`Prepare/Move Axis` menu) to the (0,0) position. Is your nozzle over the bed corner? outside of the bed? inside of the bed? if the nozzle is outside of the bed, the value of Min position is negative.
-3. Move your X/Y axis (`Prepare/Move Axis` menu) until the tip of the nozzle is over the front left corner of the bed, that determines the `X/Y MIN Position`, set the propper values in `Advaced/Physical settings`.
-3. Save the changes, Run again an Auto home, if you move axes to (0,0) the nozzle will be on the corner of the bed.
-4. Move the nozzle until you reach the other side of the bed, that is your bed size.
-5. Move the nozzle until you reach some physical limitation, that is your X/Y MAX position.
-6. If your bed is 220x220 move your axes to the position (110,110) the nozzle will be approx. over the center of the bed.
-7. Use `Maximize Mesh` and then `Center Mesh` in Advanced Settings.
-8. From a console, send the command `G30 X110 Y110`, the probe will go to the center of the bed, correct the probe offset if it is needed.
+3. Move your X/Y axis (`Prepare/Move Axis` menu) until the tip of the nozzle is over the front left corner of the bed, that determines the `X/Y MIN Position`, set the proper values in `Advaced/Physical settings`.
+4. Save the changes, Run again an Auto home, if you move axes to (0,0) the nozzle will be on the corner of the bed.
+5. Move the nozzle until you reach the other side of the bed, that is your bed size.
+6. Move the nozzle until you reach some physical limitation, that is your X/Y MAX position.
+7. If your bed is 220x220 move your axes to the position (110,110) the nozzle will be approx. over the center of the bed.
+8. Use `Maximize Mesh` and then `Center Mesh` in Advanced Settings.
+9. From a console, send the command `G30 X110 Y110`, the probe will go to the center of the bed, correct the probe offset if it is needed.
 
 ## Basic calibrations
 1. Preheat your printer (`Prepare / Preheat`) and wait for thermal stabilization.
