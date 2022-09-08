@@ -20,6 +20,7 @@ If the printer ignores the .bin file at the root of the SD card then try the sam
 1. ... 
 2. Copy the .bin file to a folder named STM32F4_UPDATE at the root of the card  
 3. ...
+> Note: Some F4s have problems with the CRTouch, currently the only solution is using the CRTouch to create a mesh as reference and edit it manually.
 
 ## Manual installation for Ender3 V2/S1 with the BTT SRK Mini E3 V3
 Caution, the BTT SRK Mini E3 V3 board needs a [screen adapter](https://oshwlab.com/mackj12345/skr-mini-to-ender-3-v2-dwin-dispaly-adapter).  
