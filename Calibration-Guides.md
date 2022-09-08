@@ -41,6 +41,7 @@ This firmware has the X/Y Min/Max position calibrated for a Ender-3 V2 or S1 wit
 1. [Slicer start/end G-code scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)
 2. [Slicer post processing scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)
 3. [Octoprint G-code scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint)
+4. [G-code Thumbnail extension](https://github.com/jkavalik/GcodeThumbnailExtension)
 
 There are several sources for information about of how to do these calibrations on the web and YouTube.
 
