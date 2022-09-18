@@ -29,8 +29,8 @@ This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 wi
 ## Basic calibrations
 1. Preheat your printer (`Prepare / Preheat`) and wait for thermal stabilization.
 2. Do Bed Tramming ([`Prepare / Bed Tramming`](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu))
-3. If you have a probe, set your Z-offset (`Prepare / Z probe wizard`)
-4. Build a mesh leveling (`Prepare` / [`Build mesh`](https://github.com/mriscoc/Ender3V2S1/wiki/Manual-Mesh) - [`Auto level`](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch))
+3. Build a mesh leveling (`Prepare` / [`Build manual mesh`](https://github.com/mriscoc/Ender3V2S1/wiki/Manual-Mesh) - [`Auto level with probe`](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch))
+4. If you have a probe, set your probe Z-offset (`Prepare / Z probe wizard`)
 
 ## Extended calibrations
 1. Hotend and bed PID (`Advanced / Hotend-Bed PID`)
