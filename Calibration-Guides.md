@@ -33,7 +33,7 @@ This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 wi
 4. If you have a probe, set your probe Z-offset (`Prepare / Z probe wizard`)
 
 ## Extended calibrations
-1. Hotend and bed PID (`Advanced / Hotend-Bed PID`)
+1. Hotend and bed MPC/PID (`Advanced / Hotend-Bed PID`)
 2. Material Preheats temperatures (`Control / Temperatures / Preheat`)
 3. Axes Maximum Speeds, Acceleration, Jerk (`Control / Motion`)
 4. Steps calibration (`Control / Motion / Steps`)
