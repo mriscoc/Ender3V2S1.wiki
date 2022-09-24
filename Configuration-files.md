@@ -1,4 +1,10 @@
-If you want to setup all your custom settings after flashing or after load defaults, you can write an small config.gco file (you can customize the filename) with content as:  
+Configuration files will allow you to customize your firmware without needing to recompile it,
+you need just to install the firmware most similar to your printer's configuration and
+adapt it using standard and custom G-codes. For example, you can use it for setup an Sprite
+Extruder Pro to your Ender3V2.
+
+If you want to setup all your custom settings after flashing or after load defaults,
+you can write an small config.gco file (you can customize the filename) with content as:  
 
 ```gcode
 ; Professional Firmware Configuration File
@@ -15,6 +21,7 @@ C100 X0 Y0             ; Set XY Min position to 0
 C101 X230 Y230 Z240    ; Set XYZ Max position
 C102 X220 Y220         ; Set a bed size of 220x220
 C412 M0                ; Filament sensor active mode: LOW
+M500                   ; Save all settings
 ;-----------------------------------------------------
 G4 S1                  ; Wait a second
 M300 P200              ; Beep
