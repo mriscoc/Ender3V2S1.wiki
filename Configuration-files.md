@@ -1,5 +1,5 @@
 Configuration files will allow you to customize your firmware without needing to recompile it,
-you need just to install the firmware most similar to your printer's configuration and
+you just need to install the firmware most similar to your printer's configuration and
 adapt it using standard and custom G-codes. For example, you can use it for setup an Sprite
 Extruder Pro to your Ender3V2.
 
