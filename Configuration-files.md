@@ -1,4 +1,4 @@
-If you want to setup all your custom settings after flashing or after load defaults, you can write an small config.gco file with content as:  
+If you want to setup all your custom settings after flashing or after load defaults, you can write an small config.gco file (you can customize the filename) with content as:  
 
 ```gcode
 ; Professional Firmware Configuration File
