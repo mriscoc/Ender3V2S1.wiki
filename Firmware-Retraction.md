@@ -12,7 +12,7 @@ When tuning retractions, you can play with these parameters in the `Tune` menu:
 - An optional Z-hop
 - The speed of the recover
 
-![Tune menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/Tune-2.jpg)
+![Tune menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/firmware-retract.jpg)
 
 Note that it may take a few moments for any changes to take effect. It is possible to preset the retractions in the `Filament Settings` menu.
 
