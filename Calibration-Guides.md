@@ -7,7 +7,7 @@ If you modified your printer with a custom fan duct, your probe ([CR/3D/BLTouch]
 3. If you have a [CRTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch#notes-about-crtouch), disable HS mode if you intend to use a mesh larger than 5x5.
 4. Set your mesh inset (`Advanced / Mesh leveling / Mesh inset`) according to your physical dimensions and probe offsets, you can automatically do it pressing Maximize area and then Center area.
 5. If you have a Runout sensor, configure the active mode (`Advanced / Filament Setting /Runout Active`).
-6. Store your settings.
+6. Store your settings and `Control/Reboot` printer.
 
 ### Finding the Max / Min position
 This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 without modifications. If you do some physical mod, you probably need to adjust your physical settings.
@@ -21,6 +21,7 @@ This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 wi
 7. If your bed is 220x220 move your axes to the position (110,110) the nozzle will be approx. over the center of the bed.
 8. Use `Maximize Mesh` and then `Center Mesh` in Advanced Settings.
 9. From a console, send the command `G30 X110 Y110`, the probe will go to the center of the bed, correct the probe offset if it is needed.
+10. Store your settings and `Control/Reboot` printer.
 
 ![image](https://user-images.githubusercontent.com/2745567/189507246-361f4312-09a1-48f1-8507-1256df0cbefc.png)  
 ![image](https://user-images.githubusercontent.com/2745567/189511529-b2fdbcef-03f0-4bcf-903d-1d039bb3a571.png)
