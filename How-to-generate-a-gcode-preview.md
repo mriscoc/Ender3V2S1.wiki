@@ -1,5 +1,5 @@
 This firmware allows to show a preview ([no on DACAI screens](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview#dacai-screen-units-dont-support-g-code-preview)) of g-codes that have a jpeg thumbnail (maximum of 20kbytes)
-coded in base64 and automatically embedded using a script in the slicer. **Warning!** if you send
+coded in base64 and automatically embedded using a script by the slicer. **Warning!** if you send
 the g-code file to the µSD using Octoprint, the thumbnail and any other
 information additional to pure g-code could be stripped. For test if your firmware and screen are capable of show a preview
 use this [gcode test file](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/slicer%20scripts/cura/SimpleCuraTest.gcode)
