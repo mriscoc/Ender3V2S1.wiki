@@ -1,4 +1,4 @@
-The `Activate leveling` item is only a tool, it is as write M420 S1 for activate and M420 S0 to deactivate mesh leveling in a terminal. Mesh leveling is also deactivated by homing axes.
+The `Activate leveling` item is only a tool, it is as write M420 S1 for activate and M420 S0 to deactivate mesh leveling in a terminal. Mesh leveling is also deactivated by homing axes, that's why is important to write `M420 S1` after G28 in the start G-code script of your slicer.
 
 ![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-1.jpg)
 ![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-2.jpg)
