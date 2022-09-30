@@ -9,7 +9,7 @@ If you modified your printer with a custom fan duct, your probe ([CR/3D/BLTouch]
 5. If you have a Runout sensor, configure the active mode (`Advanced / Filament Setting /Runout Active`).
 6. Store your settings and `Control/Reboot` printer.
 
-### Finding the Max / Min position
+### Finding the Min/Max position
 This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 without modifications. If you do some physical mod, you probably need to adjust your physical settings.
 
 1. Load default settings or set X/Y Min Position to 0 and X/Y Max position to a large number bigger than your bed size.
