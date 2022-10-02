@@ -112,7 +112,7 @@ Pillow  9.1.1
 
 ### Installing the Pillow Python library
 
-Most Macs come with python2 installed from factory, which does not incorporate pip. Users are required to install python3, which ships with pip3.
+Some systems come with python2 installed from factory, which does not incorporate pip. Users are required to install python3, which ships with pip3.
 
 Also, Pillow library could be missing, to install it use:
 
@@ -124,7 +124,8 @@ or
 pip3 install Pillow
 ```
 
-Then the user will need to open a Mac terminal and type "which python3" without quotes. This will output the python3 path, for example: `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3`
+### MAC advices
+You might need to open a Mac terminal and type "which python3" without quotes. This will output the python3 path, for example: `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3`
 
 This path will then need to be copied into the post processing section of PrusaSlicer, followed by a space, then the path to the python script. Like this:
 
