@@ -12,8 +12,8 @@ In order to use this firmware, your printer must meet the following requirements
 *You can modify your printer to meet these requirements*. 
 
 ## Versions
-- **Ender 3v2 Manual Mesh**: if you have the Ender 3v2 near to stock then use this version.
-- **Ender 3v2 BLTouch**: use this version if you installed a CR/3D/BLTouch level sensor in the Ender 3v2.
+- **Ender 3v2 MM**: if you have the Ender 3v2 near to stock then use this version (Manual Mesh).
+- **Ender 3v2 BLT**: use this version if you installed a CR/3D/BLTouch level sensor in the Ender 3v2.
 - **Ender 3S1**: use this version if you have an Ender 3S1 printer
 
 ### UBL versions
@@ -30,10 +30,10 @@ To know if you have the last release go to the info page in the display of
 your printer and compare the release build date with the name of the binary
 file. The filename follows the convention:  
   
-> Ender3V2-422-ManualMesh-**YYYYMMDD**.bin
+> Ender3V2-422-MM-**YYYYMMDD**.bin
   
 Where YYYYMMDD indicates the date of the build. 422 refers to the mainboard
-version **4.2.2**, and 427 is for the **4.2.7** mainboard version, if you got
+version **4.2.2**, 423 refers to the mainboard version **4.2.3**, and 427 is for the **4.2.7** mainboard version, if you got
 a **4.3.1** board use the 422 version. SKRMINI version is currently for the
 BTT SKR Mini E3 V3 board (needs a screen adapter).
 
@@ -42,14 +42,21 @@ board version 4.2.2, CRTouch and support for UBL, you should download the file:
 
 > Ender3V2-422-BLTUBL-YYYYMMDD.bin
 
+![Identificando_version_de_placa](https://user-images.githubusercontent.com/2745567/168324748-0c6dca47-41f3-4ad5-9146-a1a3caf6a7ce.jpg)
+
 ## Special versions
-There are special compiles (as V6/Volcano) here: https://github.com/mriscoc/Marlin_Configurations/releases  
-<img src="https://cdn.shopify.com/s/files/1/0046/3781/8929/files/1-11.jpg" width="320" height="320" />
+There are several special configurations here: https://github.com/mriscoc/Marlin_Configurations/releases
+
+- [Linear Advance (LA) versions](https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance)
+- [Model Predictive Temperature Control support (MPC)](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC)
+- [Marlin #5 temperature sensor V6/Volcano](https://github.com/mriscoc/Special_Configurations/releases/tag/Volcano)
+- [Marlin #13 (3950) temperature sensor 300°C support (Sprite Extruder Pro)](https://github.com/mriscoc/Special_Configurations/releases/tag/AM3950T13)
 
 ## Community links
-* [Telegram](https://t.me/Ender3v2_Firmware)
+* [Telegram](https://t.me/ender3v2s1firmware)
 * [Reddit](https://www.reddit.com/r/Ender3v2Firmware) 
-* [Facebook](https://www.facebook.com/groups/ender3v2firmware)
+* [Ender 3V2 Facebook](https://www.facebook.com/groups/ender3v2firmware)
+* [Ender 3S1 Facebook](https://www.facebook.com/groups/ender3s1printer)
 
 ## Donations
 Thank you for your support, I receive donations through [Patreon](https://www.patreon.com/mriscoc) and [Paypal](https://www.paypal.com/paypalme/mriscoc)   
@@ -82,11 +89,11 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Support for BTT Smart filament sensor
 * Selectable runout filament sensor active state (LOW/HIGH/MOTION)
 * Editable runout distance
-* Support for µSD extensions
+* Support for memory card extensions via Media Update (auto-mount) Enable/Disable menu item
 * PID popup with temperature plot
 * Lock screen
 * Editable physical dimensions
-* Mesh viewer
+* Mesh viewer and editor
 * Custom pre-heat
 * Enable/disable beeps sound
 * New print g-code preview (use [this ](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)guide)
@@ -110,6 +117,8 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Print Statistics page accessible from the Advanced Settings menu
 * Toolbar with 11 configurable shortcuts actions.
 * Support in source code of control menus for LED lights as the Neopixel
+* Support up to 6 Preheat settings (needs own compile)
+* Support for Model predictive temperature control "MPC" (needs own compile)
 
 ![latest release](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif)
 
@@ -121,6 +130,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Persistent Z-offset
 * Move Z to 0 and disable motors option
 * Mesh editor for fine tuning
+* Allows to set the Z height after Z home
 
 ### CR/3D/BLTouch
 * Safe Probe Z-Homing
@@ -140,8 +150,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Mesh editor for fine tuning
 * Automatic maximize leveling area
 * Automatic center leveling area
-
->Use the 2x2 mesh to level you bed!
+* Editable multiple probing
 
 <a href="https://youtu.be/qzYJC2AHbW8"><img src="https://img.youtube.com/vi/qzYJC2AHbW8/maxresdefault.jpg" width="640" height="400" /></a>  
   
@@ -157,19 +166,22 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Native support of marlin brightness and M256 g-code
 
 ### Support for special nonstandard custom C G-Codes
+* C10 marks a G-code file as a [configuration file](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files) to avoid confirm to print and print done dialogs.
 * Implemented C11 En Rn Gn Bn gcode for colorize UI elements
-* C108 to cancel screens waiting for user simple confirmation
-* C29 F### B### L### R### N# T# Mesh insets, amount of grid points and bed temperature of the mesh leveling
-* C100 X### Y### to setup minimum limits
-* C101 X### Y### z### to setup maximum limits
-* C102 X### Y### to setup bed size
-* C104 U1 T### to unlock the hotend maximum temperature to ###°C (CAUTION) 
-* C115 Shows ProUI details
-* C125 X### Y### z### to setup the park position
-* C412 M# set run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)
-* C510 to lock/unlock the screen (C510 U1 to unlock)
-* C562 E# to invert the Extruder (E1 to invert)
-* C851 S#### set probe Z feed rate
+* C108: Cancels screens waiting for user simple confirmation
+* C29 F### B### L### R### N# T#:  Mesh insets, amount of grid points and bed temperature of the mesh leveling
+* C100 X### Y###: to sets minimum limits
+* C101 X### Y### z###: sets maximum limits
+* C102 X### Y###: sets bed size
+* C104 U1 T###: unlocks the hotend maximum temperature to ###°C (CAUTION) 
+* C115: Shows ProUI details
+* C125 X### Y### z###: sets the park position
+* C412 M#: sets run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)
+* C510: locks/unlocks the screen (C510 U1 to unlock)
+* C562 E#: inverts the Extruder (E1 to invert)
+* C810: sets up the toolbar shortcuts
+* C851 S#### [Z###] Mn: sets probe Z feed rate (S) and set Multiple probing (Mn>1) or disables it (M0), in manual mesh
+version, Z parameter can be used to set a manual Z-offset.
 
 <img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg" width="270" height="480" /> 
 
@@ -186,6 +198,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Select Color Sub Menu
 * Beep/Sound enable/disable option
 * Selectable mesh point (BLTouch version)
+* Media Update (auto-mount) for memory card extensions support
 * Lock screen
 * End-stop diagnostics
 
@@ -229,5 +242,5 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 
 - [**How to apply a color theme**](https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes)
 
-[Screens walkthrough](https://user-images.githubusercontent.com/2745567/143180943-f69f5967-34c1-421f-86a1-466ecccab97d.mp4)
+https://user-images.githubusercontent.com/2745567/143180943-f69f5967-34c1-421f-86a1-466ecccab97d.mp4
 
