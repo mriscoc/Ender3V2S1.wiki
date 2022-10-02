@@ -50,7 +50,7 @@ There are several special configurations here: https://github.com/mriscoc/Marlin
 - [Linear Advance (LA) versions](https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance)
 - [Model Predictive Temperature Control support (MPC)](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC)
 - [Marlin #5 temperature sensor V6/Volcano](https://github.com/mriscoc/Special_Configurations/releases/tag/Volcano)
-- [Marlin #13 (3950) temperature sensor 300°C support (Sprite Extruder Pro)](https://github.com/mriscoc/Special_Configurations/releases/tag/AM3950T13)
+- [Marlin #13 (3950) temperature sensor 300°C support (Sprite Extruder Pro)](https://github.com/mriscoc/Special_Configurations/releases/tag/T13)
 
 ## Community links
 * [Telegram](https://t.me/ender3v2s1firmware)
