@@ -110,7 +110,7 @@ Package Version
 Pillow  9.1.1
 ```
 
-### MAC users and Prusa/Super Slicer
+### Installing the Pillow Python library
 
 Most Macs come with python2 installed from factory, which does not incorporate pip. Users are required to install python3, which ships with pip3.
 
