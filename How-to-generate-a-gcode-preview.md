@@ -41,6 +41,16 @@ The firmware **only recognizes** thumbnails with a size of **230x180** pixel
 For Prusa Slicer v2.4.0+   
 ![image](https://user-images.githubusercontent.com/2745567/157301401-044fac88-f27b-45cf-916f-fe929ad3c383.png)
 
+#### MAC advices
+Most MAC come with python2 installed from factory, install and verify that you have python3. You might need to open a Mac terminal and type "which python3" without quotes. This will output the python3 path, for example: `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3`
+
+This path will then need to be copied into the post processing section of PrusaSlicer, followed by a space, then the path to the python script. Like this:
+
+```shell
+/Library/Frameworks/Python.framework/Versions/3.9/bin/python3 /Users/username/Desktop/GCodePreview/PrusaSlicer_JPEG_Preview.py;
+```
+All in one line. Also check that you have the Pillow library installed.
+
 ### For Cura
   
 Go to the `Help` menu on **Cura** and select `Show Configuration Folder` in Windows you will get an explorer opened in the path inside of your user profile folder: `C:\Users\NameOfUser\AppData\Roaming\cura\...`, Close **Cura** and save the downloaded script in the `scripts` folder:
@@ -123,17 +133,6 @@ or
 ```shell
 pip3 install Pillow
 ```
-
-### MAC advices
-You might need to open a Mac terminal and type "which python3" without quotes. This will output the python3 path, for example: `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3`
-
-This path will then need to be copied into the post processing section of PrusaSlicer, followed by a space, then the path to the python script. Like this:
-
-```shell
-/Library/Frameworks/Python.framework/Versions/3.9/bin/python3 /Users/username/Desktop/GCodePreview/PrusaSlicer_JPEG_Preview.py;
-```
-
-All in one line.
 
 ### QR code screen glitches
 If you get a screen as the image then you have an incompatible font in your screen unit. You can try to correct
