@@ -74,6 +74,7 @@ Because the printer does not have the preview data if you print from Octoprint, 
 ## Troubleshooting
 
 Open your script file with a text editor and compare with the posted file maybe it is corrupt.
+Check if the extension of the file is `*.py` and not `*.py.txt`
 
 **Header from the Prusa / Super Slicer script**:
 ```python
