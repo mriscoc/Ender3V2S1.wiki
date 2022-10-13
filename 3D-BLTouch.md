@@ -56,6 +56,8 @@ Z2 is for set fade height to 2, so leveling correction is active only the first 
 a valid mesh you can get an `M112` error. Please follow [this guide](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Octoprint#error-handling)
 to change the error handing in Octoprint.   
 
+Vewrify that you don't have a `M501` in your start G-code script, that G-code will clear the UBL mesh data, so if you use M420 S1 to enable leveling you will have a mesh with all points in 0.
+
 If the mesh level compensation is enabled while printing you can see the color change (from white to blue or red depending on your current icon set)
 in the z-offset icon, in the most recent versions the icon background also blinks:   
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-status.jpg)   
