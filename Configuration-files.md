@@ -33,3 +33,5 @@ probe offset or a C104 to raise you maximum hotend temperature.
 To apply a configuration file, simply select it in the printer and press the encoder button.
 
 If the file `config.gco` is renamed to `auto0.g` in the SD card it will be loaded automatically at the next boot.
+
+For have a description of what each G-code means, refer to [Marlin's standard g-code documentation](https://marlinfw.org/meta/gcode/), also review the [special custom g-codes](https://github.com/mriscoc/Ender3V2S1/wiki/Custom-C-gcodes).
