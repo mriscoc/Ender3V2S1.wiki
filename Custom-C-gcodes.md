@@ -3,7 +3,7 @@ This firmware implements some special custom g-codes to allow you to configure p
 > Pronterface currently doesn't support non-standard G-codes.
 
 * **C10** : Mark the g-code file as a [Configuration file](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files)
-* **C11 En Rn Gn Bn** : colorize UI elements (C11 E0 to update the screen)
+* **C11 En Rn Gn Bn** : [colorize UI elements](https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes) (C11 E0 to update the screen)
 * **C29 Ln Rn Fn Bn Nn Tn** : set probing mesh inset (Left, Right, Front, Back) in mm. `N` amount of grid points of the mesh leveling and `T` the probing temperature
 * **C100 Xn Yn Zn** : setup minimum physical limits
 * **C101 Xn Yn Zn** : setup maximum physical limits
