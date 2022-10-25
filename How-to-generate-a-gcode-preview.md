@@ -38,8 +38,11 @@ The firmware **only recognizes** thumbnails with a size of **230x180** pixel
   
 ![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
-For Prusa Slicer v2.4.0+   
-![image](https://user-images.githubusercontent.com/2745567/157301401-044fac88-f27b-45cf-916f-fe929ad3c383.png)
+For Prusa Slicer v2.4+   
+![PrusaSlicer2.4+](https://user-images.githubusercontent.com/2745567/157301401-044fac88-f27b-45cf-916f-fe929ad3c383.png)
+
+For Prusa Slicer v2.5+  
+![PrusaSlicer2.5+](https://github.com/mriscoc/Ender3V2S1/raw/Ender3V2S1-Released/slicer%20scripts/prusa-superslicer/PrusaSlicer2.5%2B.jpg)
 
 #### MAC advices
 Most MAC come with python2 installed from factory, install and verify that you have python3. You might need to open a Mac terminal and type "which python3" without quotes. This will output the python3 path, for example: `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3`
