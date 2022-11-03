@@ -72,4 +72,4 @@ Some S1 users have accuracy problems with the CRTouch, 3DJurney has an [excellen
 <https://youtu.be/qzYJC2AHbW8>
 
 ## Notes about CRTouch
-After checking it seems that the CR-Touch is not totally compatible with the HS mode, feed rate and the timings that this firmware (and most Marlin forks) uses for large mesh. If you have problems increase the value of the Z feed rate to 960 mm/min or disable the HS mode in the menu Advanced Settings/Probe Settings.
+After checking it seems that the CR-Touch is not totally compatible with the HS mode, feed rate and the timings that this firmware (and most Marlin forks) uses for large mesh. If you have problems increase the value of the Z feed rate to 960 mm/min and/or disable the HS mode in the menu Advanced Settings/Probe Settings.
