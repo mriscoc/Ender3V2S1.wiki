@@ -111,6 +111,8 @@ Check if the extension of the file is `*.py` and not `*.py.txt` (some computers 
 ...
 ```
 
+Remove the pycache folder from the path where you saved the script.  
+
 Open a terminal and confirm that your Python installation is ok:
 ```
 >python -V
