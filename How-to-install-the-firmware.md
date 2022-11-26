@@ -1,6 +1,7 @@
 Download the latest binary from the **[release page](https://github.com/mriscoc/Ender3V2S1/releases/latest)**.
 
-Firmware versions explained: https://github.com/mriscoc/Ender3V2S1/wiki#versions
+Firmware versions explained: https://github.com/mriscoc/Ender3V2S1/wiki#versions  
+Firmware requirements: https://github.com/mriscoc/Ender3V2S1/wiki#requirements  
 
 ## Manual installation for Ender3 V2 and S1 with STM32F1 SoC  
 
