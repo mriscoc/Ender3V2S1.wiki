@@ -97,7 +97,7 @@ G29    ; Run mesh leveling on every print (non UBL)
 or
 G29 P1 ; Run mesh leveling on every print (UBL)
 ```
-For load and tilt mesh leveling in UBL use:
+You can automatically close the mesh viewer with a [C108](https://github.com/mriscoc/Ender3V2S1/wiki/Custom-C-gcodes) in a new line after the G29. For load and tilt mesh leveling in UBL use:
 ```gcode
 G29 L0 ; Load mesh from slot 0 (or use any other previously saved slot)
 G29 A  ; Activate UBL
