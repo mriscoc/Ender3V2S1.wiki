@@ -1,10 +1,10 @@
 Configuration files will allow you to customize your firmware without needing to recompile it,
 you just need to install the firmware most similar to your printer's configuration and
-adapt it using standard and custom G-codes. For example, you can use it for setup an Sprite
+adapt it using standard and custom G-codes. For example, you can use it for setup a Sprite
 Extruder Pro or an Ender extender kit to your Ender3V2.
 
 If you want to setup all your custom settings after flashing or after load defaults,
-you can write an small config.gco file (or another filename) with content as:  
+you can write a small config.gco file (or another filename) with content as:  
 
 ```gcode
 ; Professional Firmware Configuration File
@@ -29,7 +29,7 @@ M117 Configuration Applied
 ```
 A configuration G-code file should not have any motion command (G0, G1, G28, G29, etc),
 you can add any configuration G-code, for example you could add an M851 to set your
-probe offset or a C104 to raise you maximum hotend temperature.
+probe offset or a C104 to raise your maximum hotend temperature.
 To apply a configuration file, simply select it in the printer and press the encoder button.
 
 If the file `config.gco` is renamed to `auto0.g` in the SD card it will be loaded automatically at the next boot.
