@@ -8,8 +8,8 @@ The retracted push-pin of the probe must be higher than the tip of the nozzle,
 and when the probe is deployed, the push-pin must be lower.
    
 Connect 3DTouch/BLTouch to the 5pin Probe port on the Ender 3v2 board as
-indicated on (https://marlin.crc.id.au/images/bltouch_hookup_ender3_v2.jpg).
-It is not necessary to disconnect the z-endstop.   
+indicated on (https://marlin.crc.id.au/images/bltouch_hookup_ender3_v2.jpg).  
+**It is not necessary to disconnect the z-endstop**.   
 
 ![](https://marlin.crc.id.au/images/bltouch_hookup_ender3_v2.jpg)
 
