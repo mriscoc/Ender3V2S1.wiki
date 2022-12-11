@@ -1,13 +1,16 @@
 If you have the stock icons and display assets you don't need to update the display to use this firmware. Currently Creality provides three kinds of screen units:
 
-**DWIN display, originally found in Ender 3V2**  
+**DWIN display**, originally found in Ender 3V2  
 ![Ender3v2-DWIN](https://user-images.githubusercontent.com/2745567/156829365-a58a3afc-77e3-40b9-9e16-5edfe3073de8.jpg)
 
-**DACAI display, originally found in Ender 3S1** (Also used in some new Ender 3V2)  
+**DACAI display**, originally found in Ender 3S1 (Also used in some new Ender 3V2)  
 ![Ender3S1-DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg)
   
-**SYNWIT (VIEWE) display, currently update is not supported**  
-![image](https://user-images.githubusercontent.com/2745567/163235004-1d3f1ed4-e149-4ca8-ae60-438df5f0b70a.png)
+**SYNWIT (VIEWE)** display, currently update is not supported   
+![VIEWE](https://user-images.githubusercontent.com/2745567/163235004-1d3f1ed4-e149-4ca8-ae60-438df5f0b70a.png)
+
+**TJC** display, currently this screen unit is incompatible with this firmware  
+![TJC](https://user-images.githubusercontent.com/2745567/206931166-24185525-e377-472e-9bed-37a39aab24fb.jpg)
 
 The `DWIN_SET` display firmware / icon assets only apply to the DWIN display, for the DACAI screens, you should use the `private` display firmware / icon assets.
 
