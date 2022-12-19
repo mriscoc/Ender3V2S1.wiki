@@ -38,7 +38,7 @@ to configure your Octoprint installation.
 
 Before print job starts
 ```gcode
-M75 {{ event.name }}
+M75 {{ event.name | truncate:85:... }}
 ```
 After print job completes
 ```gcode
@@ -63,7 +63,7 @@ M117 Print was paused
 ```
 Before print job is resumed
 ```gcode
-M75 {{ event.name }}
+M75 {{ event.name | truncate:85:... }}
 M117 Print was resumed
 ```
 After connection to printer is established
