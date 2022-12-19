@@ -50,5 +50,6 @@ This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 wi
 
 There are several sources for information about of how to do these calibrations on the web and YouTube.
 
-* https://teachingtechyt.github.io/calibration.html#esteps  
+* https://teachingtechyt.github.io/calibration.html  
+* https://ellis3dp.com/Print-Tuning-Guide/
 * https://youtu.be/xzQjtWhg9VE  
