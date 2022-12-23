@@ -8,6 +8,7 @@ If you have the stock icons and display assets you don't need to update the disp
   
 **SYNWIT (VIEWE)** display, currently update is not supported, some users report problems with this screen.   
 ![VIEWE](https://user-images.githubusercontent.com/2745567/163235004-1d3f1ed4-e149-4ca8-ae60-438df5f0b70a.png)
+![SYNWIT2R](https://user-images.githubusercontent.com/2745567/209407402-25053f01-6a5d-4c76-90c8-da5aec43100c.png)
 
 **TJC** display, currently this screen unit is incompatible with this firmware  
 ![TJC](https://user-images.githubusercontent.com/2745567/206931166-24185525-e377-472e-9bed-37a39aab24fb.jpg)
