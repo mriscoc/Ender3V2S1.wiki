@@ -7,3 +7,4 @@ If you are using UBL, check if you have `M501` in your start G-code script, that
 * https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin
 * https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/
   
+If you used to have a `G29` after G28 in your start g-code script with the ABL firmware version, change it to `G29 P1` to have the same functionality.
