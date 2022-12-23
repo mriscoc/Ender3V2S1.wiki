@@ -6,7 +6,7 @@ If you have the stock icons and display assets you don't need to update the disp
 **DACAI display**, originally found in Ender 3S1 (Also used in some new Ender 3V2)  
 ![Ender3S1-DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg)
   
-**SYNWIT (VIEWE)** display, currently update is not supported   
+**SYNWIT (VIEWE)** display, currently update is not supported, some users report problems with this screen.   
 ![VIEWE](https://user-images.githubusercontent.com/2745567/163235004-1d3f1ed4-e149-4ca8-ae60-438df5f0b70a.png)
 
 **TJC** display, currently this screen unit is incompatible with this firmware  
