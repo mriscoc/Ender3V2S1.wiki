@@ -19,8 +19,8 @@ This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 wi
 5. Move the nozzle until you reach the other side of the bed, that is your bed size.
 6. Move the nozzle until you reach some physical limitation, that is your X/Y MAX position.
 7. If your bed is 220x220 move your axes to the position (110,110) the nozzle will be approx. over the center of the bed.
-8. Use `Maximize Mesh` and then `Center Mesh` in Advanced Settings.
-9. From a console, send the command `G30 X110 Y110`, the probe will go to the center of the bed, correct the probe offset if it is needed.
+8. From a console, send the command `G30 X110 Y110`, the probe will go to the center of the bed, correct the probe offset if it is needed.
+9. Use `Maximize Mesh` and then `Center Mesh` in Advanced Settings.
 10. Store your settings and `Control/Reboot` printer.
 
 ![image](https://user-images.githubusercontent.com/2745567/189507246-361f4312-09a1-48f1-8507-1256df0cbefc.png)  
