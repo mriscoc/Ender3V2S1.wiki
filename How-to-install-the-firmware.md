@@ -31,7 +31,8 @@ For flash the firmare to this board you need to rename the firmware file to `fir
 Sometimes old configuration values stored in the EEPROM can produce unexpected
 behaviors, if you have troubles go to the control menu and select `restore defaults`
 and `store settings`. Also, some users reported that flashing the firmware again
-solves some issues, remember to change the name of the bin file between attempts.  
+or flashing an oficial Creality firmware version and then the updated firmware will
+solve some issues, remember to change the name of the bin file between attempts.  
 
 Try renaming the firmware file to a shorter filename.  
 
