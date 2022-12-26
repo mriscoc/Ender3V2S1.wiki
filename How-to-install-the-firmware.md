@@ -1,7 +1,7 @@
-Download the latest binary from the **[release page](https://github.com/mriscoc/Ender3V2S1/releases/latest)**.
-
-Firmware versions explained: https://github.com/mriscoc/Ender3V2S1/wiki#versions  
-Firmware requirements: https://github.com/mriscoc/Ender3V2S1/wiki#requirements  
+1. Check if your printer meets the firmware requirements here: https://github.com/mriscoc/Ender3V2S1/wiki#requirements
+2. Choose the correct firmware version according to: https://github.com/mriscoc/Ender3V2S1/wiki#versions
+3. Download the latest binary from the **[release page](https://github.com/mriscoc/Ender3V2S1/releases/latest)**.
+4. Shorter the firmware filename to something unique as: fw20221226.bin use a different filename each time.
 
 ## Manual installation for Ender3 V2 and S1 with STM32F1 SoC  
 
