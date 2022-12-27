@@ -16,7 +16,7 @@ In order to use this firmware, your printer must meet the following requirements
 ## Versions
 - **Ender 3v2 MM**: if you have the Ender 3v2 near to stock then use this version (Manual Mesh).
 - **Ender 3v2 BLT**: use this version if you installed a CR/3D/BLTouch level sensor in the Ender 3v2.
-- **Ender 3S1**: use this version if you have an Ender 3S1 printer
+- **Ender 3S1**: use this version if you have an Ender 3S1 printer with CRTouch
 
 ### UBL versions
 Binaries with UBL in their filename have support for [Marlin Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html), this system is similar to the bilinear leveling but with a few extra features to provide users with more control. There are multiple guides on the web about UBL, we recommend reading about it before using this new leveling system.
@@ -25,6 +25,9 @@ Binaries with UBL in their filename have support for [Marlin Unified Bed Levelin
 * https://all3dp.com/2/marlin-ubl-unified-bed-levelin-simply-explained/
 * https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin
 * https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/
+
+### Model Predictive Temperature Control ([MPC](https://marlinfw.org/docs/features/model_predictive_control.html))
+From this version [MPC](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC) is being incorporated in all versions. MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters.
 
 You can download the __latest binaries__ from the assets at the bottom of
 the __[release page](https://github.com/mriscoc/Ender3v2/releases/latest)__.
@@ -39,7 +42,7 @@ version **4.2.2**, 423 refers to the mainboard version **4.2.3**, and 427 is for
 a **4.3.1** board use the 422 version. SKRMINI version is currently for the
 BTT SKR Mini E3 V3 board (needs a screen adapter).
 
-For example if you want a firmware for your Ender-3 V2 printer with a control
+For example, if you want a firmware for your Ender-3 V2 printer with a control
 board version 4.2.2, CRTouch and support for UBL, you should download the file:
 
 > Ender3V2-422-BLTUBL-YYYYMMDD.bin
@@ -50,7 +53,7 @@ board version 4.2.2, CRTouch and support for UBL, you should download the file:
 There are several special configurations here: https://github.com/mriscoc/Marlin_Configurations/releases
 
 - [Linear Advance (LA) versions](https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance)
-- [Model Predictive Temperature Control support (MPC)](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC)
+- [Input Shaping (IS) versions](https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping)
 - [Marlin #5 temperature sensor V6/Volcano](https://github.com/mriscoc/Special_Configurations/releases/tag/T5)
 - [Marlin #13 (3950) temperature sensor 300°C support (Sprite Extruder Pro)](https://github.com/mriscoc/Special_Configurations/releases/tag/T13)
 
@@ -74,6 +77,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Manual and assisted bed tramming
 * Tramming Wizard for BL/3D/CRTouch versions
 * Long filename support with scroll
+* Axis value in dash board shows actual position of the axes, including Z leveling
 * Baby Z-Stepping
 * Firmware Retract
 * Advanced pause feature
@@ -98,7 +102,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Mesh viewer and editor
 * Custom pre-heat
 * Enable/disable beeps sound
-* New print g-code preview (use [this ](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)guide)
+* View of g-code embedded thumbnail (use [this ](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)guide)
 * New print done screen
 * Two decimal positions for axis coordinates value
 * New Z-Offset wizard
@@ -119,7 +123,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Print Statistics page accessible from the Advanced Settings menu
 * Toolbar with 11 configurable shortcuts actions.
 * Support in source code of control menus for LED lights as the Neopixel
-* Support up to 6 Preheat settings (needs own compile)
+* Support up to 10 Preheat settings (needs own compile)
 * Support for Model predictive temperature control "MPC" (needs own compile)
 
 ![latest release](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif)
@@ -245,4 +249,3 @@ version, Z parameter can be used to set a manual Z-offset.
 - [**How to apply a color theme**](https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes)
 
 https://user-images.githubusercontent.com/2745567/143180943-f69f5967-34c1-421f-86a1-466ecccab97d.mp4
-
