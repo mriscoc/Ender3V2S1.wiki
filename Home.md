@@ -27,7 +27,7 @@ Binaries with UBL in their filename have support for [Marlin Unified Bed Levelin
 * https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/
 
 ### Model Predictive Temperature Control ([MPC](https://marlinfw.org/docs/features/model_predictive_control.html))
-From this version [MPC](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC) is being incorporated in all versions. MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters.
+In the latest releases [MPC](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC) is being incorporated in all versions. MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters.
 
 You can download the __latest binaries__ from the assets at the bottom of
 the __[release page](https://github.com/mriscoc/Ender3v2/releases/latest)__.
