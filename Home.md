@@ -224,7 +224,7 @@ version, Z parameter can be used to set a manual Z-offset.
 * Extended DWIN library
 * Enhanced status messages
 * Improved status bar with temperature, flow, fan, z-offset and xyz positions
-* PID auto tune progress on display with plot
+* MPC/PID auto tune progress on display with plot
 * Leveling progress on display
 * Boot screen for M997
 * Transparent icons for better color theme adaptability
