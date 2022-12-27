@@ -1,3 +1,4 @@
+## First steps
 1. Check if your printer meets the firmware requirements here: https://github.com/mriscoc/Ender3V2S1/wiki#requirements
 2. Choose the correct firmware version according to: https://github.com/mriscoc/Ender3V2S1/wiki#versions
 3. Download the latest binary from the **[release page](https://github.com/mriscoc/Ender3V2S1/releases/latest)**.
@@ -14,7 +15,7 @@
 6. The display will be blank until the upgrade is finished (about 15 seconds).
 7. If you are upgrading from the original firmware or other fork, please restore
    defaults.
-8. Make the PID adjust and put the other [calibration parameters](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides)
+8. Make the MPC/PID adjust and put the other [calibration parameters](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides)
 
 ## Manual installation for Ender3 S1 with the STM32F4 SoC
 If the printer ignores the .bin file at the root of the SD card then try the same as for the F1 version but:  
