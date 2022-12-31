@@ -16,8 +16,8 @@ as the time reporting method:
 
 ![](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Cura_Display-Progress.jpg)
 
-Also, the status line shows the last message received through the Marlin core or by the
-**M117** command and it is not cleared automatically to avoid missing messages.
+The status line shows the last message received through the Marlin core or by the
+**M117** command.
 It is recommended to install a plugin in your slicer or Octoprint
 ([Detailed Progress](https://plugins.octoprint.org/plugins/detailedprogress/),
 [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/))
