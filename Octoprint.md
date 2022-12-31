@@ -90,7 +90,7 @@ handling settings in Octoprint:
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-error-handling.png)
 
 ## Arc Welder
-Active the option "G90/G91 overrides relative extruder mode" in Octoprint if use
+Active the option "G90/G91 overrides relative extruder mode" in Octoprint Settings/Features if use
 the [Arc Welder](https://github.com/FormerLurker/ArcWelderPlugin#printer-settings)
 plugin.
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/G90-G91.jpg)
