@@ -8,7 +8,7 @@ This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), ha
 
 ## Requirements
 In order to use this firmware, your printer must meet the following requirements:
-- A compatible control board: Creality 4.2.2, 4.2.3, 4.2.7, V24S1_301F1, V24S1_301F4 or SKR Mini E3_V3 for Ender series printers with a STM32 SoC.
+- A compatible control board: Creality 4.2.2, 4.2.3, 4.2.7, V24S1_301 or SKR Mini E3 V3 for Ender series printers with a STM32F103 or STM32F401 SoC.
 - A DWIN or DACAI color screen with encoder knob. Touch or legacy monocrome screens are not supported.  
 
 *You can modify your printer to meet these requirements*. 
