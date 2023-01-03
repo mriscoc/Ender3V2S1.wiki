@@ -23,4 +23,7 @@ For example, the points on the right are reachable positions if:
 > Max X position (248) + Probe X Offset (-42) **>** Bed X size (230) - Probe Margin (30)  
 
 If you continue to have a problematic test, disable the HS mode or decrease the probe z-feed rate, and review your BLTouch wire connections.
-If nothing helps then your BLTouch could be incompatible with this firmware or the standard connectivity, some users have success re-routing the sensor wires to the z-end stop connector and recompile the firmware for that connection.
+If nothing helps then your BLTouch could be incompatible with this firmware or the standard connectivity, some users have success re-routing the sensor wires to the z-end stop connector and recompiling the firmware for that connection.
+
+#### Note2:
+It is not necessary that the probe or nozzle goes exactly over the knob screws, that only has sense during the Assisted Tramming (G35), in more accuracy printers, where the screw thread type is known and you have the possibility to follow the indications for turn the leveling screws in degrees and minutes.
