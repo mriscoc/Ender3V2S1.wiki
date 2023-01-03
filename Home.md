@@ -16,7 +16,7 @@ In order to use this firmware, your printer must meet the following requirements
 ## Versions
 - **Ender 3v2 MM**: if you have the Ender 3v2 near to stock then use this version (Manual Mesh).
 - **Ender 3v2 BLT**: use this version if you installed a CR/3D/BLTouch level sensor in the Ender 3v2.
-- **Ender 3S1**: use this version if you have an Ender 3S1 printer with CRTouch
+- **Ender 3S1**: use this version if you have an Ender 3S1 printer with CRTouch, (F1 is for STM32F103 and F4 is for STM32F401 SoC)
 
 ### UBL versions
 Binaries with UBL in their filename have support for [Marlin Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html), this system is similar to the bilinear leveling but with a few extra features to provide users with more control. There are multiple guides on the web about UBL, we recommend reading about it before using this new leveling system.
