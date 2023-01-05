@@ -100,5 +100,5 @@ You can automatically close the mesh viewer with a [C108](https://github.com/mri
 ```gcode
 G29 L0 ; Load mesh from slot 0 (or use any other previously saved slot)
 G29 A  ; Activate UBL
-G29 J  ; Auto tilt mesh
+G29 J  ; Auto tilt mesh (optional)
 ```
