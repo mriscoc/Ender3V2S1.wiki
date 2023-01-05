@@ -56,14 +56,21 @@ Z2 is for set fade height to 2, so leveling correction is active only the first 
 a valid mesh you can get an `M112` error. Please follow [this guide](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Octoprint#error-handling)
 to change the error handing in Octoprint.   
 
+For UBL you can alternatively use these start G-codes after the `G28`:
+```gcode
+G28 ; Home all axes
+G29 L0 ; load a valid mesh from slot 0
+G29 A  ; active the UBL system
+```
 Verify that you don't have a `M501` in your start G-code script, that G-code will clear the UBL mesh data, so if you use M420 S1 to enable leveling you will have a mesh with all points in 0.
 
 If the mesh level compensation is enabled while printing you can see the color change (from white to blue or red depending on your current icon set)
 in the z-offset icon, in the most recent versions the icon background also blinks:   
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-status.jpg)   
 
-Some S1 users have accuracy problems with the CRTouch, 3DJurney has an [excellent guide for get a perfect first layer](https://www.printables.com/model/213992-perfect-1st-layers-ender-3-v2-ender-3s1-ender-3s1-).
+https://user-images.githubusercontent.com/2745567/210871760-1aff13d0-61ad-469f-b0fb-7bef22bbdac3.mp4
 
+Some S1 users have accuracy problems with the CRTouch, 3DJurney has an [excellent guide for get a perfect first layer](https://www.printables.com/model/213992-perfect-1st-layers-ender-3-v2-ender-3s1-ender-3s1-).
 
    
 ## High speed mode video   
