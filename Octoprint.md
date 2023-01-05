@@ -36,7 +36,7 @@ It is important that you disable the +V pins as indicated in the next picture.
 For propper use of this firmware and [Octoprint](https://docs.octoprint.org/en/master/features/gcode_scripts.html), use these G-code scripts
 to configure your Octoprint installation.  
   
-![Octoprint-config1](https://user-images.githubusercontent.com/2745567/112699361-a7009980-8e59-11eb-91b8-055196d79a94.jpg)
+![Octoprint-settings](https://github.com/mriscoc/Ender3V2S1/raw/Ender3V2S1-Released/screenshots/Octoprint-settings.jpg)
 
 Before print job starts
 ```gcode
