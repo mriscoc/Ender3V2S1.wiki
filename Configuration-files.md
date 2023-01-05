@@ -1,7 +1,8 @@
 Configuration files will allow you to customize your firmware without needing to recompile it,
 you just need to install the firmware most similar to your printer's configuration and
 adapt it using standard and custom G-codes. For example, you can use it for setup a Sprite
-Extruder Pro or an Ender extender kit to your Ender3V2.
+Extruder Pro or an Ender extender kit to your Ender3V2 or set your physical settings for
+the Neo printer.
 
 If you want to setup all your custom settings after flashing or after load defaults,
 you can write (with a texteditor) a small config.gco file (or another filename.gco) with content as:  
