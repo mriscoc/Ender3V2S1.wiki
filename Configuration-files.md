@@ -4,7 +4,7 @@ adapt it using standard and custom G-codes. For example, you can use it for setu
 Extruder Pro or an Ender extender kit to your Ender3V2.
 
 If you want to setup all your custom settings after flashing or after load defaults,
-you can write a small config.gco file (or another filename) with content as:  
+you can write (with a texteditor) a small config.gco file (or another filename.gco) with content as:  
 
 ```gcode
 ; Professional Firmware Configuration File
