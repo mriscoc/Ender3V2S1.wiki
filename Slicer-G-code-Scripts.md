@@ -37,8 +37,7 @@ G1 X0 Y220 ;Present print
 M106 S0 ;Turn-off fan
 M104 S0 ;Turn-off hotend
 M140 S0 ;Turn-off bed
-
-M84 X Y E ;Disable all steppers but Z
+M84 ;Disable steppers
 ```
 
 ## Prusa/Super Slicer G-code scripts
@@ -83,7 +82,7 @@ G1 X5 Y170 F{travel_speed*60} ; present print
 M140 S0 ; turn off heatbed
 M104 S0 ; turn off temperature
 M107 ; turn off fan
-M84 X Y E ; disable motors
+M84 ; disable motors
 ```
 
 ## Optional
