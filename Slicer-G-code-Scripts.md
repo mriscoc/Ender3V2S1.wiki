@@ -86,19 +86,24 @@ M84 ; disable motors
 ```
 
 ## Optional
-For run a mesh leveling on each print replace the line:
+For run a mesh leveling on each print replace the lines:
 ```gcode
+G28 ; home all
 M420 S1 Z2; Use Level Mesh up to 2mm;
 ```
-With
+For non UBL version with:
 ```gcode
-G29    ; Run mesh leveling on every print (non UBL)
-or
-G29 P1 ; Run mesh leveling on every print (UBL)
+G28 ; home all
+G29 ; Run mesh leveling on every print
+```
+Or for UBL version with:
+```gcode
+G29 P1 ; Home automatically and run mesh leveling on every print
 ```
 You can automatically close the mesh viewer with a [C108](https://github.com/mriscoc/Ender3V2S1/wiki/Custom-C-gcodes) in a new line after the G29. For load and tilt mesh leveling in UBL use:
 ```gcode
+G28 ; home all
 G29 L0 ; Load mesh from slot 0 (or use any other previously saved slot)
-G29 A  ; Activate UBL
-G29 J  ; Auto tilt mesh (optional)
+G29 A ; Activate UBL
+G29 J ; Auto tilt mesh (optional)
 ```
