@@ -45,6 +45,13 @@ M75 {{ event.name | truncate:85:... }}
 After print job completes
 ```gcode
 M77 ; End print screen
+;disable motors
+M84
+;disable all heaters
+{% snippet 'disable_hotends' %}
+{% snippet 'disable_bed' %}
+;disable fan
+M106 S0
 ```
 After print job is cancelled
 ```gcode
