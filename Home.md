@@ -18,17 +18,6 @@ In order to use this firmware, your printer must meet the following requirements
 - **Ender 3v2 BLT**: use this version if you installed a CR/3D/BLTouch level sensor in the Ender 3v2.
 - **Ender 3S1**: use this version if you have an Ender 3S1 printer with CRTouch, (F1 is for the STM32F103 and F4 is for the STM32F401 SoC)
 
-### UBL versions
-Binaries with UBL in their filename have support for [Marlin Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html), this system is similar to the bilinear leveling but with a few extra features to provide users with more control. There are multiple guides on the web about UBL, we recommend reading about it before using this new leveling system.
-
-* https://marlinfw.org/docs/features/unified_bed_leveling.html
-* https://all3dp.com/2/marlin-ubl-unified-bed-levelin-simply-explained/
-* https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin
-* https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/
-
-### Model Predictive Temperature Control ([MPC](https://marlinfw.org/docs/features/model_predictive_control.html))
-In the latest releases [MPC](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC) is being incorporated in all versions. MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters.
-
 You can download the __latest binaries__ from the assets at the bottom of
 the __[release page](https://github.com/mriscoc/Ender3v2/releases/latest)__.
 To know if you have the last release go to the info page in the display of
@@ -48,6 +37,17 @@ board version 4.2.2, CRTouch and support for UBL, you should download the file:
 > Ender3V2-422-BLTUBL-YYYYMMDD.bin
 
 ![Identificando_version_de_placa](https://user-images.githubusercontent.com/2745567/168324748-0c6dca47-41f3-4ad5-9146-a1a3caf6a7ce.jpg)
+
+### UBL versions
+Binaries with UBL in their filename have support for [Marlin Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html), this system is similar to the bilinear leveling but with a few extra features to provide users with more control. There are multiple guides on the web about UBL, we recommend reading about it before using this new leveling system.
+
+* https://marlinfw.org/docs/features/unified_bed_leveling.html
+* https://all3dp.com/2/marlin-ubl-unified-bed-levelin-simply-explained/
+* https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin
+* https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/
+
+### Model Predictive Temperature Control ([MPC](https://marlinfw.org/docs/features/model_predictive_control.html))
+In the latest releases [MPC](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC) is being incorporated in all versions. MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters.
 
 ## Special versions
 There are several special configurations here: https://github.com/mriscoc/Marlin_Configurations/releases
