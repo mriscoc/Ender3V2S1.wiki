@@ -17,8 +17,6 @@ The `DWIN_SET` display firmware / icon assets only apply to the DWIN display, fo
 
 # Display firmware, boot image and icons compilations
 This page list the display assets compilations compatible with [Professional firmware](https://github.com/mriscoc/Ender3V2S1/releases/latest) fork.
-Not all icons compilations are available for the DWIN_SET and private.
-
 
 ## How to install
 1. Get an µSD card of 8GB or less.
@@ -34,7 +32,7 @@ Not all icons compilations are available for the DWIN_SET and private.
 1. Turn off the printer and remove the µSD card from the screen unit
 1. Reassembly the screen unit  
   
-If you want to change only the icons oF the DWIN screen, then you can leave only the **9.ICO** file
+If you want to change only the icons of the DWIN screen, then you can leave only the **9.ICO** file
 inside of the DWIN_SET folder.  
 If you weren't able to update the display, verify the format of the µSD Card
 (MBR, FAT32 and allocation unit of 4096 bytes) and the CRC of the files.
