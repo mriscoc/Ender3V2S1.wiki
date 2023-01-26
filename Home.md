@@ -1,6 +1,10 @@
 # Welcome to the best Ender 3 V2/S1 firmware
 This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), has been optimized and has enhancements for the Creality Ender 3 V2/S1 printer. This is an **universal firmware** that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory. The firmware and its wiki are not really intended for beginners but as a supplement to already existing guides.  
 
+## How to search in this Wiki
+Use the search box of Github to write your keywords and select `In this repository` then in the list of results select `Wikis`
+![image](https://user-images.githubusercontent.com/2745567/214766100-0451882e-f731-4e70-9cb3-813ab7aebe07.png)
+
 [How to install the firmware](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware)  
    
 <img align="left" src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" />
