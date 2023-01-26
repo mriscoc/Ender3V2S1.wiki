@@ -130,7 +130,7 @@ Check if you have Pillow installed:
 >pip3 list Pillow
 Package Version
 ------- -------
-Pillow  9.1.1
+Pillow  9.1.1   <-- Pillow must be listed!
 ```
 
 ### Installing the Pillow Python library
