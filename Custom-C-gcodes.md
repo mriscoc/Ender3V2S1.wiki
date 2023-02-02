@@ -14,7 +14,7 @@ This firmware implements some special custom g-codes to allow you to configure p
 * **C412 Mn** : set run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)
 * **C510 Un** : lock/unlock the screen (C510 U1 to unlock)
 * **C562 En** : invert the Extruder (E1 to invert)
-* **C810 An Bn Cn Dn En** : sets up the toolbar shortcuts A..E to funtions 0..11
+* **C810 An Bn Cn Dn En** : sets up the toolbar shortcuts A..E to functions 0..n (0 disable that shortcut)
 * **C851 Sn [Zn] Mn** : Set probe Z feed speed (S) in cm/s, Multiple probing (Mn>1) or disables it (M0), in manual mesh version, Z parameter can be used to set a manual Z-offset.
 
 After changing any parameter, send an M500 to save to EEPROM and make it permanent.
