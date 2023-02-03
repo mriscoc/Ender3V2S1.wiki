@@ -29,8 +29,8 @@ M300 P200              ; Beep
 M117 Configuration Applied
 ```
 A configuration G-code file should not have any motion command (G0, G1, G28, G29, etc),
-you can add any configuration G-code, for example you could add an M851 to set your
-probe offset or a C104 to raise your maximum hotend temperature.
+you can add any configuration G-code, for example you could add an `M851` to set your
+probe offset, `M92 E425` to set the extruder steps by mm or a `C104` to raise your maximum hotend temperature.
 To apply a configuration file, simply select it in the printer and press the encoder button.
 
 If the file `config.gco` is renamed to `auto0.g` in the SD card it will be loaded automatically at the next boot.
