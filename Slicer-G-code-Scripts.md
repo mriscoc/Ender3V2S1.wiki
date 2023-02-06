@@ -1,4 +1,6 @@
 This is only a general suggestion; the exact parameters depend on your hardware setup and preferences. These scripts assume a standard Ender 3 V2/S1 with a bed of 220x220 mm or similar.
+  
+**Note**: to enable the leveling system, a valid mesh must be loaded into memory. Verify if you have a valid mesh in memory by opening the mesh viewer.
 
 ## Cura G-code scripts
 
@@ -84,8 +86,6 @@ M104 S0 ; turn off temperature
 M107 ; turn off fan
 M84 ; disable motors
 ```
-  
->**Note**: to enable the leveling system, a valid mesh must be loaded into memory. Verify if you have a valid mesh in memory by opening the mesh viewer.
 
 ## Optional
 For run a mesh leveling on each print replace the lines:
