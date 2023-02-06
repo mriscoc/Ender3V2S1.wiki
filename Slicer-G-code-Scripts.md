@@ -85,6 +85,8 @@ M107 ; turn off fan
 M84 ; disable motors
 ```
 
+>**Note**: to enable the leveling system, a valid mesh must be loaded into memory. Verify if you have a valid mesh in memory by opening the mesh viewer.
+
 ## Optional
 For run a mesh leveling on each print replace the lines:
 ```gcode
