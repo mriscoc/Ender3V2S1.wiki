@@ -10,7 +10,7 @@ CHEP video review of the g-code preview feature: <https://youtu.be/Q-OA9_t9bGc>
 [![CHEP video review of the g-code preview](https://img.youtube.com/vi/Q-OA9_t9bGc/sddefault.jpg)](https://youtu.be/Q-OA9_t9bGc)
 
 For be able to generate g-code with thumbnail it is necessary to install
-**[Python 3](https://www.python.org/downloads/)** and a script/plugin in your slicer. Prusa/Super Slicer also requires the Python `Pillow` library.
+**[Python 3](https://www.python.org/downloads/)** and a script/plugin in your slicer. Prusa/Super Slicer also requires the Python `Pillow` library. The scrips are only tested with the latest stable slicer version. There is no guarantee of support for unstable versions (Alpha, Beta, etc.)
 
 First download the **correct** script/plugin:  
 
