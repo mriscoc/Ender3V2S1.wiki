@@ -2,7 +2,10 @@
 1. Check if your printer meets the firmware requirements here: https://github.com/mriscoc/Ender3V2S1/wiki#requirements
 2. Choose the correct firmware version according to: https://github.com/mriscoc/Ender3V2S1/wiki#versions
 3. Download the latest binary from the **[release page](https://github.com/mriscoc/Ender3V2S1/releases/latest)**.
-4. Shorter the firmware filename to something unique as: fw20221226.bin use a different filename each time.
+4. Shorter the firmware filename to something unique as: fw20221226.bin use a different filename each time.  
+
+Consult a guide to update the firmware of your board, some have specific requirements, the SKR Mini for example,
+requires the firmware name to be changed to "firmware.bin".
 
 ## Manual installation for Ender3 V2 and S1 with STM32F1 SoC  
 
