@@ -34,8 +34,11 @@ to print o upload a theme file.
 [Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/default_theme.gcode)   
 
 ```gcode
-;Default theme file
-;
+; Default theme file
+; Professional Firmware Theme File
+;=====================================================
+C10                  ; Mark as a configuration/theme file
+;-----------------------------------------------------
 C11 E2  R1 G2 B1     ;Screen Background
 C11 E3  R29 G49 B15  ;Cursor
 C11 E4  R2 G9 B5     ;Title Background
@@ -55,8 +58,12 @@ C11 E17 R2 G7 B4     ;Bar Fill
 C11 E18 R31 G63 B31  ;Indicator value
 C11 E19 R31 G63 B31  ;Coordinate value
 ;
-M500 ;Save to EEPROM
-M997 ;Reboot
+C11 E0  ;Preview changes
+;-----------------------------------------------------
+G4 S1                ; Wait a second
+M300 P200            ; Beep
+M117 Theme Applied
+
 ```
 
 ## Red Theme
@@ -65,8 +72,11 @@ M997 ;Reboot
 [Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/red_theme.gcode)   
 
 ```gcode
-;Red Theme file
-;
+; Red Theme file
+; Professional Firmware Theme File
+;=====================================================
+C10                  ; Mark as a configuration/theme file
+;-----------------------------------------------------
 C11 E2  R15 G0 B0    ;Screen Background
 C11 E3  R31 G50 B23  ;Cursor
 C11 E4  R31 G0 B0    ;Title Background
@@ -87,6 +97,11 @@ C11 E18 R31 G50 B23  ;Indicator value
 C11 E19 R31 G50 B23  ;Coordinate value;
 ;
 C11 E0  ;Preview changes
+;-----------------------------------------------------
+G4 S1                ; Wait a second
+M300 P200            ; Beep
+M117 Theme Applied
+
 ```
 ## Green Theme
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/Green.jpg)   
@@ -94,8 +109,11 @@ C11 E0  ;Preview changes
 [Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/green_theme.gcode)   
 
 ```gcode
-;Green Theme file
-;
+; Green Theme file
+; Professional Firmware Theme File
+;=====================================================
+C10                  ; Mark as a configuration/theme file
+;-----------------------------------------------------
 C11 E2  R0 G20 B0    ;Screen Background
 C11 E3  R0 G63 B0    ;Cursor
 C11 E4  R0 G31 B0    ;Title Background
@@ -116,6 +134,11 @@ C11 E18 R18 G63 B10  ;Indicator value
 C11 E19 R18 G63 B10  ;Coordinate value;
 ;
 C11 E0  ;Preview changes
+;-----------------------------------------------------
+G4 S1                ; Wait a second
+M300 P200            ; Beep
+M117 Theme Applied
+
 ```
 
 ## Blue Theme
@@ -124,8 +147,11 @@ C11 E0  ;Preview changes
 [Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/blue_theme.gcode)   
 
 ```gcode
-;Blue theme file
-;
+; Blue theme file
+; Professional Firmware Theme File
+;=====================================================
+C10                  ; Mark as a configuration/theme file
+;-----------------------------------------------------
 C11 E2  R2 G4 B6     ;Screen Background
 C11 E3  R0 G31 B31   ;Cursor
 C11 E4  R0 G20 B20   ;Title Background
@@ -146,6 +172,11 @@ C11 E18 R18 G63 B31  ;Indicator value
 C11 E19 R18 G63 B31  ;Coordinate value
 ;
 C11 E0  ;Preview changes
+;-----------------------------------------------------
+G4 S1                ; Wait a second
+M300 P200            ; Beep
+M117 Theme Applied
+
 ```
 
 ## Gray Theme
@@ -154,8 +185,11 @@ C11 E0  ;Preview changes
 [Download](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/themes/gray_theme.gcode)   
 
 ```gcode
-;Gray theme file
-;
+; Gray theme file
+; Professional Firmware Theme File
+;=====================================================
+C10                  ; Mark as a configuration/theme file
+;-----------------------------------------------------
 C11 E2  R4 G8 B4     ;Screen Background
 C11 E3  R20 G40 B20  ;Cursor
 C11 E4  R10 G20 B10  ;Title Background
@@ -176,14 +210,22 @@ C11 E18 R26 G52 B26  ;Indicator value
 C11 E19 R26 G52 B26  ;Coordinate value;
 ;
 C11 E0  ;Preview changes
+;-----------------------------------------------------
+G4 S1                ; Wait a second
+M300 P200            ; Beep
+M117 Theme Applied
+
 ```
 
 ## User contribution Themes
 Open a text editor, copy and paste the theme G-code commands, save the file with as .gcode or .gco extension.
 ### MrBamse purple theme:
 ```gcode
-;Purple Theme File
-;
+; Purple Theme File
+; Professional Firmware Theme File
+;=====================================================
+C10                  ; Mark as a configuration/theme file
+;-----------------------------------------------------
 C11 E2  R15 G0 B14  ;Screen Background
 C11 E3  R30 G0 B30  ;Cursor
 C11 E4  R0  G0 B0   ;Title Background
@@ -204,4 +246,9 @@ C11 E18 R31 G63 B31 ;Indicator value
 C11 E19 R31 G63 B31 ;Coordinate value
 ;
 C11 E0  ;Preview changes
+;-----------------------------------------------------
+G4 S1                ; Wait a second
+M300 P200            ; Beep
+M117 Theme Applied
+
 ```
