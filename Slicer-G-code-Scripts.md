@@ -109,5 +109,4 @@ For load and optionally tilt the mesh leveling in UBL, use:
 G28 ; home all
 G29 L0 ; Load mesh from slot 0 (or use any other previously saved slot)
 G29 A ; Activate UBL
-G29 J ; Auto tilt mesh (optional)
 ```
