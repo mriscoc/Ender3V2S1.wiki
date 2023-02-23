@@ -63,7 +63,7 @@ M109 S[first_layer_temperature] ; wait for extruder temp
 M207 F{ retract_speed[0] * 60} S[retract_length_0] Z[retract_lift_0]
 M208 F{ deretract_speed[0] * 60} S[retract_restart_extra_0]
 G28 ; home all
-M420 S1 Z2 ; Active mesh leveling
+M420 S1 Z2; Use a mesh leveling up to 2mm (a valid mesh must be loaded into RAM);
 G1 Z2 F240
 G1 X2 Y10 F3000
 G1 Z0.28 F240
