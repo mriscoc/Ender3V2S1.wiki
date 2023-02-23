@@ -91,7 +91,7 @@ M84 ; disable motors
 For run a mesh leveling on each print replace the lines:
 ```gcode
 G28 ; home all
-M420 S1 Z2; Use Level Mesh up to 2mm;
+M420 S1 Z2; Use a mesh leveling up to 2mm (a valid mesh must be loaded into RAM);
 ```
 For non UBL version with:
 ```gcode
