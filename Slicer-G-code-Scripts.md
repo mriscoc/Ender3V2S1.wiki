@@ -15,7 +15,7 @@ M221 S100 ;Reset Flowrate
 
 G92 E0 ; Reset Extruder
 G28 ; Home all axes
-M420 S1 Z2; Use Level Mesh up to 2mm;
+M420 S1 Z2; Use a mesh leveling up to 2mm (a valid mesh must be loaded into RAM);
 G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed
 G1 X0.1 Y20 Z0.3 F5000.0 ; Move to start position
 G1 X0.1 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line
@@ -104,7 +104,7 @@ Or for UBL version with:
 G29 P1 ; Home automatically and run mesh leveling on every print
 C108 ; Close the mesh viewer (optional)
 ```
-For load and optionally tilt the mesh leveling in UBL, use:
+For load the mesh leveling in UBL, use:
 ```gcode
 G28 ; home all
 G29 L0 ; Load mesh from slot 0 (or use any other previously saved slot)
