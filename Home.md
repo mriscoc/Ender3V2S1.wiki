@@ -57,7 +57,7 @@ In the latest releases [MPC](https://github.com/mriscoc/Special_Configurations/r
 precompiled binaries of Ender 3S1 F4, for the F4 with UBL version more [standard feature had to be removed](https://github.com/mriscoc/Ender3V2S1/issues/502).
 
 ## Special versions
-There are several special configurations here: https://github.com/mriscoc/Marlin_Configurations/releases
+There are several special configurations here: https://github.com/mriscoc/Special_Configurations/releases
 
 - [Linear Advance (LA) versions](https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance)
 - [Input Shaping (IS) versions](https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping)
