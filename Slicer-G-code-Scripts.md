@@ -99,14 +99,15 @@ G28 ; home all
 G29 ; Run mesh leveling on every print
 C108 ; Close the mesh viewer (optional)
 ```
-Or for UBL version with:
-```gcode
-G29 P1 ; Home automatically and run mesh leveling on every print
-C108 ; Close the mesh viewer (optional)
-```
+## UBL
 For load the mesh leveling in UBL, use:
 ```gcode
 G28 ; home all
 G29 L0 ; Load mesh from slot 0 (or use any other previously saved slot)
 G29 A ; Activate UBL
+```
+For run a UBL mesh leveling on each print:
+```gcode
+G29 P1 ; Home automatically and run mesh leveling on every print
+C108 ; Close the mesh viewer (optional)
 ```
