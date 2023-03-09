@@ -34,6 +34,9 @@ you can add any configuration G-code, for example you could add an `M851` to set
 probe offset, `M92 E425` to set the extruder steps/mm or a `C104` to raise your maximum hotend temperature.
 To apply a configuration file, simply select it in the printer and press the encoder button.
 
+You can get your current configuration using the G-code [M503](https://marlinfw.org/docs/gcode/M503.html) note
+only the values relevant to you and copy them in the configuration file.
+
 If the file `config.gco` is renamed to `auto0.g` in the SD card it will be loaded automatically at the next boot.
 
 For have a description of what each G-code means, refer to [Marlin's standard g-code documentation](https://marlinfw.org/meta/gcode/), also review the [special custom g-codes](https://github.com/mriscoc/Ender3V2S1/wiki/Custom-C-gcodes).
