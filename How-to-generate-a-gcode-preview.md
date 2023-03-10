@@ -118,13 +118,13 @@ the command (open a cmd window)
 
 ```
 >where python
-C:\Python\python.exe
+C:\Python\python.exe   <-- It is an example and depends on your Python installation
 ```
 
 Open a terminal and confirm that your Python installation is ok:
 ```
 >python -V
-Python 3.10.4
+Python 3.10.4   <-- Could be other 3.1.X version (V is in uppercase)
 ```
 Check if you have Pillow installed:
 ```
