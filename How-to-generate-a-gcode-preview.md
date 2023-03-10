@@ -81,7 +81,7 @@ Check if the extension of the file is `*.py` and not `*.py.txt` (some computers 
 
 **Header from the Prusa / Super Slicer script**:
 ```python
-#!/usr/bin/python3
+#!/usr/bin/env python3
 
 # ------------------------------------------------------------------------------
 # Prusa / Super Slicer post-processor script for the Professional Firmware
