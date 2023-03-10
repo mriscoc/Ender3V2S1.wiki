@@ -1,4 +1,4 @@
-If you have the stock icons and display assets you don't need to update the display to use this firmware. Currently Creality provides three kinds of screen units:
+If you have the stock icons and display assets you don't need to update the display to use this firmware. Currently Creality provides several types of screen units:
 
 **DWIN display**, originally found in Ender 3V2  
 ![Ender3v2-DWIN](https://user-images.githubusercontent.com/2745567/156829365-a58a3afc-77e3-40b9-9e16-5edfe3073de8.jpg)
