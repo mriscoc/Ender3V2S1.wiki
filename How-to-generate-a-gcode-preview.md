@@ -1,4 +1,4 @@
-This firmware allows to show a preview ([no on DACAI screens (S1)](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview#dacai-screen-units-dont-support-g-code-preview)) of g-codes that have a jpeg thumbnail (maximum of 20kbytes)
+This firmware allows to show a preview ([DACAI screens may need a firmware upgrade](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview#dacai-screen-units)) of g-codes that have a jpeg thumbnail (maximum of 20kbytes)
 coded in base64 and automatically embedded using a script by the slicer. **Warning!** if you send
 the g-code file to the µSD using Octoprint, the thumbnail and any other
 information additional to pure g-code could be stripped. For test if your firmware and screen are capable of show a preview
@@ -154,7 +154,7 @@ this, flashing your screen unit with a compatible display asset: https://github.
 
 ![QRGlitches](https://user-images.githubusercontent.com/2745567/163877924-c8e3af32-ba6c-4a72-944a-1c3d15870c98.png)
 
-### DACAI screen units don't support G-code preview
-The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens can't display the G-code preview due to the lack of support in their display firmware, if you have a DACAI screen you will get something similar to this:
+### DACAI screen units
+The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens may need a firmware upgrade, download the firmware from [display assets](https://github.com/mriscoc/Ender3V2S1/blob/Ender3V2S1-Released/display%20assets/dacai_update.zip?raw=true).
 
 ![No-preview-in-DACAI](https://user-images.githubusercontent.com/2745567/159108705-46486467-bce8-4719-b7b1-27cb594b0e6d.jpg)
