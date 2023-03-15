@@ -13,4 +13,5 @@ If a valid mesh was previously saved in slot 0 in EEPROM, it is loaded into memo
 ![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-3.jpg)
 
 When a valid mesh leveling is loaded and activated, you will see the z-offset icon change as in this video:
-https://user-images.githubusercontent.com/2745567/210678467-308f3f9c-9c05-4ef8-8824-d4e48a072bc0.mp4
+
+[![image](https://user-images.githubusercontent.com/2745567/225433509-79ace4dc-9327-4a7b-b40b-c9080885d1dc.png)](https://user-images.githubusercontent.com/2745567/210678467-308f3f9c-9c05-4ef8-8824-d4e48a072bc0.mp4)
