@@ -155,6 +155,6 @@ this, flashing your screen unit with a compatible display asset: https://github.
 ![QRGlitches](https://user-images.githubusercontent.com/2745567/163877924-c8e3af32-ba6c-4a72-944a-1c3d15870c98.png)
 
 ### DACAI screen units
-The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens may need a firmware upgrade, download the firmware from [display assets](https://github.com/mriscoc/Ender3V2S1/blob/Ender3V2S1-Released/display%20assets/dacai_update.zip?raw=true).
+The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens may need a firmware upgrade, download the firmware from [display assets](https://github.com/mriscoc/Ender3V2S1/blob/Ender3V2S1-Released/display%20assets/dacai_update.zip?raw=true). Put the **firmware.zlib** file in the root of your µSD card and install it in the screen unit.
 
 ![No-preview-in-DACAI](https://user-images.githubusercontent.com/2745567/159108705-46486467-bce8-4719-b7b1-27cb594b0e6d.jpg)
