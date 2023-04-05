@@ -1,4 +1,4 @@
-## How to make the Manual Mesh
+## How to make the Manual Mesh (MM)
 
 In the latest version it is possible to launch the manual mesh from the screen and allows you precisely adjust Z and go to the
 next point. Do not forget to save the mesh at the end.
