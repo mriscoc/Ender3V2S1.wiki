@@ -16,7 +16,7 @@ If you have the stock icons and display assets you don't need to update the disp
 The `DWIN_SET` display firmware / icon assets only apply to the DWIN display, for the DACAI screens, you should use the `private` display firmware / icon assets.
 
 # Display firmware, boot image and icons compilations
-This page list the display assets compilations compatible with [Professional firmware](https://github.com/mriscoc/Ender3V2S1/releases/latest) fork.
+This page list the display assets compilations compatible with [Professional firmware](https://github.com/mriscoc/Ender3V2S1/releases/latest).
 
 ## How to install
 1. Get an µSD card of 8GB or less.
