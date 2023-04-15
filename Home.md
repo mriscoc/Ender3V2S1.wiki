@@ -63,6 +63,7 @@ There are several special configurations here: https://github.com/mriscoc/Specia
 - [Input Shaping (IS) versions](https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping)
 - [Marlin #5 temperature sensor (T5) V6/Volcano](https://github.com/mriscoc/Special_Configurations/releases/tag/T5)
 - [Marlin #13 (3950) temperature sensor (T13) 300°C support (Sprite Extruder Pro)](https://github.com/mriscoc/Special_Configurations/releases/tag/T13)
+- [CV Laser Module Support (CVLM)](https://github.com/mriscoc/Special_Configurations/releases/tag/CVLM)  
 
 Other custom builds can be compiled using the [Configurator](https://github.com/mriscoc/Special_Configurations):  
 ![](https://raw.githubusercontent.com/mriscoc/Special_Configurations/main/images/Configurator.png)
