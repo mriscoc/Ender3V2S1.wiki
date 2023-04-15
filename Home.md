@@ -64,6 +64,9 @@ There are several special configurations here: https://github.com/mriscoc/Specia
 - [Marlin #5 temperature sensor (T5) V6/Volcano](https://github.com/mriscoc/Special_Configurations/releases/tag/T5)
 - [Marlin #13 (3950) temperature sensor (T13) 300°C support (Sprite Extruder Pro)](https://github.com/mriscoc/Special_Configurations/releases/tag/T13)
 
+Other custom builds can be compiled using the [Configurator](https://github.com/mriscoc/Special_Configurations):  
+![](https://raw.githubusercontent.com/mriscoc/Special_Configurations/main/images/Configurator.png)
+
 ## Community links
 * [Telegram](https://t.me/ender3v2s1firmware)
 * [Reddit](https://www.reddit.com/r/Ender3v2Firmware) 
