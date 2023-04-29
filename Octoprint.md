@@ -55,15 +55,16 @@ M106 S0
 ```
 After print job is cancelled
 ```gcode
+M77 ; Stop print timer
 M117 Cancelling
-M77 ; End print screen
-;disable motors
-M84
+G27 ; Goto park position
+M84 ; disable motors
+
 ;disable all heaters
 {% snippet 'disable_hotends' %}
 {% snippet 'disable_bed' %}
-;disable fan
-M106 S0
+
+M106 S0 ; disable fan
 M117 Print was cancelled
 ```
 After print job is paused
