@@ -9,6 +9,8 @@ If you have a Neo / Max / Plus or modified your printer with a custom fan duct, 
 5. If you have a Runout sensor, configure the active mode (`Advanced / Filament Setting /Runout Active`).
 6. Store your settings and `Control/Reboot` printer.
 
+![Physical settings](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/physical-settings-1.jpg)  
+
 ### Finding the Min/Max position
 This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 without modifications. If you have a Neo / Max or do some physical mod, you probably need to adjust your physical settings.
 
