@@ -1,8 +1,8 @@
 Many calibrations, bed tramming, z-offset, mesh leveling could be affected by temperature, more on some printers than others. If your Ender V2/S1 printer does not have hardware modifications (stock) you can use the firmware as it is, for Neo, Max, Plus printers or if you made any hardware changes (bed, hot-end, fan duct, etc.) you must adjust some physical parameters. If your custom fan duct tutorial indicates to change the home offsets read this: [How to set the home offsets](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-set-the-home-offsets).  
 
-If you are using a host like Pronterface or [Octoprint](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint) remember to [set the serial port to 250000 baud](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint#high-speed-serial-communication).  
+> If you are using a host like Pronterface or [Octoprint](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint) remember to [set the serial port to 250000 baud](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint#high-speed-serial-communication).  
 
-If you have a [CRTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch#notes-about-crtouch), disable HS mode if you intend to use a mesh larger than 5x5.  
+> If you have a [CRTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch#notes-about-crtouch), disable HS mode if you intend to use a mesh larger than 5x5.  
 
 ## Physical preparation
 If you have a Neo / Max / Plus or modified your printer with a custom fan duct, your probe ([CR/3D/BLTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch)) has other offsets than stock or maybe you have a bigger bed or axis, you could require some physical adjustments.
