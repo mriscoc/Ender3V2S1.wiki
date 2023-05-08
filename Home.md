@@ -6,7 +6,6 @@ Use the search box of Github to write your keywords and select `In this reposito
 ![image](https://user-images.githubusercontent.com/2745567/214766100-0451882e-f731-4e70-9cb3-813ab7aebe07.png)
 
 ## Wiki
- - [About of this firmware and features](https://github.com/mriscoc/Ender3V2S1/wiki)
  - [How to install the firmware](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware)
  - [Getting started](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides)
  - [Saving preferences in Configuration Files](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files)
