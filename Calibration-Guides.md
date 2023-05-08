@@ -2,7 +2,7 @@ Many calibrations, bed tramming, z-offset, mesh leveling could be affected by te
 
 > If you are using a host like Pronterface or [Octoprint](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint) remember to [set the serial port to 250000 baud](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint#high-speed-serial-communication).  
 
-> If you have a [CRTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch#notes-about-crtouch), disable HS mode if you intend to use a mesh larger than 5x5.  
+> If you have a **CRTouch** check the notes about [disabling HS mode](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch#notes-about-crtouch), if you intend to use a mesh larger than 5x5.  
 
 ## Physical preparation
 If you have a Neo / Max / Plus or modified your printer with a custom fan duct, your probe ([CR/3D/BLTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch)) has other offsets than stock or maybe you have a bigger bed or axis, you could require some physical adjustments.
