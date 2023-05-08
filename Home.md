@@ -5,7 +5,14 @@ This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), ha
 Use the search box of Github to write your keywords and select `In this repository` then in the list of results select `Wikis`  
 ![image](https://user-images.githubusercontent.com/2745567/214766100-0451882e-f731-4e70-9cb3-813ab7aebe07.png)
 
-[How to install the firmware](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware)  
+## Wiki
+ - [About of this firmware and features](https://github.com/mriscoc/Ender3V2S1/wiki)
+ - [How to install the firmware](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware)
+ - [Getting started](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides)
+ - [Saving preferences in Configuration Files](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files)
+ - [Installing a 3D/BLTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch)
+ - [Color themes](https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes)
+ - [How to use with Octoprint](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint)
    
 <img align="left" src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" />
 <img  src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main-iconset.jpg" width="270" height="480" />
