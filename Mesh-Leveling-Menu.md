@@ -4,10 +4,9 @@ The leveling system is automatically disabled after any home axis operation to p
 
 The `Activate leveling` menu item, if present (it is disabled by default), is only a tool, it is like typing M420 S1 for activate and M420 S0 to deactivate mesh leveling in a terminal. Mesh leveling is also deactivated by homing, that's why it is important to write `M420 S1` (or `G29 A` for UBL) after G28 in the start G-code script of your slicer.
 
-### UBL 
 In [**UBL**](https://github.com/mriscoc/Ender3V2S1/wiki/UBL-versions) `G29 P1` creates a mesh and store in memory. `G29 S0` saves the current mesh in memory to slot 0 in EEPROM, `G29 L0` loads a mesh from EEPROM slot 0 into memory. When you select `Auto build Mesh` in menu, a leveling mesh is created in memory and it is ready for be used, the printer will ask you to save the mesh into the current selected slot in the EEPROM.
 
-If a valid mesh was previously saved in slot 0 in EEPROM, it is loaded into memory at power on. Create or load your mesh, and save in a mesh slot, then save EEPROM configuration, The slot used for auto mesh loading is saved in the configuration EEPROM area. If you do not save the slot the printer will not know what slot autoload after rebooting. You can use that mesh activating the leveling system by using `G29 A` or `M420 S1`.
+If a valid mesh was previously saved in slot 0 in EEPROM, it is loaded into memory at power on. After updating the firmware, load your previously UBL mesh, and save again in mesh slot, then save EEPROM configuration, if you do not save the slot the printer will not know what slot autoload after rebooting. You can use that mesh activating the leveling system by using `G29 A` or `M420 S1`.
 
 ![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-1.jpg)
 ![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-2.jpg)
