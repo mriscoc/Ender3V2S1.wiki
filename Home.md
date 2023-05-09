@@ -11,6 +11,7 @@ Use the search box of Github to write your keywords and select `In this reposito
  - [Saving preferences in Configuration Files](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files)
  - [Installing a BL/3D/CRTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch)
  - [Connecting to a host like Octoprint/Pronterface](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint)
+ - [Third party videos](https://github.com/mriscoc/Ender3V2S1/wiki/Third-party-videos-and-articles-about-of-Professional-Firmware)
    
 <img align="left" src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" />
 <img  src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main-iconset.jpg" width="270" height="480" />
