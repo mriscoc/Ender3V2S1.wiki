@@ -1,6 +1,6 @@
 ## High speed serial communication
 This firmware has a highspeed serial connection, please change the **Baudrate**
-to AUTO or 250000 bps in host software as Octoprint. This firmware is **incompatible**
+to AUTO or 250000 bps in host software such as Octoprint, Pronterface, etc. This firmware is **incompatible**
 with the plugin *Meatpack* and it is unnecessary due to the higher communication speed.
 
 > For BTT SKR boards the default baud is 115200.  
