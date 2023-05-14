@@ -96,7 +96,7 @@ Then change SD Cancel Command to [`M524`](https://marlinfw.org/docs/gcode/M524.h
 Also add the `M524` to Emergency commands and long running commands.
 
 ## Error Handling
-Octoprint can sometimes send an emergency stop (kill) signal to the printer if it gets an unexpected response, for example when you try to enable the leveling system without a valid mesh loaded in memory. If you get an **M112** interrupt error on your printer and want to ignore this warning, change the error handling settings in Octoprint: 
+Octoprint can sometimes send an emergency stop (kill) signal to the printer if it gets an unexpected response, for example when you try to enable the [leveling system without a valid mesh loaded in memory](https://github.com/mriscoc/Ender3V2S1/wiki/Mesh-Leveling-Menu). If you get an **M112** interrupt error on your printer and want to ignore this warning, change the error handling settings in Octoprint: 
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-error-handling.png)
 
 ## Arc Welder
