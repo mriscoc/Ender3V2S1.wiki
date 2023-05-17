@@ -1,6 +1,6 @@
 This firmware implements some special custom g-codes to allow you to configure parameters not available in normal standard Marlin g-codes. You can include them in your G-code scripts or send to the printer, for the last you need to use a host/terminal with **support for non-standard** G-codes or create a .gcode file and "print" it.
 
-> **Note**: Pronterface currently doesn't support non-standard G-codes.
+> **Note**: A special version of Pronterface is needed to support non-standard G-codes: https://github.com/mriscoc/Pronterface-PFEd/releases/tag/PFEd-20230517
 
 * **C10** : Mark the g-code file as a [Configuration file](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files) to avoid confirm to print and print done dialogs (at least one space is currently required after the C10).
 * **C11 En Rn Gn Bn** : [colorize UI elements](https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes) (C11 E0 to update the screen)
