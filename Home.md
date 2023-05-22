@@ -19,7 +19,7 @@ Use the search box of Github to write your keywords and select `In this reposito
 ## Requirements
 In order to use this firmware, your printer must meet the following requirements:
 - A compatible control board: Creality 4.2.2, 4.2.3, 4.2.7, V24S1_301 or SKR Mini E3 V3 for Ender series printers with a STM32F103 or STM32F401 SoC.
-- A DWIN or DACAI color screen with encoder knob. Touch or legacy monocrome screens are not supported.  
+- A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monocrome screens are not supported.  
 
 *You can modify your printer to meet these requirements*. 
 
@@ -88,7 +88,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 # Firmware features
 
 * Universal RCT6/RET6 Ender 3 V2/S1 Support
-* DWIN / DACAI screens support
+* DWIN / DACAI / TJC / SYNWIT display support
 * Improved support for Manual Mesh and CR/3D/BLTouch
 * User configurable power lost recovery enabler
 * Manual and assisted bed tramming
@@ -242,7 +242,7 @@ version, Z parameter can be used to set a manual Z-offset.
 <img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Bed-visualizer.png" width="350" height="225" />
 
 ### Display enhancements
-* Extended DWIN library
+* Extended Display library
 * Enhanced status messages
 * Improved status bar with temperature, flow, fan, z-offset and xyz positions
 * MPC/PID auto tune progress on display with plot
