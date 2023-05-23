@@ -40,7 +40,7 @@ solve some issues, remember to change the name of the bin file between attempts.
 
 Try renaming the firmware file to a shorter filename.  
 
-If your display remains blank try with other µSD card, format it to MBR, FAT32
+If your display remains blank try with another SD card, format it to MBR, FAT32
 and 4069 allocation unit and put in a **renamed** .bin file.
 Upgrading the display firmware is **not mandatory** for this release.  
 
