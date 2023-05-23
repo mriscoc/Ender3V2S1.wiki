@@ -40,9 +40,10 @@ solve some issues, remember to change the name of the bin file between attempts.
 
 Try renaming the firmware file to a shorter filename.  
 
-If your display remains blank try with another SD card, format it to MBR, FAT32
-and 4069 allocation unit and put in a **renamed** .bin file.
-Upgrading the display firmware is **not mandatory** for this release.  
+If your display remains blank or the printer doesn't boot try with another SD card with
+a size equal to or less than 16GB, format it to MBR, FAT32 and 4069 allocation unit
+and put in a **renamed** .bin file. Updating the display firmware is **not mandatory**
+for this release.  
 
 If you did change the DWIN_SET before and got a display as this:  
   
