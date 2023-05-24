@@ -33,8 +33,7 @@ Write the location of your Python installation and script on the slicer
   
 ![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
 
-Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 for the G-code thumbnails.
-The firmware **only recognizes** thumbnails with a size of **230x180** pixel   
+Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 (200x200 for TJC display) for the G-code thumbnails.   
   
 ![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
@@ -65,7 +64,7 @@ processing plugin popup**
 
 ![Cura 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curasettings1.png)  
    
-The firmware **only recognizes** thumbnails with a size of **230x180** pixel, pay attention to the name of the selected script `Create JPEG Thumbnail`  
+Pay attention to the name of the selected script `Create JPEG Thumbnail`  
   
 ![Cura 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curasettings2.png)   
 
