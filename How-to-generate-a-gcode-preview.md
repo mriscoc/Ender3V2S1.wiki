@@ -5,6 +5,8 @@ information additional to pure g-code could be stripped. For test if your firmwa
 use this [gcode test file](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/slicer%20scripts/cura/SimpleCuraTest.gcode)
 (use right-click and select `save link as...`)
 
+>**Note**: Your G-code file name must have only standard characters, no not use Chinese, Russian or others special characters.
+
 CHEP video review of the g-code preview feature: <https://youtu.be/Q-OA9_t9bGc>   
   
 [![CHEP video review of the g-code preview](https://img.youtube.com/vi/Q-OA9_t9bGc/sddefault.jpg)](https://youtu.be/Q-OA9_t9bGc)
@@ -33,7 +35,7 @@ Write the location of your Python installation and script on the slicer
   
 ![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
 
-Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 (200x200 for TJC display) for the G-code thumbnails.   
+Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 (**200x200 for TJC display**) for the G-code thumbnails.   
   
 ![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
