@@ -5,7 +5,7 @@ information additional to pure g-code could be stripped. For test if your firmwa
 use this [gcode test file](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/slicer%20scripts/cura/SimpleCuraTest.gcode)
 (use right-click and select `save link as...`)
 
->**Note**: Your G-code file name must have only standard characters, no not use Chinese, Russian or others special characters.
+>**Note**: Your G-code file name must have only standard characters, do not use Chinese, Russian or other special characters.
 
 CHEP video review of the g-code preview feature: <https://youtu.be/Q-OA9_t9bGc>   
   
