@@ -35,7 +35,7 @@ G1 X5 Y5 F3000 ;Wipe out
 G1 Z10 ;Raise Z more
 G90 ;Absolute positioning
 
-G1 X0 Y220 ;Present print
+G1 X0 Y200 ;Present print
 M106 S0 ;Turn-off fan
 M104 S0 ;Turn-off hotend
 M140 S0 ;Turn-off bed
