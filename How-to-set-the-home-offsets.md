@@ -28,7 +28,7 @@ setting the X, Y, Z minimum and maximum axes positions (X_MIN_POS, X_MAX_POS,
 Y_MIN_POS, Y_MAX_POS, Z_MIN_POS, Z_MAX_POS). The professional firmware allows
 the user to set those values through the `Advanced / Physical settings` menu.
 
-If the tutorial indicates that you must change the home offsets set those
+If the tutorial indicates that you must change the home offsets, set those
 values to XY Min position and change the Max position according to them:
 
 Assume a printer with a total XY area of 230 mm x 230 mm and with these original
@@ -43,7 +43,7 @@ If the tutorial indicates the X home offset is -30 and Y home offset is -20, So 
 correct way to set the axes limits is:
 ```cpp
 X_MIN_POS = -30;
-X_MAX_POS = 200;
+X_MAX_POS = 200;  // (230 - 30)
 Y_MIN_POS = -20;
-Y_MAX_POS = 210;
+Y_MAX_POS = 210;  // (230 - 20)
 ```
