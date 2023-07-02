@@ -59,9 +59,6 @@ M104 S[first_layer_temperature] ; set extruder temp
 M140 S[first_layer_bed_temperature] ; set bed temp
 M190 S[first_layer_bed_temperature] ; wait for bed temp
 M109 S[first_layer_temperature] ; wait for extruder temp
-; Setup firmware retraction settings
-M207 F{ retract_speed[0] * 60} S[retract_length_0] Z[retract_lift_0]
-M208 F{ deretract_speed[0] * 60} S[retract_restart_extra_0]
 G28 ; home all
 M420 S1 Z2; Use a mesh leveling up to 2mm (a valid mesh must be loaded into RAM);
 G1 Z2 F240
