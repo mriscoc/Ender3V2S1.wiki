@@ -71,7 +71,9 @@ There are several special configurations here: https://github.com/mriscoc/Specia
 - [Marlin #13 (3950) temperature sensor (T13) 300°C support (Sprite Extruder Pro)](https://github.com/mriscoc/Special_Configurations/releases/tag/T13)
 - [CV Laser Module Support (CVLM)](https://github.com/mriscoc/Special_Configurations/releases/tag/CVLM)  
 
-Other custom builds can be compiled using the [Configurator](https://github.com/mriscoc/Special_Configurations):  
+## Compiling your firmware flavor
+We do not provide basic support on compiling the source code, please refer to the many places on the web for how to compile the Marlin firmware. Custom firmware can be build using the [Configurator](https://github.com/mriscoc/Special_Configurations) and following the guidelines in the [Special Configurations repository](https://github.com/mriscoc/Special_Configurations/blob/main/README.md#creating-your-own-custom-configuration):  
+
 ![](https://raw.githubusercontent.com/mriscoc/Special_Configurations/main/images/Configurator.png)
 
 ## Community links
