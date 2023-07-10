@@ -4,13 +4,13 @@ Bed tramming menu, allows to level the corners to get nozzle (X) and bed (Y) hav
 
 In the Manual mesh version, the nozzle moves over each corner position and then goes down to z=0, you can use a piece of paper to adjust the knobs.
 
-In the BLTouch version the corners leveling is semi-assisted, the printer does a z-home and moves the BLTouch over the leveling point then does a metering taking the relative distance between the corner and Z=0, the result of this relative height is showed in the display. You can adjust the leveling knobs until the values are similar in the four corners, they don't need to be zero because when the bed is warped (most of them are concave, see Fig 1), the corners are always higher than the center z=0 that is taken as reference. A slight difference between the corner heights of about 0,05 mm is enough.
+In the BLTouch version the corners leveling is semi-assisted, the printer does a z-home and moves the BLTouch over the leveling point then does a metering taking the distance between the corner and Z=0, the result of this relative height is showed in the status line. You can adjust the leveling knobs until the values are similar in the four corners, **they don't need to be zero** because when the bed is warped (most of them are concave/convex, see Fig 1), the corners are always higher/lower than the center z=0, which is taken as reference. A slight difference between the corner heights of about 0,05 mm is enough. If you try to get zero in the corners, the next time Z is homed you will see again non zero values because of the relative heights of the corners are maintained.
 
 Fig 1. Warped bed as seen with the Octoprint plugin Bed visualizer.  
 <img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/Bed-visualizer.png" width="300" />
 
 ## Tramming Wizard:
-If your printer has a BLTouch, now there is new way to do the leveling bed corners, you will find the bed tramming wizard, it can help you with the tramming procedure. The hardcoded tolerance for the difference between the highest corner and the lowest corner is 0.05 mm  
+If your printer has a CR/3D/BLTouch the **Bed Tramming Wizard** will be enabled, it can help you with the tramming procedure. The relative heights of all corners are compared with the average and the wizard will suggest to you what corner must be raised/lowered. The hardcoded tolerance for the difference between the highest corner and the lowest corner is 0.05 mm. If you run a bed tramming again and Z is homing you could get different values, that is not a bug because the bed tramming wizard uses the average values. Please don't confuse the bed tramming wizard values with mesh leveling values, they are different systems with different ways of calculating data.  
 
 <img align="left" src="https://user-images.githubusercontent.com/2745567/182062178-ff1902b5-5f6e-4aa1-ba43-d4dd3b8d98e4.jpg">
 
