@@ -8,7 +8,7 @@ Mesh leveling is also deactivated by homing, that's why it is important to write
 
 In [**UBL**](https://github.com/mriscoc/Ender3V2S1/wiki/UBL-versions) `G29 P1` creates a mesh and stores it in memory. `G29 S0` saves the current mesh in memory to slot 0 in EEPROM, `G29 L0` loads a mesh from EEPROM slot 0 into memory. When you select `Auto build Mesh` in menu, a leveling mesh is created in memory and it is ready for be used, the printer will ask you to save the mesh into the current selected slot in the EEPROM.
 
-If a valid mesh was previously saved in slot 0 in EEPROM, it is loaded into memory at power on. After updating the firmware, load your previously UBL mesh, and save again in mesh slot, then save EEPROM configuration, if you do not save the slot the printer will not know what slot autoload after rebooting. You can use that mesh activating the leveling system by using `G29 A` or `M420 S1`.
+If a valid mesh was previously saved in slot 0 in EEPROM, it is loaded into memory at power on. After updating the firmware, load your previously UBL mesh, and save again in mesh slot, then save EEPROM configuration, if you do not save the slot the printer will not know what slot autoload after rebooting. You can activate the leveling system and use that mesh by using `G29 A` or `M420 S1`.
 
 ![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-1.jpg)
 ![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-2.jpg)
