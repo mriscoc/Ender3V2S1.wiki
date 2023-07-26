@@ -20,7 +20,8 @@ If your printer has a CR/3D/BLTouch the **Bed Tramming Wizard** will be enabled,
 If your BLTouch doesn't go to some points, you have unreachable points because your mesh insets, probe/home offsets and/or physical dimensions.
 For example, the X probing points are reachable positions if:
 
->  MAX(X MIN position (0) + Probe X Offset (-42), Mesh MIN X (25)) **<** `Probe X position` **<**  MIN( X MAX position (248) + Probe X Offset (-42), Mesh Max X (205) )  
+> `Probe X position` >  **MAX**( X MIN position (0) + Probe X Offset (-42), Mesh MIN X (25) )  
+> `Probe X position` <  **MIN**( X MAX position (248) + Probe X Offset (-42), Mesh Max X (205) )  
 
 Numbers in () are only examples of the default Ender 3V2 physical settings.
 
