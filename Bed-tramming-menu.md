@@ -17,10 +17,12 @@ If your printer has a CR/3D/BLTouch the **Bed Tramming Wizard** will be enabled,
 ![279850689_3081613732168674_622025523347939854_n](https://user-images.githubusercontent.com/2745567/182062198-37848324-42c6-4375-a66a-ce0f5cea6f5f.jpg)
 
 #### Note1:
-If your BLTouch doesn't go to some points, you have unreachable points because your probe/home offsets and/or physical dimensions, try to increase the probe margin in the probe settings menu.
-For example, the points on the right are reachable positions if:
+If your BLTouch doesn't go to some points, you have unreachable points because your mesh insets, probe/home offsets and/or physical dimensions.
+For example, the X probing points are reachable positions if:
 
-> Max X position (248) + Probe X Offset (-42) **>** Bed X size (230) - Probe Margin (30)  
+>  MAX(X MIN position (0) + Probe X Offset (-42), Mesh MIN X (25)) **<** `Probe X position` **<**  MIN( X MAX position (248) + Probe X Offset (-42), Mesh Max X (205) )  
+
+Numbers in () are only examples of the default Ender 3V2 physical settings.
 
 If you continue to have a problematic test, disable the HS mode or decrease the probe z-feed rate, and review your BLTouch wire connections.
 If nothing helps then your BLTouch could be incompatible with this firmware or the standard connectivity, some users have success re-routing the sensor wires to the z-end stop connector and recompiling the firmware for that connection.
