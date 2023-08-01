@@ -26,6 +26,8 @@ procedure described bellow.
 
 ### For Prusa/Super Slicer
 
+> **Note**: Users of Windows and Prusa/Super Slicer can use an [executable file, created by Giadej](https://github.com/Giadej/PrusaSlicer-Thumbnails-Ender3V2S1), which allows the generation of the g-code thumbnail preview, simply by entering the path of the executable in the slicer's post-processing box.  
+
 Save the downloaded script in a **known location**  
   
 ![Prusa 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings2.png)  
