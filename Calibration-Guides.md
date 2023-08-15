@@ -11,6 +11,7 @@ If you have a Neo / Max / Plus or modified your printer with a custom fan duct, 
 3. Set your mesh inset (`Advanced / Mesh leveling / Mesh inset`) according to your physical dimensions and probe offsets, you can automatically do it pressing Maximize area and then Center area. Always set the mesh inset only after setting physical limits and bed size.
 4. If you have a Runout sensor, configure the active mode (`Advanced / Filament Setting /Runout Active`).
 5. Store your settings and `Control/Reboot` printer.
+6. Check if your slicer's printer profile has the same physical settings.
 
 ![Physical settings](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/physical-settings-1.jpg)  
 
