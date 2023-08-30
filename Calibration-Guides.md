@@ -1,4 +1,4 @@
-Many calibrations, bed tramming, z-offset, mesh leveling could be affected by temperature, more on some printers than others. If your Ender V2/S1 printer does not have hardware modifications (stock) you can use the firmware as it is, for Neo, Max, Plus printers or if you made any hardware changes (bed, hot-end, fan duct, etc.) you must adjust some physical parameters. If your custom fan duct tutorial indicates to change the home offsets read this: [How to set the home offsets](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-set-the-home-offsets).  
+Many calibrations, bed tramming, z-offset, mesh leveling could be affected by temperature, more on some printers than others. If your Ender V2/S1 printer does not have hardware modifications (stock) you can use the firmware as it is, for Neo, Max, Plus printers or if you made any hardware changes (bed, hot-end, fan duct, etc.) you must adjust some physical parameters. If your custom fan duct tutorial indicates to change the home offsets read this: [How to set the home offsets](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-set-the-home-offsets). Also check the [extended calibrations](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides#extended-calibrations) to properly set up your extruder/hotend.  
 
 > If you are using a host like Pronterface or [Octoprint](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint) remember to [set the serial port to 250000 baud](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint#high-speed-serial-communication).  
 
@@ -9,11 +9,12 @@ If you have a Neo / Max / Plus or modified your printer with a custom fan duct, 
 1. Set your physical dimensions ([Min/Max X/Y/Z Positions](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides#finding-the-minmax-position)) before changing the Bed size (`Advanced / Physical settings`). Check if you need to correct the parking position (`Advanced / Park Head`).
 2. Set your probe offsets (`Advanced / Probe settings`).
 3. Set your mesh inset (`Advanced / Mesh leveling / Mesh inset`) according to your physical dimensions and probe offsets, you can automatically do it pressing Maximize area and then Center area. Always set the mesh inset only after setting physical limits and bed size.
-4. If you have a Runout sensor, configure the active mode (`Advanced / Filament Setting /Runout Active`).
+4. If you have a Runout sensor, configure the active mode (`Advanced / Filament Setting /Runout Active`), if not, leave the "Enabled Runout" disabled.
 5. Store your settings and `Control/Reboot` printer.
 6. Check if your slicer's printer profile has the same physical settings.
 
 ![Physical settings](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/physical-settings-1.jpg)  
+![Filament settings]https://github.com/mriscoc/Ender3V2S1/blob/Ender3V2S1-Released/screenshots/filament-settings1.jpg)
 
 ### Finding the Min/Max position
 This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 without modifications. If you have a Neo / Max or do some physical mod, you probably need to adjust your physical settings.
