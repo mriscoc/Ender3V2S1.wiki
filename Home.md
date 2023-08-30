@@ -34,16 +34,16 @@ To know if you have the last release go to the info page in the display of
 your printer and compare the release build date with the name of the binary
 file. 
 
-MM - Firmware for Manual Mesh, use it if you don't have a probe.
-BLT - BL/3D/CR Touch probe support
-UBL - [Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html)
-T13 - [Marlin #13 temperature sensor](https://github.com/mriscoc/Special_Configurations/releases/tag/T13) (like Sprite Pro Extruder)
-IS - [Input Shaping](https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping)
-LA - [Linear Advance](https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance)
-MPC - [Model Predictive Temperature Control](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC)
-CVLM - [CV Laser Module](https://github.com/mriscoc/Special_Configurations/releases/tag/CVLM)
-EZABL - support the "[EZABL Pro](https://github.com/mriscoc/Special_Configurations/releases/EZABL)" probe from TH3D Studio
-
+MM - Firmware for Manual Mesh, use it if you don't have a probe.  
+BLT - BL/3D/CR Touch probe support.  
+UBL - [Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html)  
+T13 - [Marlin #13 temperature sensor](https://github.com/mriscoc/Special_Configurations/releases/tag/T13) (like Sprite Pro Extruder)  
+IS - [Input Shaping](https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping)  
+LA - [Linear Advance](https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance)  
+MPC - [Model Predictive Temperature Control](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC)  
+CVLM - [CV Laser Module](https://github.com/mriscoc/Special_Configurations/releases/tag/CVLM)  
+EZABL - support the "[EZABL Pro](https://github.com/mriscoc/Special_Configurations/releases/EZABL)" probe from TH3D Studio  
+  
 The filename follows the convention:  
   
 > Ender3V2-422-MM-**YYYYMMDD**.bin
