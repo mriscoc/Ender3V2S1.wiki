@@ -13,7 +13,7 @@ If you have a Neo / Max / Plus or modified your printer with a custom fan duct, 
 5. Store your settings and `Control/Reboot` printer.
 6. Check if your slicer's printer profile has the same physical settings.
 
-![Physical settings](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/physical-settings-1.jpg)  
+![Physical settings](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/physical-settings-1.jpg)
 ![Filament settings](https://github.com/mriscoc/Ender3V2S1/blob/Ender3V2S1-Released/screenshots/filament-settings1.jpg)
 
 ### Finding the Min/Max position
