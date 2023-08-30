@@ -14,7 +14,7 @@ If you have a Neo / Max / Plus or modified your printer with a custom fan duct, 
 6. Check if your slicer's printer profile has the same physical settings.
 
 ![Physical settings](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/physical-settings-1.jpg)  
-![Filament settings]https://github.com/mriscoc/Ender3V2S1/blob/Ender3V2S1-Released/screenshots/filament-settings1.jpg)
+![Filament settings](https://github.com/mriscoc/Ender3V2S1/blob/Ender3V2S1-Released/screenshots/filament-settings1.jpg)
 
 ### Finding the Min/Max position
 This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 without modifications. If you have a Neo / Max or do some physical mod, you probably need to adjust your physical settings.
