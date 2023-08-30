@@ -23,7 +23,7 @@ In order to use this firmware, your printer must meet the following requirements
 
 *You can modify your printer to meet these requirements*. 
 
-## Versions
+## Versions and binary name nomenclature
 - **Ender 3v2 MM**: if you have the Ender 3v2 near to stock then use this version (Manual Mesh).
 - **Ender 3v2 BLT**: use this version if you installed a CR/3D/BLTouch level sensor in the Ender 3v2.
 - **Ender 3S1**: use this version if you have an Ender 3S1 printer with CRTouch, (F1 is for the STM32F103 and F4 is for the STM32F401 SoC)
@@ -32,7 +32,19 @@ You can download the __latest binaries__ from the assets at the bottom of
 the __[release page](https://github.com/mriscoc/Ender3v2/releases/latest)__.
 To know if you have the last release go to the info page in the display of
 your printer and compare the release build date with the name of the binary
-file. The filename follows the convention:  
+file. 
+
+MM - Firmware for Manual Mesh, use it if you don't have a probe.
+BLT - BL/3D/CR Touch probe support
+UBL - [Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html)
+T13 - [Marlin #13 temperature sensor](https://github.com/mriscoc/Special_Configurations/releases/tag/T13) (like Sprite Pro Extruder)
+IS - [Input Shaping](https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping)
+LA - [Linear Advance](https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance)
+MPC - [Model Predictive Temperature Control](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC)
+CVLM - [CV Laser Module](https://github.com/mriscoc/Special_Configurations/releases/tag/CVLM)
+EZABL - support the "[EZABL Pro](https://github.com/mriscoc/Special_Configurations/releases/EZABL)" probe from TH3D Studio
+
+The filename follows the convention:  
   
 > Ender3V2-422-MM-**YYYYMMDD**.bin
   
