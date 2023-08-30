@@ -40,10 +40,15 @@ solve some issues, remember to change the name of the bin file between attempts.
 
 Try renaming the firmware file to a shorter filename.  
 
-If your display remains blank or the printer doesn't boot try with another SD card with
-a size equal to or less than 16GB, format it to MBR, FAT32 and 4069 allocation unit
-and put in a **renamed** .bin file. Updating the display firmware is **not mandatory**
-for this release.  
+If the screen remains blank or the printer does not seem to boot, connect the printer to a terminal
+(Termite, Pronterface, Octoprint, etc.) via USB at 250,000 baud, check that you have the proper
+driver loaded. If the printer doesn't show any messages and not responds to commands try with
+another SD card with a partition size equal to or less than 16GB, format it to MBR, FAT32 and 4069
+allocation unit and put in a **renamed** .bin file to flash firmware again. If the printer seems to
+connect to the terminal and responds to commands, your display unit could have an incompatible
+display firmware loaded, please refer to the topic "[how to update the display](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-update-the-display)" for more instructions.
+
+Updating the display firmware is **not mandatory** for this release.  
 
 If you did change the DWIN_SET before and got a display as this:  
   
