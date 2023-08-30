@@ -46,7 +46,7 @@ This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 wi
 2. Material Preheats temperatures (`Control / Temperatures / Preheat`)
 3. Axes Maximum Speeds, Acceleration, Jerk (`Control / Motion`)
 4. Steps calibration (`Control / Motion / Steps`)
-5. Park position (`Advanced / Park Head`)
+5. Park position (`Advanced / Physical Settings / Park Head`)
 6. Set the filament length between your runout sensor and extruder (`Advanced / Filament Setting / Runout Dist`)
 7. Load and Unload filament length (`Advanced / Filament Setting / Load/Unload`)
 
