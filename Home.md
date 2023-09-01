@@ -19,7 +19,7 @@ Use the search box of Github to write your keywords and select `In this reposito
 ## Requirements
 In order to use this firmware, your printer must meet the following requirements:
 - A compatible control board: Creality 4.2.2, 4.2.3, 4.2.7, V24S1_301 or SKR Mini E3 V3 for Ender series printers with a STM32F103 or STM32F401 SoC.
-- A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monocrome screens are not supported.  
+- A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monochrome screens are not supported.
 
 *You can modify your printer to meet these requirements*. 
 
@@ -104,6 +104,8 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Universal RCT6/RET6 Ender 3 V2/S1 Support
 * DWIN / DACAI / TJC / SYNWIT display support
 * Improved support for Manual Mesh and CR/3D/BLTouch
+* Runout icon indicator over the Extruder flow dashboard icon
+* Dashboard Speed shows the current axes speed in mm/s intermittently with the speed percentage
 * User configurable power lost recovery enabler
 * Manual and assisted bed tramming
 * Tramming Wizard for BL/3D/CRTouch versions
@@ -130,32 +132,34 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * PID popup with temperature plot
 * Lock screen
 * Editable physical dimensions
-* Mesh viewer and editor
+* Mesh viewer, leveling progress and editor
 * Custom pre-heat
 * Enable/disable beeps sound
 * View of g-code embedded thumbnail (use [this ](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)guide)
-* New print done screen
+* New print done screen with thumbnail support
 * Two decimal positions for axis coordinates value
 * New Z-Offset wizard
-* New PID settings menus
+* New PID and MPC settings menus
 * PID moves the head to the center for more accuracy
-* Leveling bed temperature linked to bed PID temperature
 * Editable extrude minimum temperature
 * Brightness settings on tune menu
 * Turn off the backlight of the lcd in the tune menu
 * New status line system, allows the scroll of large messages
 * Home submenu with individual axis homing
-* Enabled user setting for 115200 bauds (Creality Box compatibility)
+* Enabled user setting for 250000/115200 baud (Creality Box compatibility)
 * Head parking before recovery after power failure
 * Offset icon changes to show leveling status
 * Live end-stop diagnostic page
 * Move bed to front after cancelling a print.
 * Editable firmware retracts settings for Tune and filament settings menu
 * Print Statistics page accessible from the Advanced Settings menu
-* Toolbar with 11 configurable shortcuts actions.
+* Toolbar with 5 configurable shortcuts actions.
 * Support in source code of control menus for LED lights as the Neopixel
 * Support up to 10 Preheat settings (needs own compile)
-* Support for Model predictive temperature control "MPC" (needs own compile)
+* Support for Linear Advance and Input Shaping in the [Special Configuration repository](https://github.com/mriscoc/Special_Configurations)
+* TMC Trinamic driver current editor menu when it is supported (not for standalone)
+* Menu item for enable/disable Adaptive Step Smoothing when it is supported
+* Extrude 100 mm to Move menu for aid with extruder calibration
 
 ![latest release](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif)
 
@@ -188,6 +192,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * Automatic maximize leveling area
 * Automatic center leveling area
 * Editable multiple probing
+* Leveling mesh creation progress view
 
 <a href="https://youtu.be/qzYJC2AHbW8"><img src="https://img.youtube.com/vi/qzYJC2AHbW8/maxresdefault.jpg" width="640" height="400" /></a>  
   
@@ -202,15 +207,16 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * M155 Geometry report
 * Native support of marlin brightness and M256 g-code
 
-### Support for special nonstandard custom C G-Codes
+### Support for special [nonstandard custom C G-Codes](https://github.com/mriscoc/Ender3V2S1/wiki/Custom-C-gcodes)
 * C10 marks a G-code file as a [configuration file](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files) to avoid confirm to print and print done dialogs.
-* Implemented C11 En Rn Gn Bn gcode for colorize UI elements
-* C108: Cancels screens waiting for user simple confirmation
+* C11 En Rn Gn Bn gcode for colorize UI elements
 * C29 F### B### L### R### N# T#:  Mesh insets, amount of grid points and bed temperature of the mesh leveling
+* C35 Launch the bed tramming wizard.
 * C100 X### Y###: to sets minimum limits
 * C101 X### Y### z###: sets maximum limits
 * C102 X### Y###: sets bed size
 * C104 U1 T###: unlocks the hotend maximum temperature to ###°C (CAUTION) 
+* C108: Cancels screens waiting for user simple confirmation
 * C115: Shows ProUI details
 * C125 X### Y### z###: sets the park position
 * C412 M#: sets run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)
@@ -267,6 +273,15 @@ version, Z parameter can be used to set a manual Z-offset.
 * New print done screen
 
 **A lot of additions and fixes from Bugfix development branch**
+
+## Aditional Special support can be enabled in custom builds
+- **Creality CV laser module** support with automatic file type detection
+- **Creality Cloud** Support
+- Menu item for enable/disable file list sorting
+- Several additional enableable menu items via #defines RUNOUT_TUNE_ITEM, PLR_TUNE_ITEM, JD_TUNE_ITEM, ADVK_TUNE_ITEM
+- Linear Advance (LA) support
+- Input Shaping (IS) support
+- TMC Trinamic driver current editor
 
 ## More info on the wiki pages ##
 - [**How to install the firmware**](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware)
