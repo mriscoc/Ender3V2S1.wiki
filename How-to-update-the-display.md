@@ -16,6 +16,8 @@ If you have the stock icon set, in principle you **do not need to update the dis
 more info: [TJC issues](https://github.com/mriscoc/Ender3V2S1/issues/542).  
 [![TJC](https://user-images.githubusercontent.com/2745567/206931166-24185525-e377-472e-9bed-37a39aab24fb.jpg)](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/display%20assets/displays/TJC.jpg)
 
+The `DWIN_SET` display firmware / icon assets only apply to the DWIN display, for the DACAI screens, you should use the `private` display firmware / icon assets.
+
 # Display firmware, boot image and icons compilations
 The display assets compilations in this page are compatible with [Professional firmware](https://github.com/mriscoc/Ender3V2S1/releases/latest). Each firmware can have its own compatible icon set.
 
@@ -37,6 +39,12 @@ If you weren't able to update the display, verify the format of the µSD Card
 (MBR, FAT32 and allocation unit of 4096 bytes) and the CRC of the files.
   
 <img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/display%20assets/DWIN_SET-folder.jpg" height="350" />  
+
+Be sure to leave **only** the `DWIN_SET` or `private` folder at the root of the card.  
+
+### DACAI firmware update
+In order to use all the features of this firmware with DACAI screens it has to be updated.
+If you can't see preview images with this [g-code test file](https://github.com/mriscoc/Ender3V2S1/raw/Ender3V2S1-Released/slicer%20scripts/cura/SimpleCuraTest.gcode) update your [DACAI screen firmware](dacai_update.zip).
 <br>
   
 ---
