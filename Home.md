@@ -219,6 +219,7 @@ Thank you for your support, I receive donations through [Patreon](https://www.pa
 * C108: Cancels screens waiting for user simple confirmation
 * C115: Shows ProUI details
 * C125 X### Y### z###: sets the park position
+* C250 P#: enable or disable preview screen (needs PREVIEW_MENU_ITEM)  
 * C412 M#: sets run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)
 * C510: locks/unlocks the screen (C510 U1 to unlock)
 * C562 E#: inverts the Extruder (E1 to invert)
