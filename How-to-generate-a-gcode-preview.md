@@ -37,7 +37,7 @@ Write the location of your Python installation and script on the slicer
   
 ![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
 
-Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 (**200x200 for TJC display**) for the G-code thumbnails.   
+Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 (**180x180 for TJC display**) for the G-code thumbnails.   
   
 ![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
