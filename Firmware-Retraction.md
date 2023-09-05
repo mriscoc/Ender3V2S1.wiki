@@ -2,7 +2,7 @@ Firmware retraction is an advanced feature implemented in this firmware and allo
 you to change retraction parameters on the fly while a printing is in progress.
 
 ![image](https://user-images.githubusercontent.com/2745567/154853344-7c8bfbd5-d41a-41b6-8dba-eec2097adefe.png)
-Sebastiaan Dammann - Adjustable retractions during printing
+Image from Sebastiaan Dammann - Adjustable retractions during printing
 
 When tuning retractions, you can play with these parameters in the `Tune` menu:
 
