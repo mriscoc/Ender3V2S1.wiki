@@ -2,7 +2,8 @@ The BL/3D/CRTouch is an electronic probe that allows to correct the surface impe
 
 Place the BL/3D/CRTouch following this guide:
    
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/BLTouch_position.png)
+![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/BLTouch_position.png)  
+Image from: https://www.antclabs.com/bltouch-v3
 
 The retracted push-pin of the probe must be higher than the tip of the nozzle,
 and when the probe is deployed, the push-pin must be lower.
