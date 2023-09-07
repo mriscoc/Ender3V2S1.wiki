@@ -52,7 +52,7 @@ This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 wi
 
 ## Software configurations
 1. [Slicer start/end G-code scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)
-2. [Slicer post processing scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)
+2. [Slicer post processing scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides#post-processing-scripts)
 3. [Octoprint G-code scripts.](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint)
 4. [G-code Thumbnail extension](https://github.com/jkavalik/GcodeThumbnailExtension)
 
@@ -61,3 +61,11 @@ There are several sources for information about of how to do these calibrations 
 * https://teachingtechyt.github.io/calibration.html  
 * https://ellis3dp.com/Print-Tuning-Guide/
 * https://youtu.be/xzQjtWhg9VE  
+
+## Post processing Scripts
+
+[How to generate a G-code preview](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)  
+
+![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/bb5a2c63-5406-4602-b0e0-0218de4cdef4)
+![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/9e52f295-3032-4cc1-9837-227a9eda8878)
+![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/d953d0e7-12ff-4380-8928-bae25f8071c2)
