@@ -44,6 +44,7 @@
 * PID moves the head to the center for more accuracy
 * Editable extrude minimum temperature
 * Brightness settings on tune menu
+* LCD brightness can dim after 5-minute timeout (configurable via M255)
 * Turn off the backlight of the lcd in the tune menu
 * New status line system, allows the scroll of large messages
 * Home submenu with individual axis homing
@@ -103,9 +104,9 @@
 * Enable M575 change baud rate by G-code
 * Extended M75 with filename support, use M75 {{ event.name }} in g-code script
 * Enable ARC and 'P' parameter to specify complete circles (G2/G3)
-* G35 support
 * M155 Geometry report
-* Native support of marlin brightness and M256 g-code
+* Native support of marlin display brightness and time out (M255 and M256 g-codes)
+* Support to M86-M87 Hotend Idle Timeout
 
 ### Support for special [nonstandard custom C G-Codes](https://github.com/mriscoc/Ender3V2S1/wiki/Custom-C-gcodes)
 * C10 marks a G-code file as a [configuration file](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files) to avoid confirm to print and print done dialogs.
@@ -165,11 +166,11 @@ version, Z parameter can be used to set a manual Z-offset.
 ### Display enhancements
 * Extended Display library
 * Enhanced status messages
-* Improved status bar with temperature, flow, fan, z-offset and xyz positions
 * MPC/PID auto tune progress on display with plot
 * Leveling progress on display
 * Boot screen for M997
-* Transparent icons for better color theme adaptability
+* Transparent icons for better color theme adaptability (depends on display unit)
+* LCD brightness can dim after 5-minute timeout (configurable via M255)
 * G-code thumbnail preview
 * Print done screen with thumbnail preview
 
