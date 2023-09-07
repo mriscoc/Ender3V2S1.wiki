@@ -1,3 +1,5 @@
+![menu screenshots](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif)
+
 ## Current firmware features
 
 * Universal RCT6/RET6 Ender 3 V2/S1 Support
@@ -60,7 +62,6 @@
 * Menu item for enable/disable Adaptive Step Smoothing when it is supported
 * Extrude 100 mm to Move menu for aid with extruder calibration
 
-![latest release](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif)
 
 ### Manual mesh
 * Assisted manual bed tramming
