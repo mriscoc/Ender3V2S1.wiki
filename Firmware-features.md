@@ -169,8 +169,8 @@ version, Z parameter can be used to set a manual Z-offset.
 * Leveling progress on display
 * Boot screen for M997
 * Transparent icons for better color theme adaptability
-* New print g-code preview
-* New print done screen
+* G-code thumbnail preview
+* Print done screen with thumbnail preview
 
 **A lot of additions and fixes from Bugfix development branch**
 
