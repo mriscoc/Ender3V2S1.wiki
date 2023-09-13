@@ -7,13 +7,7 @@ In control theory, input shaping is an open-loop control technique for reducing 
 
 To use IS in Marlin, you need to enable it in your printer’s firmware and calibrate it for your specific printer model and configuration. You also need to activate it in your slicing software by adding a G-code command that sets the IS mode and parameters for your print. The IS mode determines the type of filter used, such as ZV (Zero Vibration), ZVD (Zero Vibration Derivative), EI (Einsy Isolation), or MZV (Minimum Zero Vibration). The IS parameters are the resonance frequencies of your printer’s X and Y axes, which can be measured using an accelerometer or a test print.
 
-Currently Marlin is experimenting with IS (IS) support. You can follow the progress of that feature here: https://github.com/MarlinFirmware/Marlin/pull/24797 
-
-From that post:
-> Use record and replay of Bresenham algorithm calculations to effect ZV IS for X and Y axes.
-It's quite rough and ready at present. At least the following are on my mind:
-It requires record buffers which consume more SRAM than I like. Longer term there are ways of doing this with no buffers. The "echo" comes after the main signal.
-
+Currently Marlin is experimenting with IS support. You can follow the progress of that feature here: https://github.com/MarlinFirmware/Marlin/pull/24797 
 There are mixed reports about if it is working with stock Creality boards, its parameters will be set using a menu in Control/Motion or using the M593 G-code.
 
 
