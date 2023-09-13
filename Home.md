@@ -42,8 +42,8 @@ MM - Firmware for Manual Mesh, use it if you don't have a probe.
 BLT - BL/3D/CR Touch probe support.  
 UBL - [Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html)  
 T13 - [Marlin #13 temperature sensor](https://github.com/mriscoc/Special_Configurations/releases/tag/T13) (like Sprite Pro Extruder)  
-IS - [Input Shaping](https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping)  
-LA - [Linear Advance](https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance)  
+IS - [Input Shaping](https://github.com/mriscoc/Ender3V2S1/wiki/Input-Shaping-(IS))  
+LA - [Linear Advance](https://github.com/mriscoc/Ender3V2S1/wiki/Linear-Advance-(LA))  
 MPC - [Model Predictive Temperature Control](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC)  
 CVLM - [CV Laser Module](https://github.com/mriscoc/Special_Configurations/releases/tag/CVLM)  
 EZABL - support the "[EZABL Pro](https://github.com/mriscoc/Special_Configurations/releases/EZABL)" probe from TH3D Studio  
@@ -81,8 +81,8 @@ precompiled binaries of Ender 3S1 F4, for the F4 with UBL version more [standard
 ## Special versions
 There are several special configurations here: https://github.com/mriscoc/Special_Configurations/releases
 
-- [Linear Advance (LA) versions](https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance)
-- [Input Shaping (IS) versions](https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping)
+- [Linear Advance (LA) versions](https://github.com/mriscoc/Ender3V2S1/wiki/Linear-Advance-(LA))
+- [Input Shaping (IS) versions](https://github.com/mriscoc/Ender3V2S1/wiki/Input-Shaping-(IS))
 - [Marlin #5 temperature sensor (T5) V6/Volcano](https://github.com/mriscoc/Special_Configurations/releases/tag/T5)
 - [Marlin #13 (3950) temperature sensor (T13) 300°C support (Sprite Extruder Pro)](https://github.com/mriscoc/Special_Configurations/releases/tag/T13)
 - [CV Laser Module Support (CVLM)](https://github.com/mriscoc/Special_Configurations/releases/tag/CVLM)  
