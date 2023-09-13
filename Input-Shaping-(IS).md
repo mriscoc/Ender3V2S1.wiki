@@ -1,6 +1,6 @@
 Input shaping (IS) is a feature that reduces the ringing artifacts caused by the vibrations of the printer’s moving parts. Ringing is the wavy pattern that appears on the edges of printed objects, especially when printing at high speeds or with high acceleration. IS works by applying a filter to the movement commands sent to the stepper motors, so that they avoid exciting the natural frequencies of the printer’s frame and belts. This results in smoother and cleaner prints, as well as faster printing times.
 
-![image](https://user-images.githubusercontent.com/2745567/209098395-4c68f7ae-6869-4d1c-8aa8-9d4ca2839cd0.png)
+![image](https://user-images.githubusercontent.com/2745567/209098395-4c68f7ae-6869-4d1c-8aa8-9d4ca2839cd0.png)  
 Image from: https://github.com/MarlinFirmware/Marlin/pull/24797#issuecomment-1264379602
 
 From **Wikipedia**:
