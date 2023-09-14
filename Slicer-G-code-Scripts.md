@@ -46,6 +46,13 @@ M84 ;Disable steppers
 
 ### Start script:
 ```g-code
+;
+; First layer print x min = [first_layer_print_min_0]
+; First layer print y min = [first_layer_print_min_1]
+; First layer print x max = [first_layer_print_max_0]
+; First layer print y max = [first_layer_print_max_1]
+; Total layer count = [total_layer_count]
+;
 M201 X500.00 Y500.00 Z100.00 E5000.00 ;Setup machine max acceleration
 M203 X500.00 Y500.00 Z20.00 E50.00 ;Setup machine max feedrate
 M204 P500.00 R1000.00 T500.00 ;Setup Print/Retract/Travel acceleration
@@ -106,5 +113,6 @@ G29 A ; Activate UBL
 For run a UBL mesh leveling on each print:
 ```gcode
 G29 P1 ; Home automatically and run mesh leveling on every print
+G29 A ; Activate UBL
 C108 ; Close the mesh viewer (optional)
 ```
