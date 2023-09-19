@@ -95,8 +95,7 @@ We do not provide basic support on compiling the source code, please refer to th
 ## Community links
 * [Telegram](https://t.me/ender3v2s1firmware)
 * [Reddit](https://www.reddit.com/r/Ender3v2Firmware) 
-* [Ender 3V2 Facebook](https://www.facebook.com/groups/ender3v2firmware)
-* [Ender 3S1 Facebook](https://www.facebook.com/groups/ender3s1printer)
+* [Facebook](https://www.facebook.com/groups/professionalfirmware)
 
 ## Donations
 Thank you for your support, I receive donations through [Patreon](https://www.patreon.com/mriscoc) and [Paypal](https://www.paypal.com/paypalme/mriscoc)   
