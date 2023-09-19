@@ -20,7 +20,7 @@ If you have a Neo / Max / Plus or modified your printer with a custom fan duct, 
 This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 without modifications. If you have a Neo / Max or do some physical mod, you probably need to adjust your physical settings.
 
 1. Load default settings or set X/Y Min Position to 0 and X/Y Max position to a large number bigger than your bed size.
-2. Run `Auto home` and move your nozzle (`Prepare/Move Axis` menu) to the (0,0) position. Is your nozzle over the bed corner? outside of the bed? inside of the bed? If the nozzle is outside of the bed, the value of Min position is negative.
+2. Run `Auto home` and move your nozzle (`Prepare/Move Axis` menu) to the (0,0) position. Is your nozzle over the bed corner? outside of the bed? inside of the bed? **If the nozzle is outside of the bed, the value of Min position is negative**.
 3. Move your X/Y axis (`Prepare/Move Axis` menu) until the tip of the nozzle is over the front left corner of the bed, that determines the `X/Y MIN Position`, set the proper values in `Advaced/Physical settings`.
 4. Save the changes, Run an Auto home again, if you move axes to (0,0) the nozzle will be on the corner of the bed.
 5. Move the nozzle until you reach the other side of the bed, that is your bed size.
