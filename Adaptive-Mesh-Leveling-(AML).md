@@ -37,7 +37,7 @@ G28O ; Home optionally if steppers were shutdown
 M420 S1 ; activate leveling
 ;
 ; Adaptive Mesh Leveling (AML)
-C29 A N3 T0; enable AML 3x3
+C29 A ; use AML
 ;
 ```
 
@@ -72,7 +72,7 @@ M420 S1 ; activate leveling
 ; Adaptive Mesh Leveling (AML)
 ; AML margin = 5
 ; AML prime = 1
-C29 A N3 T0 ; enable AML 3x3
+C29 A ; use AML
 ;
 ```
 
