@@ -83,4 +83,3 @@ C29 A ; use AML
 ### references
 
 - [What is adaptive mesh leveling](https://www.youtube.com/watch?v=HydfV8h4p60)
-- [Adaptive meshsize bed leveling with G29 and PrusaSlicer](https://www.reddit.com/r/3Dprinting/comments/12n9i22/adaptive_meshsize_bed_leveling_with_g29_and/)
