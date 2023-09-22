@@ -1,5 +1,3 @@
-# Adaptive Mesh Leveling (AML)
-
 Adaptive mesh leveling (AML) is a technique that uses a bed leveling probe to
 create a mesh of the print bed surface. This mesh is then used to compensate for
 any unevenness in the bed during printing, resulting in better first layer
