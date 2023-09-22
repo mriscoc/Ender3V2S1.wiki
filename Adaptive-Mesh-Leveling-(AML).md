@@ -31,7 +31,7 @@ M109 S{material_print_temperature_layer_0} ; Wait for Extruder temperature
 M220 S100 ;Reset Feedrate
 M221 S100 ;Reset Flowrate
 ;
-; Ender 3 Custom Start G-code
+; Ender Custom Start G-code
 G92 E0 ; Reset Extruder
 G28O ; Home optionally if steppers were shutdown
 M420 S1 ; activate leveling
