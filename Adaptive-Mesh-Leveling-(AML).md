@@ -12,6 +12,8 @@ and the proper plugin/post-processing script installed in the slicer.
 
 ![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/2090c8b9-087e-46e4-965a-e6839c78ce24)
 
+Currently it is very important to use the proposed start g-code scripts to be able
+to use AML correctly.
 
 ### Cura start g-code script for use with AML
 ```gcode
