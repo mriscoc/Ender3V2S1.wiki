@@ -10,7 +10,7 @@ that will be used.
 For be able to use AML it is necessary to have a firmware with support for AML
 and the proper plugin/post-processing script installed in the slicer.
 
-![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/22efcb08-edcc-4985-85f8-f624e0ab9b1d)
+![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/ed69a127-33bf-4851-8d44-de2a73cfb65e)
 
 Currently it is very important to use the proposed start g-code scripts to be able
 to use AML correctly.
