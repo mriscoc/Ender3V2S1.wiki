@@ -70,6 +70,8 @@ G28O ; Home optionally if steppers were shutdown
 M420 S1 ; activate leveling
 ;
 ; Adaptive Mesh Leveling (AML)
+; Adaptive Mesh Leveling (AML)
+; AML mesh density = auto
 ; AML margin = 5
 ; AML prime = 1
 C29 A ; use AML
