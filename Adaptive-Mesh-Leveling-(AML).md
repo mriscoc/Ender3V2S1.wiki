@@ -15,7 +15,7 @@ and the proper plugin/post-processing script installed in the slicer.
 Currently it is very important to use the proposed start g-code scripts to be able
 to use AML correctly.
 
-[![](https://img.youtube.com/vi/ISmM_o4l5Tw/hqdefault.jpg)](https://www.youtube.com/watch?v=ISmM_o4l5Tw)
+[![](https://img.youtube.com/vi/YZ8zBnTRzSQ/hqdefault.jpg)](https://www.youtube.com/watch?v=YZ8zBnTRzSQ)
 
 ### Cura start g-code script for use with AML
 ```gcode
@@ -77,7 +77,9 @@ C29 A ; use AML
 ;
 ```
 
-#### Use the new postprocessing script. Do not save parameters or mesh to keep the mesh from full bed.
+#### Use the new postprocessing script. Do not save parameters or mesh to keep the mesh from full bed.  
+
+[![](https://img.youtube.com/vi/ISmM_o4l5Tw/hqdefault.jpg)](https://www.youtube.com/watch?v=ISmM_o4l5Tw)  
 
 ### references
 
