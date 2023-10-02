@@ -5,7 +5,8 @@ Extruder Pro or an Ender extender kit to your Ender3V2 or set your physical sett
 the Neo/Max/Plus printer.
 
 If you want to setup all your custom settings after flashing or after load defaults,
-you can write (with a **texteditor**) a small config.gco file (or another filename.gco) with content as:  
+you can write (with a **texteditor**) a small config.gco file (or another filename.gco) with
+content like this:  
 
 ```gcode
 ; Professional Firmware Configuration File
