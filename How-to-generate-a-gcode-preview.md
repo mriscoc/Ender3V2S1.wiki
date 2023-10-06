@@ -41,7 +41,7 @@ For Orca the location of the **Post-processing-Scripts** box is at `Prepare / Pr
 
 ![Orca Scripts](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/Orca-PostProcessingScript.png)  
 
-Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 (**180x180 for TJC display**) for the G-code thumbnails.   
+Prusa/Supe slicer requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 (**180x180 for TJC display**) for the G-code thumbnails.   
   
 ![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
