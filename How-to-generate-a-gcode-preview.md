@@ -24,9 +24,9 @@ procedure described bellow.
 
 ## Install the script/plugin  
 
-### For Prusa/Super Slicer
+### For Orca/Prusa/Super Slicer
 
-> **Note**: Users of Windows and Prusa/Super Slicer can use an [executable file, created by Giadej](https://github.com/Giadej/PrusaSlicer-Thumbnails-Ender3V2S1), which allows the generation of the g-code thumbnail preview, simply by entering the path of the executable in the slicer's post-processing box.  
+> **Note**: Users of Windows and Orca/Prusa/Super Slicer can use an [executable file, created by Giadej](https://github.com/Giadej/PrusaSlicer-Thumbnails-Ender3V2S1), which allows the generation of the g-code thumbnail preview, simply by entering the path of the executable in the slicer's post-processing box.  
 
 Save the downloaded script in a **known location**  
   
@@ -37,6 +37,10 @@ Write the location of your Python installation and script on the slicer
   
 ![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
 
+For Orca the location of the **Post-processing-Scripts** box is at `Prepare / Process / Others`:
+
+![Orca Scripts](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/Orca-PostProcessingScript.png)  
+
 Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 (**180x180 for TJC display**) for the G-code thumbnails.   
   
 ![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
@@ -46,6 +50,9 @@ For Prusa Slicer v2.4+
 
 For Prusa Slicer v2.5+  
 ![PrusaSlicer2.5+](https://github.com/mriscoc/Ender3V2S1/raw/Ender3V2S1-Released/slicer%20scripts/prusa-superslicer/PrusaSlicer2.5%2B.jpg)
+
+For Orca Slicer  
+![Orca thumbnails](https://github.com/mriscoc/Ender3V2S1/raw/Ender3V2S1-Released/slicer%20scripts/prusa-superslicer/Orca-PrinterSettings.png)
 
 #### MAC advices
 Most MAC come with python2 installed from factory, install and verify that you have python3. You might need to open a Mac terminal and type "which python3" without quotes. This will output the python3 path, for example: `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3`
