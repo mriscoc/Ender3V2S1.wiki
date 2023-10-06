@@ -43,7 +43,7 @@ C29 A ; use AML
 ;
 ```
 
-### Prusa/Super Slicer start g-code script for use with AML
+### Orca/Prusa/Super Slicer start g-code script for use with AML
 ```gcode
 ;
 ; First layer print x min = [first_layer_print_min_0]
