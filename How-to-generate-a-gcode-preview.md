@@ -37,7 +37,7 @@ Write the location of your Python installation and script on the slicer
   
 ![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
 
-For Orca the location of the **Post-processing-Scripts** box is at `Prepare / Process / Others`:
+For Orca the location of the **Post-processing-Scripts** box is at `Prepare / Process / Others`, you may need to enable the `Advanced` switch:
 
 ![Orca Scripts](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/Orca-PostProcessingScript.png)  
 
