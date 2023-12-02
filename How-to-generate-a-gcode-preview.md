@@ -16,8 +16,9 @@ For be able to generate g-code with thumbnail it is necessary to install
 
 First download the **correct** script/plugin:  
 
-* [Prusa/Super Slicer](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
-* [Cura](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/CreateJPEGThumbnail.py)
+* [Prusa/Super Slicer](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/professionalfirmware.py)
+
+* [Cura](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/professionalfirmware.py)
 
 Use right-click and select "**save link as...**" open the file with a text editor, compare with the file posted here and follow the
 procedure described bellow.
