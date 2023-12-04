@@ -31,8 +31,8 @@ This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 wi
 10. Again use `Maximize Mesh` and then `Center Mesh` in Advanced Settings.
 11. Store your settings and `Control/Reboot` printer.
 
-![image](https://user-images.githubusercontent.com/2745567/189507246-361f4312-09a1-48f1-8507-1256df0cbefc.png)  
-![image](https://user-images.githubusercontent.com/2745567/189511529-b2fdbcef-03f0-4bcf-903d-1d039bb3a571.png)
+![min_position](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/min_position.jpg)  
+![max_position](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/max_position.jpg)
 
 
 ## Basic calibrations
@@ -66,13 +66,13 @@ There are several sources for information about of how to do these calibrations 
 
 [How to generate a G-code preview](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)  
 
-![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/bb5a2c63-5406-4602-b0e0-0218de4cdef4)
-![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/9e52f295-3032-4cc1-9837-227a9eda8878)
-![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/d953d0e7-12ff-4380-8928-bae25f8071c2)
+![cura-scripts-1](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/cura-scripts-1.jpg)  
+![cura-scripts-2](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/cura-scripts-2.jpg)  
+![cura-scripts-3](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/cura-scripts-3.jpg)  
+
   
-![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/32f4f6e0-45b2-4776-b801-e0f7717c18a7)
-![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/ce73baa0-99f6-4948-b82e-d73f74de5b3e)  
+![prusa-settings-1](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/prusa-settings-1.jpg)
+![prusa-settings-2](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/prusa-settings-2.jpg)
 
 If you have the [AML pack](https://github.com/mriscoc/Ender3V2S1/wiki/Adaptive-Mesh-Leveling-(AML)), you can get the instructions to use AML here: https://www.patreon.com/mriscoc/shop/aml-starter-pack-18090
 
-![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/ed69a127-33bf-4851-8d44-de2a73cfb65e)  
