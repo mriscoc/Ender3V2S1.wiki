@@ -12,7 +12,7 @@ and the proper plugin/post-processing script installed in the slicer.
 
 You can get the instructions and scripts to use AML here: https://www.patreon.com/mriscoc/shop/aml-starter-pack-18090
 
-![image](https://github.com/mriscoc/Ender3V2S1/assets/2745567/ed69a127-33bf-4851-8d44-de2a73cfb65e)
+![cura-scripts-3](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/cura-scripts-3.jpg)
 
 Currently it is very important to use the proposed start g-code scripts to be able
 to use AML correctly.
