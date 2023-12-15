@@ -16,8 +16,3 @@ To compile firmware with MPC, enable `MPCTEMP` and disable `PIDTEMP` in **config
 
 This feature was implemented in Marlin core by the user @tombrazier.
 
-## Donations
-Thank you for your support, I receive donations through [Patreon](https://www.patreon.com/mriscoc) and [Paypal](https://www.paypal.com/paypalme/mriscoc)   
-
-[<img src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif">](https://www.paypal.com/donate?business=85SPAAR6UZEE8&currency_code=USD)
-
