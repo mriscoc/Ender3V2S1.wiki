@@ -10,9 +10,11 @@ that will be used.
 For be able to use AML it is necessary to have a firmware with support for AML
 and the proper plugin/post-processing script installed in the slicer.
 
-You can get the instructions and scripts to use AML here: https://www.patreon.com/mriscoc/shop/aml-starter-pack-18090
+You can get the instructions and scripts to use AML here:  
+https://www.patreon.com/mriscoc/shop/aml-starter-pack-18090
 
-And for the new AML 2.0 look here: https://www.patreon.com/mriscoc/shop/aml-2-0-pack-83723
+And for the new AML 2.0 look here:  
+https://www.patreon.com/mriscoc/shop/aml-2-0-pack-83723
 
 ![cura-scripts-3](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/cura-scripts-3.jpg)
 
