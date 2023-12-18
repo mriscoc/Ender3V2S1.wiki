@@ -12,6 +12,8 @@ and the proper plugin/post-processing script installed in the slicer.
 
 You can get the instructions and scripts to use AML here: https://www.patreon.com/mriscoc/shop/aml-starter-pack-18090
 
+And for the new AML 2.0 look here: https://www.patreon.com/mriscoc/shop/aml-2-0-pack-83723
+
 ![cura-scripts-3](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/cura-scripts-3.jpg)
 
 Currently it is very important to use the proposed start g-code scripts to be able
@@ -72,7 +74,8 @@ G28O ; Home optionally if steppers were shutdown
 M420 S1 ; activate leveling
 ;
 ; Adaptive Mesh Leveling (AML)
-; AML mesh density = auto
+; AML mesh density X = auto
+; AML mesh density Y = auto
 ; AML margin = 5
 ; AML prime = 1
 C29 A ; use AML
