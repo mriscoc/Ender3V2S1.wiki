@@ -1,9 +1,10 @@
-This firmware allows to show a preview ([DACAI screens may need a firmware upgrade](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview#dacai-screen-units)) of g-codes that have a jpeg thumbnail (maximum of 20kbytes)
-coded in base64 and automatically embedded using a script by the slicer. **Warning!** if you send
-the g-code file to the µSD using Octoprint, the thumbnail and any other
-information additional to pure g-code could be stripped. For test if your firmware and screen are capable of show a preview
-use this [gcode test file](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/slicer%20scripts/cura/SimpleCuraTest.gcode)
+This firmware allows to show a preview ([DACAI and TJC screens may need a firmware upgrade](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview#dacai-screen-units)) of g-codes that have a jpeg thumbnail (maximum of 20kbytes)
+coded in base64 and automatically embedded using a script by the slicer.  
+
+In order to see the thumbnail preview three requirements must be met: The slicer must embed the thumbnail data in the G-code file in a compatible way; The printer firmware must support thumbnail (The Professional firmware support that), The display unit must be prepared to receive and display the thumbnail data, unfortunately, for the last, you only can be sure by opening the screen unit and compare with [pictures of different types of display units](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-update-the-display). It is easy to know if you meet the two last requirements by opening a demo G-code with proper formatted thumbnail data, you can find that [demo file here](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/slicer%20scripts/cura/SimpleCuraTest.gcode)
 (use right-click and select `save link as...`)
+
+>**Warning!** if you send the g-code file to the µSD using Octoprint, the thumbnail and any other information additional to pure g-code could be stripped.
 
 >**Note**: Your G-code file name must have only standard characters, do not use Chinese, Russian or other special characters.
 
