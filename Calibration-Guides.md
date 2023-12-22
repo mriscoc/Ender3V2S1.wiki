@@ -6,7 +6,7 @@ Many calibrations, bed tramming, z-offset, mesh leveling could be affected by te
 
 ## Physical preparation
 If you have a Neo / Max / Plus or modified your printer with a custom fan duct, your probe ([CR/3D/BLTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch)) has other offsets than stock or maybe you have a bigger bed or axis, you could require some physical adjustments.
-1. Set your physical dimensions ([Min/Max X/Y/Z Positions](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides#finding-the-minmax-position)) before changing the Bed size (`Advanced / Physical settings`). Check if you need to correct the parking position (`Advanced / Park Head`).
+1. Set your physical dimensions ([Min/Max X/Y/Z Positions](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides#finding-the-minmax-position)) before changing the Bed size (`Advanced / Physical settings`). Check if you need to correct the parking position (`Advanced / Physical settings / Park Head`).
 2. Set your probe offsets (`Advanced / Probe settings`).
 3. Set your mesh inset (`Advanced / Mesh leveling / Mesh inset`) according to your physical dimensions and probe offsets, you can automatically do it pressing Maximize area and then Center area. Always set the mesh inset only after setting physical limits and bed size.
 4. If you have a Runout sensor, configure the active mode (`Advanced / Filament Setting /Runout Active`), if not, leave the "Enabled Runout" disabled.
