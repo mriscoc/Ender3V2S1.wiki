@@ -19,4 +19,4 @@ This firmware implements some special custom g-codes to allow you to configure p
 * **C810 An Bn Cn Dn En** : sets up the toolbar shortcuts A..E to functions 0..n (0 disable that shortcut)
 * **C851 Sn [Zn] Mn** : Set probe Z feed speed (S) in cm/s, Multiple probing (Mn>1) or disables it (M0), in manual mesh version, Z parameter can be used to set a manual Z-offset.
 
-After changing any parameter, send an M500 to save to EEPROM and make it permanent.
+After changing any parameter, send an M500 to save to EEPROM and make it permanent, then reboot the printer to be sure to take any physical change.
