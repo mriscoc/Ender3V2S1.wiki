@@ -4,7 +4,7 @@ This firmware implements some special custom C-codes to allow you to configure p
 
 * **C10** : Mark the g-code file as a [Configuration file](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files) to avoid confirm to print and print done dialogs (at least one space is currently required after the C10).
 * **C11 En Rn Gn Bn** : [colorize UI elements](https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes) (C11 E0 to update the screen)
-* **C29 Ln Rn Fn Bn Nn Tn** : set probing mesh inset (Left, Right, Front, Back) in mm. `N` amount of grid points of the mesh leveling and `T` the probing temperature (T0 doesn't change the current bed temperature)
+* **C29 Ln Rn Fn Bn Nn Tn** : set probing mesh inset (Left, Right, Front, Back) in mm. `N` amount of grid points of the mesh leveling and `T` the probing temperature (T0 doesn't change the current bed temperature) In UBL use G29 S# to save to a mesh slot number #.
 * **C35** Launch the bed tramming wizard.
 * **C100 Xn Yn Zn** : setup minimum physical limits
 * **C101 Xn Yn Zn** : setup maximum physical limits
@@ -19,4 +19,5 @@ This firmware implements some special custom C-codes to allow you to configure p
 * **C810 An Bn Cn Dn En** : sets up the toolbar shortcuts A..E to functions 0..n (0 disable that shortcut)
 * **C851 Sn [Zn] Mn** : Set probe Z feed speed (S) in cm/s, Multiple probing (Mn>1) or disables it (M0), in manual mesh version, Z parameter can be used to set a manual Z-offset.
 
+In UBL versions the mesh parameters are saved in a separate EEPROM are forming slots, so to save them use G29 S# when "#" is a slot number.
 After changing any parameter, send an M500 to save to EEPROM and make it permanent, then reboot the printer to be sure to take any physical change.
