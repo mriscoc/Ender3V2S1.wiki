@@ -8,7 +8,7 @@ This firmware implements some special custom C-codes to allow you to configure p
 * **C35** Launch the bed tramming wizard.
 * **C100 Xn Yn Zn** : setup minimum physical limits
 * **C101 Xn Yn Zn** : setup maximum physical limits
-* **C102 Xn Yn** : setup bed size
+* **C102 Xn Yn** : setup bed size (can't be larger than physical limits)
 * **C104 U1 Tn** : unlock the maximum hotend temperature temperature to ###°C (limited by thermistor calibration table **CAUTION**, the stock hot-end doesn't support more than 260°C due to the isolators and PTFE degradation.)
 * **C108** : cancel screens waiting for user simple confirmation
 * **C125 Xn Yn Zn** : setup the park position
