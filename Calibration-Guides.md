@@ -72,7 +72,9 @@ There are several sources for information about of how to do these calibrations 
 
   
 ![prusa-settings-1](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/prusa-settings-1.jpg)
-![prusa-settings-2](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/prusa-settings-2.jpg)
+![prusa-settings-2](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/prusa-settings-2.jpg)  
+![prusa-settings-3](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/prusa-settings-3.jpg)
+
 
 If you have the [AML pack](https://github.com/mriscoc/Ender3V2S1/wiki/Adaptive-Mesh-Leveling-(AML)), you can get the instructions to use AML here: https://www.patreon.com/mriscoc/shop/aml-starter-pack-18090
 
