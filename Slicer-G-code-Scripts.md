@@ -116,3 +116,10 @@ G29 P1 ; Home automatically and run mesh leveling on every print
 G29 A ; Activate UBL
 C108 ; Close the mesh viewer (optional)
 ```
+## Show layer number
+To show layer number in the printer screen use this script in your Orca/Prusa/Super slicer:
+```gcode
+;AFTER_LAYER_CHANGE
+;[layer_z]
+M117 Layer {layer_num + 1} of {total_layer_count}
+``` 
