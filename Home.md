@@ -75,7 +75,8 @@ Binaries with UBL in their filename have support for [Marlin Unified Bed Levelin
 ### Model Predictive Temperature Control ([MPC](https://marlinfw.org/docs/features/model_predictive_control.html))
 In the latest releases [MPC](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC) is being incorporated in all versions. MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters.
 
-> **Note**: Due to lack of program memory space in the STM32F401 SoC, not all the features are available for the
+> [!NOTE]
+Due to lack of program memory space in the STM32F401 SoC, not all the features are available for the
 precompiled binaries of Ender 3S1 F4, for the F4 with UBL version more [standard feature had to be removed](https://github.com/mriscoc/Ender3V2S1/issues/502).
 
 ## Special versions
