@@ -13,7 +13,7 @@ In [**UBL**](https://github.com/mriscoc/Ender3V2S1/wiki/UBL-versions) `G29 P1` c
 
 If a valid mesh was previously saved in slot 0 in EEPROM, it is loaded into memory at power on. After updating the firmware, load your previously UBL mesh, and save again in mesh slot, then save EEPROM configuration, if you do not save the slot the printer will not know what slot autoload after rebooting. You can activate the leveling system and use that mesh by using `G29 A` or `M420 S1`.
 
-Starting from the Anniversary 2023 version, mesh slots store mesh density, inset and leveling data, so the proper procedure for storing a mesh leveling is set the correct mesh inset and density, execute an auto leveling to fill the mesh with valid data, save the mesh data, additionally you can store settings so the printer will remember what mesh slot was used and load it at power on. That behavior was introduced to support AML 2.0.
+Starting from the Anniversary 2023 version, mesh slots store mesh density, inset and leveling data, so the proper procedure for use mesh leveling is set the correct mesh inset and density, execute an auto leveling to fill the mesh with valid data and save the mesh data; additionally you can store settings so the printer will remember what mesh slot was used and load it at power on. That behavior was introduced to support AML 2.0.
 
 ![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-1.jpg)
 ![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-2.jpg)
