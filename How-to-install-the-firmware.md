@@ -43,7 +43,7 @@ Try renaming the firmware file to a shorter filename.
 If the screen remains blank or the printer does not seem to boot, connect the printer to a terminal
 (Termite, Pronterface, Octoprint, etc.) via USB at 250,000 baud, check that you have the proper
 driver loaded. If the printer doesn't show any messages and not responds to commands try with
-another SD card with a partition size equal to or less than 16GB, format it to MBR, FAT32 and 4069
+another SD card with a partition size equal to or less than 16GB, format it to MBR, FAT32 and 4096
 allocation unit and put in a **renamed** .bin file to flash firmware again. If the printer seems to
 connect to the terminal and responds to commands, your display unit could have an incompatible
 display firmware loaded, please refer to the topic "[how to update the display](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-update-the-display)" for more instructions.
