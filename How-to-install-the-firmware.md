@@ -38,7 +38,7 @@ and `store settings`. Also, some users reported that flashing the firmware again
 or flashing an oficial Creality firmware version and then the updated firmware will
 solve some issues, remember to change the name of the bin file between attempts.  
 
-Try renaming the firmware file to a shorter filename.  
+Try renaming the firmware file to a shorter filename like **F123.bin**.  
 
 If the screen remains blank or the printer does not seem to boot, connect the printer to a terminal
 (Termite, Pronterface, Octoprint, etc.) via USB at 250,000 baud, check that you have the proper
