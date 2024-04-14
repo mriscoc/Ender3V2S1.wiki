@@ -44,7 +44,7 @@ UBL - [Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leve
 T13 - [Marlin #13 temperature sensor](https://github.com/mriscoc/Special_Configurations/releases/tag/T13) (like Sprite Pro Extruder)  
 IS - [Input Shaping](https://github.com/mriscoc/Ender3V2S1/wiki/Input-Shaping-(IS))  
 LA - [Linear Advance](https://github.com/mriscoc/Ender3V2S1/wiki/Linear-Advance-(LA))  
-MPC - [Model Predictive Temperature Control](https://github.com/mriscoc/Special_Configurations/releases/tag/MPC)  
+MPC - [Model Predictive Temperature Control](https://github.com/mriscoc/Ender3V2S1/wiki/Model-Predictive-Temperature-Control-(MPC))  
 CVLM - [CV Laser Module](https://github.com/mriscoc/Special_Configurations/releases/tag/CVLM)  
 EZABL - support the "[EZABL Pro](https://github.com/mriscoc/Special_Configurations/releases/EZABL)" probe from TH3D Studio  
   
