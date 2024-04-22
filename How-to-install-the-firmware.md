@@ -40,7 +40,15 @@ solve some issues, remember to change the name of the bin file between attempts.
 
 Try renaming the firmware file to a shorter filename like **F123.bin**.  
 
-### If the screen doen't work
+Updating the display firmware is **not mandatory** for this release.  
+
+If you did change the DWIN_SET before and got a display as this:  
+  
+![Incompatible DWIN_SET](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/display%20assets/Incompatible_DWIN_SET.jpg)
+
+Then you need to update to a **compatible** display firmware and DWIN_SET assets. You will find the instructions to download and install the `display assets` from here: https://github.com/mriscoc/Ender3V2S1/tree/Ender3V2S1-Released/display%20assets
+
+### If the screen doesn't work
 If the screen doesn't work correctly, remains blank or the printer does not seem to boot,
 connect the printer to a serial terminal (Termite, Pronterface, Octoprint, etc.) via USB
 at 250,000 baud, check that you have the proper driver loaded. If the printer doesn't show
@@ -56,14 +64,6 @@ incompatible with Marlin and PF. So, the general advice is, if the display is no
 test the printer with a serial console to know that the printer is ok, if it is,
 try the display firmware that the developer gives you for the specific display unit.
 Make sure the screen is actually updating firmware. Please refer to the topic "[how to update the display](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-update-the-display)" for more instructions.
-
-Updating the display firmware is **not mandatory** for this release.  
-
-If you did change the DWIN_SET before and got a display as this:  
-  
-![Incompatible DWIN_SET](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/display%20assets/Incompatible_DWIN_SET.jpg)
-
-Then you need to update to a **compatible** display firmware and DWIN_SET assets. You will find the instructions to download and install the `display assets` from here: https://github.com/mriscoc/Ender3V2S1/tree/Ender3V2S1-Released/display%20assets
 
 ## Remote install  
 If you have Octoprint, install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically. Check the [requisites](https://github.com/OctoPrint/OctoPrint-FirmwareUpdater/blob/master/doc/marlinbft.md) of the plugin.  
