@@ -40,13 +40,22 @@ solve some issues, remember to change the name of the bin file between attempts.
 
 Try renaming the firmware file to a shorter filename like **F123.bin**.  
 
-If the screen remains blank or the printer does not seem to boot, connect the printer to a terminal
-(Termite, Pronterface, Octoprint, etc.) via USB at 250,000 baud, check that you have the proper
-driver loaded. If the printer doesn't show any messages and not responds to commands try with
-another SD card with a partition size equal to or less than 16GB, format it to MBR, FAT32 and 4096
-allocation unit and put in a **renamed** .bin file to flash firmware again. If the printer seems to
-connect to the terminal and responds to commands, your display unit could have an incompatible
-display firmware loaded, please refer to the topic "[how to update the display](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-update-the-display)" for more instructions.
+### If the screen doen't work
+If the screen doesn't work correctly, remains blank or the printer does not seem to boot,
+connect the printer to a serial terminal (Termite, Pronterface, Octoprint, etc.) via USB
+at 250,000 baud, check that you have the proper driver loaded. If the printer doesn't show
+any messages and not responds to commands try with another SD card with a partition size
+equal to or less than 16GB, format it to MBR, FAT32 and 4096 allocation unit and put in a
+**renamed** .bin file to flash firmware again. If the printer seems to connect to the
+terminal and responds to commands, your display unit could have an incompatible display
+firmware loaded. Each firmware has its own iconset for the screen, also in the
+Professional Firmware (PF) repository there are some updated display firmwares. Currently,
+Marlin iconset and PF icon set are not interchangeable due to the extended support for
+other UI in Marlin. Take note that the latest display firmware from Creality is also
+incompatible with Marlin and PF. So, the general advice is, if the display is not working,
+test the printer with a serial console to know that the printer is ok, if it is,
+try the display firmware that the developer gives you for the specific display unit.
+Make sure the screen is actually updating firmware. Please refer to the topic "[how to update the display](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-update-the-display)" for more instructions.
 
 Updating the display firmware is **not mandatory** for this release.  
 
