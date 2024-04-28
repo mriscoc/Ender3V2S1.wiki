@@ -8,7 +8,7 @@ Many calibrations, bed tramming, z-offset, mesh leveling could be affected by te
 If you have a Neo / Max / Plus or modified your printer with a custom fan duct, your probe ([CR/3D/BLTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch)) has other offsets than stock or maybe you have a bigger bed or axis, you could require some physical adjustments.
 1. Set your physical dimensions ([Min/Max X/Y/Z Positions](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides#finding-the-minmax-position)) before changing the Bed size (`Advanced / Physical settings`). Check if you need to correct the parking position (`Advanced / Physical settings / Park Head`).
 2. Set your probe offsets (`Advanced / Probe settings`).
-3. Set your mesh inset (`Advanced / Mesh leveling / Mesh inset`) according to your physical dimensions and probe offsets, you can automatically do it pressing Maximize area and then Center area. Always set the mesh inset only after setting physical limits and bed size.
+3. Set your mesh inset (`Advanced / Mesh leveling / Mesh inset`) according to your physical dimensions and probe offsets, you can automatically do it pressing Maximize area and then Center area. Always set the mesh inset only after setting physical limits and bed size. If you are using UBL, save your mesh settings in the current mesh slot.
 4. If you have a Runout sensor, configure the active mode (`Advanced / Filament Setting /Runout Active`), if not, leave the "Enabled Runout" disabled.
 5. Store your settings and `Control/Reboot` printer.
 6. Check if your slicer's printer profile has the same physical settings.
@@ -26,9 +26,9 @@ This firmware has the X/Y Min/Max position calibrated for an Ender-3 V2 or S1 wi
 5. Move the nozzle until you reach the other side of the bed, that is your bed size.
 6. Move the nozzle until you reach some physical limitation, that is your X/Y MAX position.
 7. If your bed is 220x220 move your axes to the position (110,110) the nozzle will be approx. over the center of the bed.
-8. Use `Maximize Mesh` and then `Center Mesh` from `Advanced / Mesh leveling / Mesh inset` sub menu.
+8. Use `Maximize Mesh` and then `Center Mesh` from `Advanced / Mesh leveling / Mesh inset` sub menu.  If you are using UBL, save your mesh settings in the current mesh slot.
 9. From a console, send the command `G30 X110 Y110` (assuming a bed size of 220x220), the probe will go to the center of the bed, correct the probe offset if it is needed.
-10. Again use `Maximize Mesh` and then `Center Mesh` in Advanced Settings.
+10. Again use `Maximize Mesh` and then `Center Mesh` in Advanced Settings. If you are using UBL, save your mesh settings in the current mesh slot.
 11. Store your settings and `Control/Reboot` printer.
 
 ![min_position](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/min_position.jpg)  
