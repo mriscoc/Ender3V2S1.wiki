@@ -5,16 +5,13 @@ adhesion and overall print quality. AML is different from traditional mesh
 leveling in that it only probes the areas of the bed where the print will be
 located. This reduces the amount of time it takes to level the bed and also
 provides a more accurate mesh, as it is only focused on the area of the bed
-that will be used.
+that will be used. AML will not solve adhesion problems, so make sure that
+you have a clean, trammed bed and that your printer is calibrated.
 
 For be able to use AML it is necessary to have a firmware with support for AML
 and the proper plugin/post-processing script installed in the slicer.
 
-You can get the instructions and scripts to use AML here:  
-https://www.patreon.com/mriscoc/shop/aml-starter-pack-18090
-
-And for the new AML 2.0 look here:  
-https://www.patreon.com/mriscoc/shop/aml-2-0-pack-83723
+You can get the instructions and scripts to use AML here: https://www.patreon.com/mriscoc/shop?search=AML
 
 ![cura-scripts-3](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/cura-scripts-3.jpg)
 
