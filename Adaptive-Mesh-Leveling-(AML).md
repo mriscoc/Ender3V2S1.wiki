@@ -6,7 +6,7 @@ leveling in that it only probes the areas of the bed where the print will be
 located. This reduces the amount of time it takes to level the bed and also
 provides a more accurate mesh, as it is only focused on the area of the bed
 that will be used. AML will not solve adhesion problems, so make sure that
-you have a clean, trammed bed and that your printer is calibrated.
+you have a clean, trammed bed and that your printer is properly calibrated.
 
 For be able to use AML it is necessary to have a firmware with support for AML
 and the proper plugin/post-processing script installed in the slicer.
