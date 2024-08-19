@@ -62,6 +62,10 @@ There are several sources for information about of how to do these calibrations 
 * https://ellis3dp.com/Print-Tuning-Guide/
 * https://youtu.be/xzQjtWhg9VE  
 
+## Adaptive Mesh Leveling (AML)
+You need to install the [AML pack](https://www.patreon.com/mriscoc/shop/aml-starter-pack-18090) to be able to use the
+AML features, instructions for using AML can be found here:  https://github.com/mriscoc/Ender3V2S1/wiki/Adaptive-Mesh-Leveling-(AML)
+
 ## Post processing Scripts
 
 [How to generate a G-code preview](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)  
@@ -75,6 +79,4 @@ There are several sources for information about of how to do these calibrations 
 ![prusa-settings-2](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/prusa-settings-2.jpg)  
 ![prusa-settings-3](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/prusa-settings-3.jpg)
 
-
-If you have the [AML pack](https://github.com/mriscoc/Ender3V2S1/wiki/Adaptive-Mesh-Leveling-(AML)), you can get the instructions to use AML here: https://www.patreon.com/mriscoc/shop/aml-starter-pack-18090
 
