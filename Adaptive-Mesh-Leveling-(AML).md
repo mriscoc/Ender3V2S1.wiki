@@ -91,3 +91,8 @@ C29 A ; use AML
 ### references
 
 - [What is adaptive mesh leveling](https://www.youtube.com/watch?v=HydfV8h4p60)
+
+### Related issues and discussions
+
+https://github.com/mriscoc/Ender3V2S1/issues?q=is%3Aissue+AML+in%3Atitle
+https://github.com/mriscoc/Ender3V2S1/discussions?discussions_q=AML+in%3Atitle
