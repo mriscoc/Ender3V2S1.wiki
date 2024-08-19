@@ -63,7 +63,7 @@ There are several sources for information about of how to do these calibrations 
 * https://youtu.be/xzQjtWhg9VE  
 
 ## Adaptive Mesh Leveling (AML)
-You need to install the [AML pack](https://www.patreon.com/mriscoc/shop/aml-starter-pack-18090) to be able to use the
+You need to install the [AML pack](https://www.patreon.com/mriscoc/shop?search=AML) to be able to use the
 AML features, instructions for using AML can be found here:  https://github.com/mriscoc/Ender3V2S1/wiki/Adaptive-Mesh-Leveling-(AML)
 
 ## Post processing Scripts
