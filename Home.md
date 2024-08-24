@@ -48,6 +48,7 @@ LA - [Linear Advance](https://github.com/mriscoc/Ender3V2S1/wiki/Linear-Advance-
 MPC - [Model Predictive Temperature Control](https://github.com/mriscoc/Ender3V2S1/wiki/Model-Predictive-Temperature-Control-(MPC))  
 CVLM - [CV Laser Module](https://github.com/mriscoc/Special_Configurations/releases/tag/CVLM)  
 EZABL - support the "[EZABL Pro](https://github.com/mriscoc/Special_Configurations/releases/EZABL)" probe from TH3D Studio  
+BQMPv2 - [Biqu microprove v2.](https://biqu.equipment/collections/leveling-system/products/microprobe-v1-0-for-b1-printers-h2-extruders-ender-3)  
   
 The filename follows the convention:  
   
