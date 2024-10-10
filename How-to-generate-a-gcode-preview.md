@@ -4,7 +4,7 @@ coded in base64 and automatically embedded using a script by the slicer.
 In order to see the thumbnail preview three requirements must be met: The slicer must embed the thumbnail data in the G-code file in a compatible way; The printer firmware must support thumbnail (The Professional firmware supports that), The display unit must be prepared to receive and display the thumbnail data, unfortunately, for the latter, you only can be sure by opening the screen unit and comparing it with [pictures of different types of display units](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-update-the-display). It is easy to know if you meet the two last requirements by opening a demo G-code with proper formatted thumbnail data, you can find that [demo file here](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/slicer%20scripts/cura/SimpleCuraTest.gcode)
 (use right-click and select `save link as...`)
 
->**Warning!** if you send the g-code file to the µSD using Octoprint, the thumbnail and any other information additional to pure g-code could be stripped.
+>**Warning!** if you send the g-code file to the µSD using Octoprint, the thumbnail and any other information additional to pure g-code could be stripped. Only transfer by [Marlin BFT](https://plugins.octoprint.org/plugins/marlinbft/) are untouched.
 
 >**Note**: Your G-code file name must have only standard characters, do not use Chinese, Russian or other special characters.
 
