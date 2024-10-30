@@ -7,15 +7,13 @@ located. This reduces the amount of time it takes to level the bed and also
 provides a more accurate mesh, as it is only focused on the area of the bed
 that will be used. AML will not solve adhesion problems, so make sure that
 you have a clean, trammed bed and that your printer is properly calibrated.
+**AML doesn't do miracles, it can't fix a printer which doesn't work ok with
+the standard leveling options (ABL or UBL)**. What AML does for you is reduce and improve
+the accuracy of the mesh by automatically constrain the leveling area to only
+the area occupied  by the model.
 
 For be able to use AML it is necessary to have a firmware with support for AML
 and the proper plugin/post-processing script installed in the slicer.
-
-Be sure that the standard leveling options (ABL or UBL) are working for you,
-**AML doesn't do miracles, it can't fix a printer which doesn't work ok with
-the standard leveling options**. What AML does for you is reduce and improve
-the accuracy of the mesh by automatically constrain the leveling area to only
-the area occupied  by the model.
 
 You can get the instructions and scripts to use AML here: https://www.patreon.com/mriscoc/shop?search=AML
 
