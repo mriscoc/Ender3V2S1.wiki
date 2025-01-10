@@ -89,9 +89,10 @@ M117 Octoprint was disconnected
 For proper indicate to printer that a job was cancelled from the Octoprint console
 the G-code M524 must be sent instead of M25 (Pause). Go to `Octoprint Settings` / `Printer` /
 `Serial Connection` / `Firmware & protocol` and scroll down to `Protocol fine tuning`.
-Then change SD Cancel Command to [`M524`](https://marlinfw.org/docs/gcode/M524.html)  
+Then change SD Cancel Command to [`M524`](https://marlinfw.org/docs/gcode/M524.html),
+also remove the `M25`from the pause commands.
 
-![image](https://user-images.githubusercontent.com/2745567/172641997-5d338cb3-8404-434f-b34e-5dd49b4bfe1f.png)  
+![image](https://github.com/user-attachments/assets/40846ea7-78c2-47fa-82f5-2912dc44815a)
 
 Also add the `M524` to Emergency commands and long running commands.
 
