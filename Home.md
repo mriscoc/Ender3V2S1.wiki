@@ -24,7 +24,7 @@ Use the search box of Github to write your keywords and select `In this reposito
 ## Requirements
 In order to use this firmware, your printer must meet the following requirements:
 - A compatible control board: Creality 4.2.2, 4.2.3, 4.2.7, V24S1_301 or SKR Mini E3 V3 for Ender series printers with a STM32F103 or STM32F401 SoC.
-- A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monochrome screens are not supported.
+- A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monochrome screens are totally supported, but there is a preliminary support for the CR10 type displays and some Marlin TFT touch screens.
 
 *You can modify your printer to meet these requirements*. 
 
