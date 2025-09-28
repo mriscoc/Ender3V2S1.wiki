@@ -95,7 +95,7 @@ We do not provide basic support on compiling the source code, please refer to th
 
 ![](https://raw.githubusercontent.com/mriscoc/Special_Configurations/main/images/Configurator.png)
 
-## Preliminary support for monochrome and MarlinUI touch screens
+## Preliminary support for monochrome (CR10 type displays) and MarlinUI touch screens
 This release includes support for additional displays units with the Marlin ULTIPANEL mode.
   
 https://github.com/mriscoc/Ender3V2S1/assets/2745567/34114135-2f3a-49d9-a312-30341c09a7c5
