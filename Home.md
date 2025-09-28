@@ -98,9 +98,9 @@ We do not provide basic support on compiling the source code, please refer to th
 ## Preliminary support for monochrome (CR10 type displays) and MarlinUI touch screens
 This release includes support for additional displays units with the Marlin ULTIPANEL mode.
   
-https://github.com/mriscoc/Ender3V2S1/assets/2745567/34114135-2f3a-49d9-a312-30341c09a7c5
-  
 https://github.com/mriscoc/Ender3V2S1/assets/2745567/87cb0a24-0f60-4ee4-831d-7bdf3ad9e160
+  
+https://github.com/mriscoc/Ender3V2S1/assets/2745567/34114135-2f3a-49d9-a312-30341c09a7c5
 
 ## Community links
 * [Telegram](https://t.me/ender3v2s1firmware)
