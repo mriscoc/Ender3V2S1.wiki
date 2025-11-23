@@ -107,6 +107,7 @@ https://github.com/mriscoc/Ender3V2S1/assets/2745567/34114135-2f3a-49d9-a312-303
 * [Reddit](https://www.reddit.com/r/Ender3v2Firmware) 
 * [Facebook](https://www.facebook.com/groups/professionalfirmware)
 * [Youtube](https://www.youtube.com/@3dprinterfirmware)
+* [Discord](https://discord.com/invite/rVpqAp3Hha)
 
 ## Donations
 Thank you for your support, I receive donations through [Patreon](https://www.patreon.com/mriscoc) and [Paypal](https://www.paypal.com/paypalme/mriscoc)   
