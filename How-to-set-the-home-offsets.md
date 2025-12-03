@@ -13,9 +13,9 @@ ensure that the limits of XY axes movements are over the bed.
 
 Home offsets work well when the physical settings are correctly applied allowing
 to shift the work area and leave the probing area without changes using
-some translation functions between the probing area and work area. But introduces
+some translation functions between the probing area and work area. **But introduces
 some discrepancies between the probe positions, work area positions and axes
-indicators in the display.
+indicators in the display**.
 
 Changing Home offsets is an easy way to fix the home position but it is not the
 optimum and also it carries some problems with the probing area and when the printing
