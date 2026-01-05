@@ -1,5 +1,5 @@
 # Welcome to the best Ender 3 V2/S1 firmware
-This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), has been optimized and has enhancements for the Creality Ender 3 V2/S1 and similar printers (Neo/Max/Plus). This is an **universal firmware** that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory. The firmware and its wiki are not really intended for beginners but as a supplement to already existing guides.  
+This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), has been optimized and has enhancements for the Creality Ender 3 V2/S1 and similar printers (Neo/Max/Plus). This is an **universal firmware** that can be used in both RET6 and RCT6 STM32X chips that have 256k or 512k Flash memory. The firmware and its wiki are not really intended for beginners but as a supplement to already existing guides.  
 
 ## How to search in this Wiki
 Use the search box of Github to write your keywords and select `In this repository` then in the list of results select `Wikis`  
@@ -23,8 +23,8 @@ Use the search box of Github to write your keywords and select `In this reposito
 
 ## Requirements
 In order to use this firmware, your printer must meet the following requirements:
-- A compatible control board: Creality 4.2.2, 4.2.3, 4.2.7, V24S1_301 or SKR Mini E3 V3 for Ender series printers with a STM32F103 or STM32F401 SoC.
-- A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monochrome screens are totally supported, but there is a preliminary support for the CR10 type displays and some Marlin TFT touch screens.
+- A compatible control board: Creality 4.2.2, 4.2.3, 4.2.7, V24S1_301 with a STM32F103 or STM32F401 SoC; or SKR Mini E3 V3 for Ender series printers with a STM32G0 SoC.
+- A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monochrome screens are not totally supported, but there is a preliminary support for the CR10 type displays and some Marlin TFT touch screens.
 
 *You can modify your printer to meet these requirements*. 
 
