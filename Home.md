@@ -66,6 +66,10 @@ board version 4.2.2, CRTouch and support for UBL, you should download the file:
 
 ![Identificando_version_de_placa](https://user-images.githubusercontent.com/2745567/168324748-0c6dca47-41f3-4ad5-9146-a1a3caf6a7ce.jpg)
 
+### Special Firmware versions for TJC and CR10DSPLY
+Some printers have a [TJC display](https://github.com/mriscoc/Ender3V2S1/issues/542) which requires special printer firmware due to the lack of some features of these displays. The official builds of printer firmware with special support for TJC displays have the letters **TJC** in the file name, for example: Ender3S1-F1-UBL-**TJC**-MPC-YYYYMMDD.bin.
+For the former monochrome LCD display 12864 support there are printer firmware with the letters **CR10DSPLY** in the firmware file name.
+
 ### UBL versions
 Binaries with UBL in their filename have support for [Marlin Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html), this system is similar to the bilinear leveling but with a few extra features to provide users with more control. There are multiple guides on the web about UBL, we recommend reading about it before using this new leveling system.
 
