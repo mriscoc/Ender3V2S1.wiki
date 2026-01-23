@@ -57,7 +57,7 @@ The filename follows the convention:
 Where YYYYMMDD indicates the date of the build. 422 refers to the mainboard
 version **4.2.2**, 423 refers to the mainboard version **4.2.3**, and 427 is for the **4.2.7** mainboard version, if you got
 a **4.3.1** board use the 422 version. SKRMINI version is currently for the
-BTT SKR Mini E3 V3 board (needs a screen adapter).
+BTT SKR Mini E3 V3 board ([needs a screen adapter](https://github.com/mriscoc/Ender3V2S1/discussions/131#discussioncomment-5270003)).
 
 For example, if you want a firmware for your Ender-3 V2 printer with a control
 board version 4.2.2, CRTouch and support for UBL, you should download the file:
