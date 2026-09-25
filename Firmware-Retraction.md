@@ -12,13 +12,13 @@ When tuning retractions, you can play with these parameters in the `Tune` menu:
 - An optional Z-hop
 - The speed of the recover
 
-![Firmware retract menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/firmware-retract.jpg)
+![Firmware retract menu](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/screenshots/firmware-retract.jpg)
 
 Note that it may take a few moments for any changes to take effect. It is possible to preset the retractions in the `Filament Settings` menu.
 
-For use **Firmware Retract** you must to instruct to your **slicer** to use G10/G11 
+For use **Firmware Retract** you must to instruct to your **slicer** to use G10/G11
 g-codes instead the usual extruder movement commands. Some good information
-about how to enable firmware retract can be found here:  
+about how to enable firmware retract can be found here:
 - [Marlin documentation about firmware retract](https://marlinfw.org/docs/features/fwretract.html)
 - [Using Firmware Retraction with Simplify3D](http://thrinter.com/using-firmware-retraction-with-simplify3d/)
 - [For Cura you need the Printer Settings plugin](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/PrinterSettingsPlugin)
@@ -35,6 +35,6 @@ M207 F{ retract_speed[0] * 60} S[retract_length_0] Z[retract_lift_0]
 M208 F{ deretract_speed[0] * 60} S[retract_restart_extra_0]
 ```
 
-Teaching Tech video about of firmware retraction feature: <https://youtu.be/T4N59u4wm-Y>   
-  
+Teaching Tech video about of firmware retraction feature: <https://youtu.be/T4N59u4wm-Y>
+
 [![Teaching Tech video about of firmware retraction feature](https://img.youtube.com/vi/T4N59u4wm-Y/sddefault.jpg)](https://youtu.be/T4N59u4wm-Y)

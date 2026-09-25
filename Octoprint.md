@@ -3,9 +3,9 @@ This firmware has a highspeed serial connection, please change the **Baudrate**
 to AUTO or 250000 bps in host software such as Octoprint, Pronterface, etc. This firmware is **incompatible**
 with the plugin *Meatpack* and it is unnecessary due to the higher communication speed.
 
-> For BTT SKR boards the default baud is 115200.  
- 
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-serialconnection.png)
+> For BTT SKR boards the default baud is 115200.
+
+![](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/screenshots/octoprint-serialconnection.png)
 
 ## Display print progress
 Before you can view the print screen in Octoprint prints, you must configure the  [Octoprint G-code scripts](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint#octoprint-gcode-scripts).
@@ -27,15 +27,15 @@ to embed M117 commands to see, for example, the layer and Z height.
 Raspberry Pi and many other hosts (PC) energize the USB port through the +V pin, it
 can be dangerous for your host or for the printer connect a USB cable directly, also,
 that could cause interferences, produce some glitches in the screen and communication,
-see here <https://community.octoprint.org/t/put-tape-on-the-5v-pin-why-and-how/13574>. 
+see here <https://community.octoprint.org/t/put-tape-on-the-5v-pin-why-and-how/13574>.
 It is important that you disable the +V pins as indicated in the next picture.
 
-![USB +V disabling](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/USB-disable-V.png)
+![USB +V disabling](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/screenshots/USB-disable-V.png)
 
 ## Octoprint gcode scripts
 For propper use of this firmware and [Octoprint](https://docs.octoprint.org/en/master/features/gcode_scripts.html), use these G-code scripts
-to configure your Octoprint installation.  
-  
+to configure your Octoprint installation.
+
 ![Octoprint-settings](https://github.com/mriscoc/Ender3V2S1/raw/Ender3V2S1-Released/screenshots/Octoprint-settings.jpg)
 
 Before print job starts
@@ -97,21 +97,21 @@ also remove the `M25`from the pausing commands.
 Also add the `M524` to Emergency commands and long running commands.
 
 ## Error Handling
-Octoprint can sometimes send an emergency stop (kill) signal to the printer if it gets an unexpected response, for example when you try to enable the [leveling system without a valid mesh loaded in memory](https://github.com/mriscoc/Ender3V2S1/wiki/Mesh-Leveling-Menu). If you get an **M112** interrupt error on your printer and want to ignore this warning, change the error handling settings in Octoprint: 
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-error-handling.png)
+Octoprint can sometimes send an emergency stop (kill) signal to the printer if it gets an unexpected response, for example when you try to enable the [leveling system without a valid mesh loaded in memory](https://github.com/mriscoc/Ender3V2S1/wiki/Mesh-Leveling-Menu). If you get an **M112** interrupt error on your printer and want to ignore this warning, change the error handling settings in Octoprint:
+![](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/screenshots/octoprint-error-handling.png)
 
 ## Arc Welder
 Active the option "G90/G91 overrides relative extruder mode" in Octoprint Settings/Features if use
 the [Arc Welder](https://github.com/FormerLurker/ArcWelderPlugin#printer-settings)
 plugin.
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/G90-G91.jpg)
+![](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/screenshots/G90-G91.jpg)
 
 ## Bed level visualizer support
 You can use the plugin
 [Bed Level Visualizer](https://plugins.octoprint.org/plugins/bedlevelvisualizer/)
-to get an image and the data of the mesh leveling for manual mesh or bltouch.  
+to get an image and the data of the mesh leveling for manual mesh or bltouch.
 
-<img src="https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/Bed-visualizer.png" width="500"/>
+<img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/screenshots/Bed-visualizer.png" width="500"/>
 
 #### To obtain just the mesh data use this code in the configuration page of the plugin:
 ```gcode
@@ -144,18 +144,18 @@ M155 S3   ; set the temperature reporting delay back to a shorter time span.
 This firmware is compatible with the Octoprint plugin
 [Marlin EEPROM Editor](https://plugins.octoprint.org/plugins/eeprom_marlin/)
 ![](https://plugins.octoprint.org/assets/img/plugins/eeprom_marlin/config.png)
-![](https://plugins.octoprint.org/assets/img/plugins/eeprom_marlin/backup.png)  
+![](https://plugins.octoprint.org/assets/img/plugins/eeprom_marlin/backup.png)
 
 ## Remote firmware update
-Install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically.  
-  
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-firmware-update.jpg)
+Install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically.
 
-**For Ender 3v2**  
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-firmware-update-3.jpg)
+![](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/screenshots/octoprint-firmware-update.jpg)
 
-**Select file and press "Flash from file"**  
-![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-firmware-update-2.jpg)
+**For Ender 3v2**
+![](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/screenshots/octoprint-firmware-update-3.jpg)
+
+**Select file and press "Flash from file"**
+![](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/screenshots/octoprint-firmware-update-2.jpg)
 
 [![Watch the video](https://img.youtube.com/vi/Zv4aY6ALNLk/0.jpg)](https://youtu.be/Zv4aY6ALNLk)
 <https://youtu.be/Zv4aY6ALNLk>

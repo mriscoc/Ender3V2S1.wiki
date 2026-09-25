@@ -1,2 +1,2 @@
-![Physical Settings Menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/physical-settings-1.jpg)
-![Physical Settings Menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/physical-settings-2.jpg)
+![Physical Settings Menu](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/screenshots/physical-settings-1.jpg)
+![Physical Settings Menu](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/screenshots/physical-settings-2.jpg)
