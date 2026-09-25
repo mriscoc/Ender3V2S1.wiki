@@ -32,29 +32,29 @@ procedure described bellow.
 
 Save the downloaded script in a **known location**  
   
-![Prusa 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings2.png)  
+![Prusa 2](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/slicer%20scripts/prusa-superslicer/prusasettings2.png)  
   
 Write the location of your Python installation and script on the slicer
 **Print settings / Output options:**   
   
-![Prusa 3](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
+![Prusa 3](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
 
 For Orca the location of the **Post-processing-Scripts** box is at `Prepare / Process / Others`, you may need to enable the `Advanced` switch:
 
-![Orca Scripts](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/Orca-PostProcessingScript.png)  
+![Orca Scripts](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/slicer%20scripts/prusa-superslicer/Orca-PostProcessingScript.png)  
 
 Prusa/Supe slicer requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 (**180x180 for TJC display**) for the G-code thumbnails.   
   
-![Prusa 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
+![Prusa 1](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
 For Prusa Slicer v2.4+   
-![PrusaSlicer2.4+](https://user-images.githubusercontent.com/2745567/157301401-044fac88-f27b-45cf-916f-fe929ad3c383.png)
+![PrusaSlicer2.4+](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/slicer%20scripts/prusa-superslicer/prusaslicer2.4.0.png)
 
 For Prusa Slicer v2.5+  
-![PrusaSlicer2.5+](https://github.com/mriscoc/Ender3V2S1/raw/Ender3V2S1-Released/slicer%20scripts/prusa-superslicer/PrusaSlicer2.5%2B.jpg)
+![PrusaSlicer2.5+](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/slicer%20scripts/prusa-superslicer/PrusaSlicer2.5%2B.jpg)
 
 For Orca Slicer  
-![Orca thumbnails](https://github.com/mriscoc/Ender3V2S1/raw/Ender3V2S1-Released/slicer%20scripts/prusa-superslicer/Orca-PrinterSettings.png)
+![Orca thumbnails](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/slicer%20scripts/prusa-superslicer/Orca-PrinterSettings.png)
 
 #### MAC advices
 Most MAC come with python2 installed from factory, install and verify that you have python3. You might need to open a Mac terminal and type "which python3" without quotes. This will output the python3 path, for example: `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3`
@@ -70,12 +70,12 @@ All in one line. Also check that you have the Pillow library installed.
   
 Go to the `Help` menu on **Cura** and select `Show Configuration Folder` in Windows you will get an explorer opened in the path inside of your user profile folder: `C:\Users\NameOfUser\AppData\Roaming\cura\...`, Close **Cura** and save the downloaded script in the `scripts` folder:
   
-![Cura 1](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curacopyscript.jpg)  
+![Cura 1](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/slicer%20scripts/cura/curacopyscript.jpg)  
   
 Open **Cura**, go to menu `Extensions > Post Processing > Modify G-Code` and press `Add a script`, then select the script from the **post
 processing plugin popup**   
 
-![Cura 2](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/slicer%20scripts/cura/curasettings1.png)  
+![Cura 2](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/refs/heads/Ender3V2S1-Bugfix/slicer%20scripts/cura/curasettings1.png)  
    
 Pay attention to the name of the selected script `Professional firmware support`  
 
